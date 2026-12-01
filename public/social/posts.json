@@ -1,1 +1,72 @@
-[{"d": 22, "s": "black-friday-ai-deals", "h": "Black Friday is 5 days away. Here is what AI tools are actually discounting. 🛒", "b": "Our Black Friday 2026 tracker for AI video, 3D, meeting-note and SaaS tools: last year's real discounts, this year's confirmed offers, and which tools never go on sale.", "p": ["Black Friday Nov 27, Cyber Monday Nov 30", "Last year: up to 50–65% off some annual plans", "Updated as 2026 deals go live"], "u": "/blog/black-friday-ai-saas-deals-2026", "t": "#BlackFriday #AItools #SaaS"}, {"d": 27, "s": "black-friday-ai-deals-tips", "h": "Before you buy any AI tool on Black Friday, check these 3 things. ⚠️", "b": "Many \"50% off\" software deals compare a yearly price with monthly billing, renew at full price, or come with no refunds. Here is how to spot a real deal.", "p": ["Compare with the normal yearly price", "Check what price it renews at", "Read the refund terms first"], "u": "/blog/black-friday-ai-saas-deals-2026", "t": "#BlackFriday #CyberMonday #AItools"}, {"d": 30, "s": "cyber-monday-ai-deals", "h": "Cyber Monday is your last chance on AI tool deals. ⏰", "b": "OpusClip is reported at up to 65% off for Cyber Month, and Fliki's 50% off annual plans is expected to still run. Our tracker shows what's confirmed, what's only reported, and the traps to avoid.", "p": ["OpusClip: up to 65% off reported", "Fliki: 50% off annual plans reported", "Check the renewal price and refund terms first"], "u": "/blog/black-friday-ai-saas-deals-2026", "t": "#CyberMonday #AItools #SaaS"}]
+[
+ {
+  "d": 2,
+  "m": 12,
+  "s": "meshy-review",
+  "h": "Which AI 3D generator should you use for 3D printing? 🖨️",
+  "b": "Our new Meshy review covers what a finished model really costs, what users complain about, and when Tripo is the better buy.",
+  "p": [
+   "Print repair, slicer plugins and multicolor 3MF export",
+   "About 28 textured models a month on Pro, not the 100 headline",
+   "Black Friday on yearly plans ends Dec 2"
+  ],
+  "u": "/tools/meshy",
+  "t": "#AI3D #3DPrinting #Meshy"
+ },
+ {
+  "d": 3,
+  "m": 12,
+  "s": "rodin-review",
+  "h": "Need AI 3D models that are ready for a real pipeline? 🎮",
+  "b": "Our Rodin (Hyper3D) review: native quad meshes, 4K PBR textures and a preview-before-you-pay workflow, plus the catches.",
+  "p": [
+   "Native quad meshes for cleaner animation",
+   "Preview results before spending credits",
+   "Payments are final, so start monthly"
+  ],
+  "u": "/tools/rodin",
+  "t": "#AI3D #GameDev #3DModeling"
+ },
+ {
+  "d": 4,
+  "m": 12,
+  "s": "pixverse-review",
+  "h": "PixVerse makes AI video cheap to start. Retries are where it gets expensive. 🎬",
+  "b": "Our PixVerse review covers the real credit costs, the partner models you get, and what recent reviewers complain about.",
+  "p": [
+   "Seedance, Kling and more on one credit balance",
+   "Off-prompt retries still use credits",
+   "Credits reset every 30 days, so start monthly"
+  ],
+  "u": "/tools/pixverse",
+  "t": "#AIvideo #PixVerse #ContentCreator"
+ },
+ {
+  "d": 5,
+  "m": 12,
+  "s": "verdent-first-look",
+  "h": "An AI coding agent that runs several agents at once. Worth a try? 💻",
+  "b": "Our first look at Verdent: how it plans, runs and shows you the diff, what the credit plans include, and why we haven't scored it yet.",
+  "p": [
+   "Works in VS Code, JetBrains or its own app",
+   "Plans the task, runs it, then shows the diff",
+   "Little independent testing so far"
+  ],
+  "u": "/blog/verdent-first-look",
+  "t": "#AIcoding #DevTools #Verdent"
+ },
+ {
+  "d": 6,
+  "m": 12,
+  "s": "pacdora-first-look",
+  "h": "Making packaging for products you sell? Check this before you pick a plan. 📦",
+  "b": "Our first look at Pacdora: 3D packaging mockups and printable dielines in the browser, and the commercial-use catch on cheaper plans.",
+  "p": [
+   "3D mockups for boxes, bags and bottles",
+   "Dieline export from the Pro plan up",
+   "Commercial use only on the Business plan"
+  ],
+  "u": "/blog/pacdora-first-look",
+  "t": "#PackagingDesign #SmallBusiness #EtsySeller"
+ }
+]

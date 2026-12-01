@@ -15,4 +15,9 @@ module.exports = [
   { date: '2026-11-28', title: "BounceBan vs ZeroBounce: clean your email list", path: '/compare/bounceban-vs-zerobounce', image: '/img/ig/bounceban-vs-zerobounce.png' },
   { date: '2026-11-29', title: "EaseUS vs Disk Drill: recover deleted files", path: '/compare/easeus-data-recovery-vs-disk-drill', image: '/img/ig/easeus-vs-disk-drill.png' },
   { date: '2026-11-30', title: "Domestika vs Skillshare: where to learn creative skills", path: '/compare/domestika-vs-skillshare', image: '/img/ig/domestika-vs-skillshare.png' },
+  { date: '2026-12-02', title: "Meshy review: the AI 3D tool for 3D printing", path: '/tools/meshy', image: '/img/ig/meshy-review.png' },
+  { date: '2026-12-03', title: "Rodin review: production-quality AI 3D", path: '/tools/rodin', image: '/img/ig/rodin-review.png' },
+  { date: '2026-12-04', title: "PixVerse review: cheap AI video, costly retries", path: '/tools/pixverse', image: '/img/ig/pixverse-review.png' },
+  { date: '2026-12-05', title: "Verdent first look: parallel AI coding agents", path: '/blog/verdent-first-look', image: '/img/ig/verdent-first-look.png' },
+  { date: '2026-12-06', title: "Pacdora first look: packaging mockups and dielines", path: '/blog/pacdora-first-look', image: '/img/ig/pacdora-first-look.png' },
 ];
