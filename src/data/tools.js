@@ -216,6 +216,19 @@ module.exports = [
     alternatives: ['fliki', 'videogen', 'synthesia', 'runway'], affiliateUrl: 'https://invideo.sjv.io/LKA2dY'
   }),
   t({
+    slug: 'pixverse', name: 'PixVerse', vendor: 'PixVerse (MotivAI)', category: 'ai-tools', sub: 'ai-video',
+    color: '#7C3AED', website: 'https://pixverse.ai', pricingChecked: '2026-12',
+    tagline: 'AI video generator with its own models plus Seedance, Kling and more on one credit balance.',
+    description: 'PixVerse turns text and images into short AI videos with its own models and, on higher plans, partner models such as Seedance and Kling. Plans are cheap to start, but credits reset, and recent Trustpilot reviews complain about wasted credits and new restrictions.',
+    pricingModel: 'Freemium', freePlan: true, startingPrice: '$8/mo (annual)', priceValue: 8,
+    score: 7.1, scores: { ease: 8.2, features: 8.6, value: 6.8, support: 4.8 },
+    bestFor: 'Creators making short social clips who want many models in one app.',
+    pros: ['Cheap entry plan', 'Many partner video models on Pro and up', 'Off-peak and preview modes save credits', 'Daily free credits'],
+    cons: ['Trustpilot 2.1 with 65% one-star', 'Credits are spent on failed or off-prompt clips', 'Membership credits reset every 30 days', 'Commercial use only for paid outputs from PixVerse models'],
+    features: ['Text to video', 'Image to video', 'Partner models', 'Templates and effects', 'Batch generation', 'API'],
+    alternatives: ['runway', 'invideo'], affiliateUrl: 'https://motivaiprivatelimited.sjv.io/c/6833997/3811144/49478'
+  }),
+  t({
     slug: 'tripo', name: 'Tripo', vendor: 'Holymolly Ltd', category: 'ai-tools', sub: 'ai-3d',
     color: '#1D4ED8', website: 'https://www.tripo3d.ai',
     tagline: 'Generates textured, riggable 3D models from images or text in seconds.',

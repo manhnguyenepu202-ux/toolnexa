@@ -7,5 +7,7 @@ module.exports = [
   { slug: 'medo', name: 'MeDo', website: 'https://medo.dev', affiliateUrl: 'https://sailaiprivatelimited.pxf.io/OYvAMN' },
   { slug: 'kommodo', name: 'Kommodo', website: 'https://kommodo.ai', affiliateUrl: 'https://kommodo.ai/?via=tatsuki' },
   { slug: 'context-dev', name: 'Context.dev', website: 'https://context.dev', affiliateUrl: 'https://link.context.dev/harry-johnson' },
+  { slug: 'verdent', name: 'Verdent', website: 'https://www.verdent.ai', affiliateUrl: 'https://coderdecktechnologieshklimited.sjv.io/c/6833997/3917596/53578' },
+  { slug: 'pacdora', name: 'Pacdora', website: 'https://www.pacdora.com', affiliateUrl: 'https://pacdora.sjv.io/c/6833997/2114187/26804' },
   { slug: 'toolsaday', name: 'Toolsaday', website: 'https://toolsaday.com', affiliateUrl: 'https://toolsaday.com/writing/email-generator?via=Tatsuki' }
 ];
