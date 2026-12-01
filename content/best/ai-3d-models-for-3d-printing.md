@@ -5,7 +5,7 @@ updated: 2026-11-15
 evidence: research
 ---
 
-*Affiliate note: ToolKenzon may earn a commission if you buy through some Visit buttons on this page, including Tripo. It costs you nothing extra and doesn't change our picks.*
+*Affiliate note: ToolKenzon may earn a commission if you buy through some Visit buttons on this page, including Tripo, Meshy and Rodin. It costs you nothing extra and doesn't change our picks.*
 
 ## The short answer
 

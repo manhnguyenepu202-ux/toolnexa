@@ -5,7 +5,7 @@ updated: 2026-11-15
 evidence: research
 ---
 
-*Affiliate note: ToolKenzon may earn a commission through the Tripo link on this page. Rodin is not an affiliate partner, and we recommend it for some readers.*
+*Affiliate note: ToolKenzon may earn a commission through the Tripo and Rodin links on this page. It costs you nothing extra and it doesn't change our verdict.*
 
 ## How we evaluated this
 

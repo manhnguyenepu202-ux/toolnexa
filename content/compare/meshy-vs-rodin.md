@@ -5,7 +5,7 @@ updated: 2026-11-15
 evidence: research
 ---
 
-*Affiliate note: neither Meshy nor Rodin pays ToolKenzon a commission. If you want the cheapest per-model option, see [Tripo](/tools/tripo), which is an affiliate partner.*
+*Affiliate note: ToolKenzon may earn a commission through the Meshy and Rodin links on this page. It costs you nothing extra and it doesn't change our verdict.*
 
 ## How we evaluated this
 

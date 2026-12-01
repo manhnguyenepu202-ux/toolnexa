@@ -239,7 +239,7 @@ module.exports = [
     pros: ['Strong Trustpilot record', 'Print tools and slicer integrations', 'Credits refunded on failed tasks'],
     cons: ['Fewer credits per dollar than Tripo', 'Free plan downloads are very limited', 'Billing and cancellation complaints recur'],
     features: ['Text to 3D', 'Image to 3D', 'AI texturing', 'Print repair', 'Animation library', 'API', 'Slicer and DCC plugins'],
-    alternatives: ['tripo']
+    alternatives: ['tripo'], affiliateUrl: 'https://meshy.sjv.io/c/6833997/3948820/54581'
   }),
   t({
     slug: 'rodin', name: 'Rodin (Hyper3D)', vendor: 'Deemos Technologies', category: 'ai-tools', sub: 'ai-3d',
@@ -252,7 +252,7 @@ module.exports = [
     pros: ['Native quad-mesh output', '4K PBR texture maps', 'Pay for the results you keep', 'Plugins for Blender, Unity and Unreal'],
     cons: ['Higher entry price than Tripo or Meshy', 'Payments are non-refundable', 'Cancellation complaints on Trustpilot', 'STL exports may need repair before printing'],
     features: ['Image to 3D', 'Text to 3D', 'Quad mesh', 'PBR textures', 'API and plugins'],
-    alternatives: ['tripo', 'meshy']
+    alternatives: ['tripo', 'meshy'], affiliateUrl: 'https://deemoscorporation.sjv.io/c/6833997/3895845/52860'
   }),
   t({
     slug: 'vista-social', name: 'Vista Social', vendor: 'Vista Social LLC', category: 'saas', sub: 'social-media',

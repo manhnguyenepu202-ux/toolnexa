@@ -5,7 +5,7 @@ updated: 2026-11-05
 evidence: research
 ---
 
-*Affiliate note: ToolKenzon may earn a commission through the Tripo link on this page. Meshy is not an affiliate partner here, and we think it's the better choice for some readers.*
+*Affiliate note: ToolKenzon may earn a commission through the Tripo and Meshy links on this page. It costs you nothing extra and it doesn't change our verdict.*
 
 ## How we evaluated this
 
