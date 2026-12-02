@@ -557,6 +557,10 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
 .site-footer a { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--primary); }
 .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); }
+.site-footer .footer-social { grid-auto-flow: column; justify-content: start; gap: 10px; margin-top: 18px; }
+.site-footer .footer-social a { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--border); color: var(--fg-2); background: var(--card); transition: background .15s, color .15s, border-color .15s; }
+.site-footer .footer-social svg { width: 18px; height: 18px; fill: currentColor; }
+.site-footer .footer-social a:hover { background: var(--primary); border-color: var(--primary); color: #fff; }
 .footer-bottom p { margin: 0; }
 .footer-legal { display: flex !important; flex-wrap: wrap; gap: 18px !important; }
 @media (max-width: 1000px) { .footer-grid { grid-template-columns: repeat(3, 1fr); } .footer-brand { grid-column: 1 / -1; } }
