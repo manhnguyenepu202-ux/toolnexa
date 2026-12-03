@@ -62,7 +62,20 @@ async function postInstagram(acc, image, caption) {
   return p.id;
 }
 
+async function checkAccounts() {
+  const accounts = JSON.parse(process.env.SOCIAL_ACCOUNTS || '[]');
+  if (!accounts.length) { console.log('SOCIAL_ACCOUNTS not set (check skipped)'); return; }
+  for (const acc of accounts) {
+    try {
+      const fb = await (await fetch(`${API}/${acc.fbPageId}?fields=name&access_token=${acc.fbToken}`)).json();
+      const ig = acc.igUserId ? await (await fetch(`${API}/${acc.igUserId}?fields=username&access_token=${acc.fbToken}`)).json() : {};
+      console.log(`check ${acc.name}: FB ${fb.name ? 'OK (' + fb.name + ')' : 'FAIL ' + (fb.error && fb.error.message)}; IG ${ig.username ? 'OK (@' + ig.username + ')' : acc.igUserId ? 'FAIL ' + (ig.error && ig.error.message) : 'n/a'}`);
+    } catch (err) { console.log(`check ${acc.name}: error ${err.message}`); }
+  }
+}
+
 (async () => {
+  if (!DRY) await checkAccounts();
   const entries = links.filter((e) => e.date === today);
   if (!entries.length) { console.log(`No entry dated ${today}.`); return; }
   const accounts = DRY && !process.env.SOCIAL_ACCOUNTS
