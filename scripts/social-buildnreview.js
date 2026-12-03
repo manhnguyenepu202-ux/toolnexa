@@ -21,5 +21,9 @@ module.exports = [
   { date: '2026-12-18', path: '/en/review/bambu-lab-a1/', amazon: 'https://link.amazon/B0hnbdHc9',
     image: 'https://store.bblcdn.com/s6/default/7e6a1a99e1cf422e8028e4794fafdc44/A1-compressed.jpg',
     blurb: "Shopping for a first printer? The Bambu Lab A1 brings the A1 mini's automatic calibration and quick-swap nozzle to a 256 mm bed. Tom's Hardware found it noticeably quieter than most speed printers. The trade-offs: an open frame and a bulky AMS Lite.",
-    hashtags: '#ad #3dprinting #bambulab #bambulaba1 #beginner3dprinting' }
+    hashtags: '#ad #3dprinting #bambulab #bambulaba1 #beginner3dprinting' },
+  { date: '2026-12-20', path: '/en/review/creality-sparkx-i7-combo/', amazon: 'https://link.amazon/B02LyMTVj',
+    image: 'https://buildnreview.com/pins/creality-sparkx-i7-combo-photo.jpg',
+    blurb: "Curious about budget multicolor printing? The Creality SPARKX i7 Combo pairs a compact open-frame printer with the CFS Lite filament system, a 260 x 260 x 255 mm build volume and an AI camera, according to its listing. The open frame suits PLA and PETG better than warp-prone filaments. Our page is a spec-based preview.",
+    hashtags: '#ad #3dprinting #creality #sparkxi7 #multicolor3dprinting' }
 ];
