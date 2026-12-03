@@ -1,8 +1,8 @@
 ---
-title: Black Friday 2026 AI & SaaS Deals Tracker: What's Confirmed and What to Expect
-description: Black Friday 2026 is November 27, Cyber Monday November 30. We track AI video, 3D, meeting-note and SaaS tools: last year's real discounts, this year's confirmed offers, and how to avoid subscription traps.
+title: Black Friday 2026 AI & SaaS Deals: What Was Reported and What to Do Now
+description: Black Friday and Cyber Monday 2026 have passed. See what was reported for AI video, 3D and meeting-note tools, what we saw on December 3, and how to buy without a sale.
 date: 2026-11-15
-updated: 2026-11-17
+updated: 2026-12-03
 category: ai-tools
 type: guide
 author: ToolKenzon Editorial
@@ -14,37 +14,35 @@ color: #111827
 
 *Affiliate note: ToolKenzon may earn a commission if you buy through links on this page. It costs you nothing extra. We only list a discount as confirmed when the vendor has published it.*
 
-**Last checked: November 24, 2026.** We'll update this page as offers go live. Black Friday falls on **Friday, November 27, 2026**, and Cyber Monday on **Monday, November 30**. Many software deals start a few days earlier and run into early December.
+**Last checked: December 3, 2026.** Black Friday (November 27) and Cyber Monday (November 30) have passed. Don't count on any offer below still working: check the price at checkout before you pay.
 
 ## The quick version
 
-- **First 2026 offers are appearing.** Deal sites now report Fliki's 50% off annual plans from November 24 and an OpusClip "Cyber Month" offer of up to 65% off. Neither is on the vendor's own page yet, so treat them as expected, not confirmed.
-- **Still unconfirmed on November 24:** we found no 2026 offer on the vendors' own pages for any tool below. Fliki's reported start date is today, so check its price link before you buy.
-- **InVideo:** no Black Friday deal announced yet, but its annual plans already cost about half the monthly price, so a Black Friday cut may be small.
-- **Last year's best patterns:** 50% off yearly plans (Fliki) and up to 65% off annual Pro (OpusClip, as reported by deal sites).
-- **Some tools don't discount at all.** Tripo reportedly ran no extra Black Friday discount in 2025, so don't delay a purchase you need now on the hope of one.
-- **Most Black Friday software deals are annual plans.** A "50% off" deal still means paying for a full year upfront.
+- **OpusClip:** on December 3 we saw no sale banner in the part of its pricing page we could read. Pro was $29 monthly, or $174 billed yearly.
+- **Fliki:** on December 3 we saw no sale banner or code on its pricing page, only a standard 25% off for annual billing. Deal sites disagreed on the sale's end date: some said December 2, others said none was published.
+- **InVideo:** a deal site listed 50% off annual plans until November 30.
+- **Most Black Friday software deals were annual plans.** If you missed one, starting monthly lets you test the tool before paying for a year.
 
-## AI tool deals we're tracking
+## What was reported in 2026
 
-| Tool | What it does | Black Friday 2025 | 2026 status | Price |
-|---|---|---|---|---|
-| [Fliki](/tools/fliki) | Script to narrated video | 50% off yearly plans, code FLIKIBLACKFRIDAY50 | Reported: 50% off annual plans from Nov 24, same code (deal sites) | [Check price](/go/fliki) |
-| [OpusClip](/tools/opusclip) | Clip long videos into Shorts | 65% off annual Pro (reported) | Reported: up to 65% off for "Cyber Month" (deal sites) | [Check price](/go/opusclip) |
-| [Krisp](/tools/krisp) | Noise cancellation + AI notes | 30% off annual plans (reported; sources conflict) | Not announced yet | [Check price](/go/krisp) |
-| [InVideo](/tools/invideo) | AI video editor | Ran a Black Friday deal; terms varied | No deal announced yet; annual plans already ~50% below monthly | [Check price](/go/invideo) |
-| [Tripo](/tools/tripo) | AI 3D model generator | No extra discount reported | Not announced yet | [Check price](/go/tripo) |
-| [Submagic](/tools/submagic) | AI captions | 50% off annual plans for 48 hours (reported) | Not announced yet | [Check price](/go/submagic) |
-| [Notta](/tools/notta) | Multilingual transcription | No software deal found | Not announced yet | [Check price](/go/notta) |
-| [FocuSee](/tools/focusee) | Auto-zoom screen recorder | No record found | Not announced yet | [Check price](/go/focusee) |
+| Tool | What it does | Reported for Black Friday 2026 | Price |
+|---|---|---|---|
+| [Fliki](/tools/fliki) | Script to narrated video | 50% off annual Standard and Premium with a code (deal sites) | [Check price](/go/fliki) |
+| [OpusClip](/tools/opusclip) | Clip long videos into Shorts | Up to 65% off for "Cyber Month" (deal sites) | [Check price](/go/opusclip) |
+| [InVideo](/tools/invideo) | AI video editor | 50% off annual plans until November 30 (deal site) | [Check price](/go/invideo) |
+| [Krisp](/tools/krisp) | Noise cancellation + AI notes | We didn't confirm an offer | [Check price](/go/krisp) |
+| [Tripo](/tools/tripo) | AI 3D model generator | We didn't confirm an offer | [Check price](/go/tripo) |
+| [Submagic](/tools/submagic) | AI captions | We didn't confirm an offer | [Check price](/go/submagic) |
+| [Notta](/tools/notta) | Multilingual transcription | We didn't confirm an offer | [Check price](/go/notta) |
+| [FocuSee](/tools/focusee) | Auto-zoom screen recorder | We didn't confirm an offer | [Check price](/go/focusee) |
 
-"Check price" links are affiliate links and open the vendor's own page, where the current price is shown. "Reported" means a deal site listed the offer but we couldn't confirm it on the vendor's own page. "No record found" doesn't mean there was no sale, only that we couldn't verify one.
+"Check price" links are affiliate links and open the vendor's own page, where the current price is shown. "Deal site" means a third party listed the offer and we didn't confirm it on the vendor's own page.
 
-## Should you wait for Black Friday?
+## Should you buy now or wait for another sale?
 
-**Wait if** you're about to buy an annual plan of a tool with a Black Friday track record, like Fliki or OpusClip. Twelve days is a short wait for a possible 50% saving.
+**Buy now if** you need the tool for work this week. Start on the free tier or a monthly plan, and move to yearly once you know you'll use it.
 
-**Don't wait if** you need the tool for work this week, or the tool rarely discounts. Start on the monthly plan or free tier now, and switch to a yearly plan if a deal appears. For Tripo, read [our Tripo review](/tools/tripo) for the real cost per model.
+**Wait if** you only want an annual plan at a discount and have no deadline. We can't say when the next sale will be. For Tripo, read [our Tripo review](/tools/tripo) for the real cost per model.
 
 ## How to spot a real software deal
 
@@ -60,33 +58,26 @@ color: #111827
 - **Short-form video:** see [best AI video tools for creators](/best/ai-video-tools-for-creators).
 - **Meeting notes:** see [best AI meeting note takers](/best/ai-meeting-note-takers).
 
-Shopping for a 3D printer or laser engraver this Black Friday? Our sister site [BuildNReview tracks Black Friday prices](https://buildnreview.com/en/black-friday/) on Snapmaker, Creality, Anycubic and more.
+Shopping for a 3D printer or laser engraver? See our sister site [BuildNReview](https://buildnreview.com/).
 
 ## FAQ
 
-### When is Black Friday 2026?
+### When was Black Friday 2026?
 
-Friday, November 27, 2026. Cyber Monday is Monday, November 30. Many software sales start around November 20–24 and some run into December.
+Friday, November 27, 2026. Cyber Monday was Monday, November 30.
 
-### Do AI tools have Black Friday sales?
+### Are any AI tool Black Friday deals still live?
 
-Many do. Last year Fliki offered 50% off yearly plans, and deal sites reported 65% off OpusClip's annual Pro plan. Others, such as Tripo, reportedly didn't add an extra discount.
+Some sellers may extend offers into December, but we haven't confirmed any for the tools on this page. The price shown at checkout is the one that counts.
 
 ### Are lifetime deals worth it?
 
 Sometimes, but be careful. A lifetime deal is only worth it if the company stays in business and keeps the features you paid for. Check what "lifetime" covers before buying.
 
-### Will this page be updated?
-
-Yes. We re-check vendor pages during Black Friday week and update the table with confirmed 2026 offers.
-
 ## Sources
 
-- [Fliki's own Black Friday 2025 roundup](https://fliki.ai/blog/black-friday-ai-video-tools)
-- [Saner.AI Black Friday 2025 deals list (OpusClip)](https://www.saner.ai/blogs/best-black-friday-ai-deals)
-- [Taskip Black Friday AI deals tracker](https://taskip.net/black-friday-ai-deals/)
-- [Feisworld on Krisp's 2025 offer](https://www.feisworld.com/blog/category/offers)
-- [ColorMango Tripo deal history](https://www.colormango.com/product/tripo-ai_158556.html)
-- [BloggingX on Submagic's 2025 offer](https://bloggingx.com/submagic-black-friday/)
-- [Aliteq on InVideo's own pages, Nov 13, 2026](https://aliteq.com/invideo-promo-code)
-- [EngageBay Black Friday SaaS deals 2026 (dates)](https://www.engagebay.com/blog/black-friday-saas-deals/)
+- [OpusClip pricing, checked December 3, 2026](https://opus.pro/pricing)
+- [Fliki pricing, checked December 3, 2026](https://fliki.ai/pricing)
+- [The Tool Nerd: Black Friday 2026 AI deals (InVideo, Fliki)](https://www.thetoolnerd.com/p/black-friday-ai-software-deals-2026)
+- [Zendo: Black Friday SaaS deals 2026 (Fliki end date)](https://getzendo.io/blog/black-friday-saas-deals/)
+- [Pixara: Black Friday AI deals 2026 (OpusClip)](https://www.pixara.ai/blogs/best-black-friday-ai-deals-2026)
