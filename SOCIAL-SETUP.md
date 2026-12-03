@@ -1,0 +1,25 @@
+# Automatic social posting (Facebook Page + Instagram)
+
+Every day at 23:00 Japan time a GitHub Action runs `scripts/social-post.js`. It posts the entry in
+`src/data/social-links.js` whose `date` is today to every account in the `SOCIAL_ACCOUNTS` secret, then records it
+in `social-posted.json` so nothing posts twice. To publish a new post: add one line to `social-links.js`
+(date, title, path, image, optional `blurb` and `hashtags`) and push. Nothing else.
+
+## One-time setup
+
+1. https://developers.facebook.com → My Apps → Create app (type: Business). Add products
+   "Facebook Login for Business" and "Instagram Graph API". Keep the app in Development mode:
+   it can post to Pages you administer.
+2. In Graph API Explorer pick the app, then generate a User token with permissions:
+   `pages_show_list, pages_read_engagement, pages_manage_posts, instagram_basic, instagram_content_publish,
+   business_management`. Choose the Pages when asked.
+3. Turn it into a long-lived Page token (never expires):
+   - long-lived user token: `GET /oauth/access_token?grant_type=fb_exchange_token&client_id=APP_ID&client_secret=APP_SECRET&fb_exchange_token=USER_TOKEN`
+   - page tokens: `GET /me/accounts?access_token=LONG_USER_TOKEN` → copy each Page's `id` and `access_token`
+   - Instagram id: `GET /PAGE_ID?fields=instagram_business_account&access_token=PAGE_TOKEN`
+4. GitHub repo → Settings → Secrets and variables → Actions → New secret `SOCIAL_ACCOUNTS`:
+   `[{"name":"ToolKenzon","fbPageId":"PAGE_ID","fbToken":"PAGE_TOKEN","igUserId":"IG_ID"}]`
+   Add more objects to post to more Pages. Never paste tokens in chat or commit them.
+5. Actions tab → "Daily social post" → Run workflow once to test.
+
+Instagram must be a Business/Creator account linked to the Page. Images must be public URLs (the cards on the site).

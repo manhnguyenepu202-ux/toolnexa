@@ -1,0 +1,89 @@
+#!/usr/bin/env node
+/*
+ * Daily social poster: Facebook Page + Instagram via the Meta Graph API.
+ * Reads src/data/social-links.js, posts the entry whose `date` is today (Japan time),
+ * and records what it posted in social-posted.json so nothing is posted twice.
+ *
+ * Accounts come from the SOCIAL_ACCOUNTS environment variable (a GitHub secret), a JSON array:
+ *   [{"name":"ToolKenzon","fbPageId":"...","fbToken":"<page token>","igUserId":"..."}]
+ * Add more objects to post to more Pages. igUserId is optional (the IG token is the same Page token).
+ *
+ * Usage:  node scripts/social-post.js            post today's entry
+ *         DRY_RUN=1 node scripts/social-post.js  print what would be posted, send nothing
+ *         DATE=2026-12-07 node ...               override the date (testing)
+ */
+const fs = require('fs');
+const path = require('path');
+
+const SITE = process.env.SITE_URL || 'https://toolkenzon.com';
+const API = 'https://graph.facebook.com/v21.0';
+const STATE = path.join(__dirname, '..', 'social-posted.json');
+const DRY = !!process.env.DRY_RUN;
+const links = require('../src/data/social-links.js');
+
+const jstDate = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+const today = process.env.DATE || jstDate();
+
+const posted = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : {};
+const DISCLOSURE = 'ToolKenzon may earn a commission if you buy through our links.';
+const NOT_TESTED = "We haven't tested it hands-on; this is based on vendor pages and published reviews.";
+
+const captions = (e) => {
+  const tags = e.hashtags || '#AItools #SaaS #Reviews';
+  const body = e.blurb || e.title;
+  const url = `${SITE}${e.path}`;
+  return {
+    fb: `${body}\n\nOur review: ${url}\n\n${e.notTested === false ? '' : NOT_TESTED + '\n\n'}${DISCLOSURE}\n\n${tags}`,
+    ig: `${body}\n\n📖 Link in bio\n\n${e.notTested === false ? '' : NOT_TESTED + '\n\n'}${DISCLOSURE}\n\n${tags}`
+  };
+};
+
+async function call(url, params) {
+  const r = await fetch(url, { method: 'POST', body: new URLSearchParams(params) });
+  const j = await r.json();
+  if (!r.ok || j.error) throw new Error(`${url.replace(API, '')}: ${JSON.stringify(j.error || j)}`);
+  return j;
+}
+
+async function postFacebook(acc, image, caption) {
+  const j = await call(`${API}/${acc.fbPageId}/photos`, { url: image, caption, published: 'true', access_token: acc.fbToken });
+  return j.post_id || j.id;
+}
+
+async function postInstagram(acc, image, caption) {
+  const c = await call(`${API}/${acc.igUserId}/media`, { image_url: image, caption, access_token: acc.fbToken });
+  for (let i = 0; i < 10; i++) { // wait for the container to finish processing
+    const s = await (await fetch(`${API}/${c.id}?fields=status_code&access_token=${acc.fbToken}`)).json();
+    if (s.status_code === 'FINISHED') break;
+    if (s.status_code === 'ERROR') throw new Error('IG container error ' + JSON.stringify(s));
+    await new Promise((r) => setTimeout(r, 3000));
+  }
+  const p = await call(`${API}/${acc.igUserId}/media_publish`, { creation_id: c.id, access_token: acc.fbToken });
+  return p.id;
+}
+
+(async () => {
+  const entries = links.filter((e) => e.date === today);
+  if (!entries.length) { console.log(`No entry dated ${today}.`); return; }
+  const accounts = DRY && !process.env.SOCIAL_ACCOUNTS
+    ? [{ name: 'DRY-RUN', fbPageId: 'x', fbToken: 'x', igUserId: 'x' }]
+    : JSON.parse(process.env.SOCIAL_ACCOUNTS || '[]');
+  if (!accounts.length) throw new Error('SOCIAL_ACCOUNTS is empty');
+  let failed = false;
+  for (const e of entries) {
+    const image = `${SITE}${e.image}`;
+    const { fb, ig } = captions(e);
+    for (const acc of accounts) {
+      for (const [net, fn, text, id] of [['fb', postFacebook, fb, acc.fbPageId], ['ig', postInstagram, ig, acc.igUserId]]) {
+        if (!id) continue;
+        const key = `${e.date}|${e.path}|${acc.name}|${net}`;
+        if (posted[key]) { console.log('skip (already posted):', key); continue; }
+        if (DRY) { console.log(`--- [DRY] ${key}\nimage: ${image}\n${text}\n`); continue; }
+        try { posted[key] = { id: await fn(acc, image, text), at: new Date().toISOString() }; console.log('posted:', key); }
+        catch (err) { failed = true; console.error('FAILED:', key, err.message); }
+      }
+    }
+  }
+  if (!DRY) fs.writeFileSync(STATE, JSON.stringify(posted, null, 2) + '\n');
+  if (failed) process.exit(1);
+})();
