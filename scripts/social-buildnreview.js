@@ -24,6 +24,6 @@ module.exports = [
     hashtags: '#ad #3dprinting #bambulab #bambulaba1 #beginner3dprinting' },
   { date: '2026-12-20', path: '/en/review/creality-sparkx-i7-combo/', amazon: 'https://link.amazon/B02LyMTVj',
     image: 'https://buildnreview.com/pins/creality-sparkx-i7-combo-photo.jpg',
-    blurb: "Curious about budget multicolor printing? The Creality SPARKX i7 Combo pairs a compact open-frame printer with the CFS Lite filament system, a 260 x 260 x 255 mm build volume and an AI camera, according to its listing. The open frame suits PLA and PETG better than warp-prone filaments. Our page is a spec-based preview.",
+    blurb: "Curious about budget multicolor printing? The Creality SPARKX i7 Combo pairs a compact open-frame printer with the CFS Lite filament system, a 260 x 260 x 255 mm build volume and an AI camera. Published reviews on our page praise the easy setup; FauxHammer also hit jams and color bleed on a pre-release unit.",
     hashtags: '#ad #3dprinting #creality #sparkxi7 #multicolor3dprinting' }
 ];
