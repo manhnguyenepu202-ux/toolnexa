@@ -46,7 +46,7 @@ const bnrCaptions = (e) => {
   const amazon = e.amazon ? `See it on Amazon: ${e.amazon}\n\n` : '';
   const disclosure = e.amazon ? 'As an Amazon Associate we earn from qualifying purchases.' : 'BuildNReview may earn a commission if you buy through our links.';
   return {
-    fb: `${e.blurb}\n\nOur review: ${BNR_SITE}${e.path}\n\n${amazon}${note}\n\n${disclosure}\n\n${tags}`,
+    fb: `${e.blurb}\n\nOur review: ${BNR_SITE}${e.path}?utm_source=facebook&utm_medium=social&utm_campaign=bnr_dec\n\n${amazon}${note}\n\n${disclosure}\n\n${tags}`,
     ig: `${e.blurb}\n\n📖 Review: buildnreview.com (link in bio)\n\n${note}\n\n${disclosure}\n\n${tags}`
   };
 };
