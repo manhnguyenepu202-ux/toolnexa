@@ -19,7 +19,9 @@ in `social-posted.json` so nothing posts twice. To publish a new post: add one l
    - Instagram id: `GET /PAGE_ID?fields=instagram_business_account&access_token=PAGE_TOKEN`
 4. GitHub repo → Settings → Secrets and variables → Actions → New secret `SOCIAL_ACCOUNTS`:
    `[{"name":"ToolKenzon","fbPageId":"PAGE_ID","fbToken":"PAGE_TOKEN","igUserId":"IG_ID"}]`
-   Add more objects to post to more Pages. Never paste tokens in chat or commit them.
+   For two Pages:
+   `[{"name":"ToolKenzon","fbPageId":"1339109932629192","fbToken":"TOOLKENZON_PAGE_TOKEN","igUserId":"17841449628291478"},{"name":"BuildNReview","fbPageId":"1498610306661430","fbToken":"BUILDNREVIEW_PAGE_TOKEN","igUserId":"17841461695597288"}]`
+   Each name only receives its own site's posts (BuildNReview queue: `scripts/social-buildnreview.js`). Never paste tokens in chat or commit them.
 5. Actions tab → "Daily social post" → Run workflow once to test.
 
 Instagram must be a Business/Creator account linked to the Page. Images must be public URLs (the cards on the site).
