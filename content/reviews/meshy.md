@@ -1,7 +1,7 @@
 ---
 title: Meshy AI Review (2026): The Best AI 3D Tool for 3D Printing?
 description: Meshy turns text and images into textured 3D models with print repair and slicer plugins. Here's what a finished model really costs, and who should pick Tripo instead.
-updated: 2026-12-01
+updated: 2026-12-03
 evidence: research
 ---
 
@@ -65,8 +65,6 @@ Meshy's own pricing FAQ says payments are generally non-refundable and only refu
 | Studio (teams) | $70/seat | 5,500 | Private, customer-owned |
 
 The pricing page says Pro makes "up to 100 assets". That's the bare-generation figure. A textured model costs about 35 credits (25 to generate with Meshy 7, plus 10 to texture), so Pro gives about **28 finished models**, and Premium about 85.
-
-**Black Friday:** when we checked on December 1, Meshy showed up to 50% off yearly plans (40% on Pro, 50% on Premium, 20% on Ultra) plus two extra months for new users, running November 23 to December 2, 2026. If you were going to pay yearly anyway, this is the time.
 
 **Which plan should you pick?** Pro, monthly, to start. Premium is the better deal per credit once you regularly run out.
 
