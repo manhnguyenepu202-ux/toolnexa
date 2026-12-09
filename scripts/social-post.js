@@ -64,8 +64,19 @@ async function call(url, params) {
   return j;
 }
 
+// Posting to a Page needs a PAGE access token. If SOCIAL_ACCOUNTS holds a user token, Graph returns the Page's own
+// token for /{pageId}?fields=access_token; if that is unavailable we fall back to the stored token.
+async function pageToken(acc) {
+  try {
+    const j = await (await fetch(`${API}/${acc.fbPageId}?fields=access_token&access_token=${acc.fbToken}`)).json();
+    if (j.access_token) return j.access_token;
+  } catch (err) { /* fall back below */ }
+  return acc.fbToken;
+}
+
 async function postFacebook(acc, image, caption) {
-  const j = await call(`${API}/${acc.fbPageId}/photos`, { url: image, caption, published: 'true', access_token: acc.fbToken });
+  const token = await pageToken(acc);
+  const j = await call(`${API}/${acc.fbPageId}/photos`, { url: image, caption, published: 'true', access_token: token });
   return j.post_id || j.id;
 }
 
