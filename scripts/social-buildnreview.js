@@ -44,5 +44,13 @@ module.exports = [
   { date: '2026-12-30', path: '/en/review/bambu-lab-p2s/',
     image: 'https://buildnreview.com/social/bambu-lab-p2s-social.jpg',
     blurb: "Bambu Lab's P2S adds a touchscreen, a quick-swap nozzle, a 1080p AI camera and a stronger extruder to the mid-range CoreXY line. Tom's Hardware gave it an Editor's Choice; our page also covers what it still doesn't do.",
-    hashtags: '#ad #3dprinting #bambulab #bambulabp2s #3dprinter' }
+    hashtags: '#ad #3dprinting #bambulab #bambulabp2s #3dprinter' },
+  { date: '2027-01-01', path: '/en/blog/what-can-a-diode-laser-cut-and-engrave/',
+    image: 'https://buildnreview.com/social/what-can-a-diode-laser-cut-and-engrave-social.jpg',
+    blurb: "What can a hobby diode laser actually cut? Wood, card, felt and dark acrylic are the easy wins. Clear acrylic is a trap, and PVC or vinyl must never go under the beam. Our materials guide sorts it out.",
+    hashtags: '#ad #laserengraver #diodelaser #lasercutting #makersgonnamake' },
+  { date: '2027-01-03', path: '/en/blog/laser-air-assist-explained/',
+    image: 'https://buildnreview.com/social/laser-air-assist-explained-social.jpg',
+    blurb: "Do you need air assist on a laser engraver? Guides say it matters most when cutting, where it clears smoke and reduces flare-ups. For light engraving a gentle stream often does. It never replaces watching the cut.",
+    hashtags: '#ad #laserengraver #airassist #lasercutting #diodelaser' }
 ];
