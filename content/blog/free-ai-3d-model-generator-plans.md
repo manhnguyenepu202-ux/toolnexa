@@ -94,6 +94,19 @@ Rodin charges by result: you look at a preview first and spend on the ones you k
 5. **Repair instead of regenerating** when the shape is right and only the mesh is broken. Our [repair guide](/blog/fix-ai-3d-models-for-printing) gives the order of steps.
 6. **Check the export screen early.** Find out which formats your plan can download before you invest time.
 
+## A one-hour test plan before you pay
+
+Use free credits to answer one question: can this tool make the kind of object you need? A short, fixed test is more useful than random experiments.
+
+1. **Pick one real object** from your own shelf. Choose something with a thin part, such as a handle or an ear, and a back that differs from the front.
+2. **Take one clean photo** and use that same file in each tool you try.
+3. **Write down what you see** before exporting: the shape of the back, any floating pieces, and how the thin part came out.
+4. **Check the export screen.** Note which formats and model versions your plan lets you take away.
+5. **Slice one result.** Open it in your slicer, set a real height and look through the layers. A model that looks good in the viewer can still have walls too thin to print.
+6. **Count your cost.** Note the credits one usable model took, including retries.
+
+If none of the three handles your object, paying for a bigger plan will mostly buy more attempts at the same problem. Try more views or a better photo first. For parts that must fit something, use CAD instead.
+
 ## Can you sell prints made on a free plan?
 
 | Tool | Free-plan prints | What to do before selling |
