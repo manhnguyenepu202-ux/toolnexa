@@ -360,28 +360,57 @@ def scene_ai_print_license(c):
     return s
 
 
+def shot(name, x, y, w, h, rot=0):
+    # A real screenshot (public/img/shots) inside a browser window.
+    data = base64.b64encode((ROOT / "public" / "img" / "shots" / f"{name}.jpg").read_bytes()).decode()
+    cid = f"s-{name}"
+    s = f'<g transform="rotate({rot} {x + w / 2} {y + h / 2})">' + card(x, y, w, h + 44, r=22)
+    for i, col in enumerate(["#F87171", "#FBBF24", "#34D399"]):
+        s += f'<circle cx="{x + 28 + i * 28}" cy="{y + 23}" r="8" fill="{col}"/>'
+    s += f'<defs><clipPath id="{cid}"><rect x="{x}" y="{y + 44}" width="{w}" height="{h}"/></clipPath></defs>'
+    s += f'<image x="{x}" y="{y + 44}" width="{w}" height="{h}" clip-path="url(#{cid})" preserveAspectRatio="xMidYMin slice" href="data:image/jpeg;base64,{data}"/></g>'
+    return s
+
+
+def label(s, w):
+    return f'<rect x="{600 - w / 2}" y="620" width="{w}" height="80" rx="40" fill="{INK}" filter="url(#sh2)"/>' + text(600, 673, s, 36, fill="#fff", anchor="middle")
+
+
 def scene_fix_ai_model(c):
-    # Before/after: a broken mesh with a hole becomes a closed, printable solid.
-    def mesh(cx, broken):
-        top, l, r, bl, br, bot, mid = (cx, 190), (cx - 170, 290), (cx + 170, 290), (cx - 170, 480), (cx + 170, 480), (cx, 580), (cx, 385)
-        faces = [(top, r, mid, 0.55), (top, mid, l, 0.7), (l, mid, bot, 0.3), (l, bot, bl, 0.2), (mid, r, bot, 0.12), (r, br, bot, 0.05)]
-        out = ""
-        for i, (a, b, d, t) in enumerate(faces):
-            pts = " ".join(f"{x},{y}" for x, y in (a, b, d))
-            if broken and i in (1, 4):
-                out += f'<polygon points="{pts}" fill="#FEE2E2" stroke="{RED}" stroke-width="7" stroke-dasharray="16 12" stroke-linejoin="round"/>'
-            else:
-                out += f'<polygon points="{pts}" fill="{mix(c, "#FFFFFF", t)}" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>'
-        return out
-    s = card(70, 110, 470, 540, r=34) + card(660, 110, 470, 540, r=34)
-    s += mesh(305, True) + mesh(895, False)
-    s += f'<circle cx="505" cy="150" r="46" fill="{RED}" filter="url(#sh2)"/><path d="M505 126 v30 M505 174 v1" stroke="#fff" stroke-width="12" stroke-linecap="round"/>'
-    s += badge(1095, 150, 46, GREEN, "check")
-    s += f'<circle cx="600" cy="380" r="52" fill="{INK}" filter="url(#sh2)"/><path d="M574 380 h46 M600 358 l24 22 l-24 22" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    return shot("blender-3d-print-toolbox", 150, 60, 900, 505) + label("Fix before you print", 520)
+
+
+def scene_verdent(c):
+    return shot("verdent", 120, 55, 960, 600)
+
+
+def scene_pacdora(c):
+    return shot("pacdora", 120, 55, 960, 600)
+
+
+def scene_chatcut(c):
+    return shot("chatcut", 140, 45, 920, 525) + label("6 alternatives compared", 580)
+
+
+def scene_emergent_lovable(c):
+    return (shot("emergent", 50, 130, 540, 380, -3) + shot("lovable", 610, 190, 540, 380, 3) +
+            f'<circle cx="600" cy="370" r="62" fill="{INK}" filter="url(#sh2)"/>' + text(600, 387, "VS", 46, fill="#fff", anchor="middle"))
+
+
+def scene_black_friday(c):
+    s = text(600, 190, "BLACK FRIDAY 2026", 82, fill="#fff", anchor="middle")
+    s += text(600, 260, "AI &amp; SaaS deals", 42, fill="#CBD5E1", anchor="middle")
+    for i, slug in enumerate(["tripo", "opusclip", "fliki", "invideo", "submagic", "meshy"]):
+        s += logo_badge(360 + (i % 3) * 240, 400 + (i // 3) * 190, 80, slug)
     return s
 
 
 SCENES = {
+    "verdent-first-look": scene_verdent,
+    "pacdora-first-look": scene_pacdora,
+    "chatcut-alternatives": scene_chatcut,
+    "emergent-vs-lovable": scene_emergent_lovable,
+    "black-friday-ai-saas-deals-2026": scene_black_friday,
     "fix-ai-3d-models-for-printing": scene_fix_ai_model,
     "sell-ai-3d-prints-license": scene_ai_print_license,
     "test-ai-tool-before-you-pay": scene_test_week,

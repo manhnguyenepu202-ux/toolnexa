@@ -13,6 +13,8 @@ cover: sparkles
 
 **The short answer:** if you like ChatCut's "describe the edit" idea but want something different, pick **Descript** for talking-head videos edited through a transcript, **Kapwing** for shared browser projects, and **Canva** when graphics matter more than footage. Pick **invideo** if you want AI help plus detailed manual control.
 
+![ChatCut home page showing the prompt-based video editor](/img/shots/chatcut.jpg "Screenshot: chatcut.io, captured December 10, 2026.")
+
 ## Quick picks
 
 | If you want... | Pick | Why |

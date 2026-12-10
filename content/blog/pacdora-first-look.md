@@ -13,6 +13,8 @@ cover: book
 
 Pacdora lets you pick a box, bag, bottle or pouch, drop your artwork on it and get a realistic 3D mockup, plus the flat dieline you need to print or cut it. For small brands, Etsy sellers and designers, that's a lot of value in a browser tab. But the plan you choose decides what you're allowed to do with the result.
 
+![Pacdora home page with mockup, AI packaging and dieline tools](/img/shots/pacdora.jpg "Screenshot: pacdora.com, captured December 10, 2026.")
+
 ## Why this is a first look, not a review
 
 We haven't scored Pacdora. Most of what's written about it is software-directory listings and Pacdora's own testimonials, and we found little independent testing of how accurate its dielines are in production. We'll publish a full review once there's enough evidence for a fair score.

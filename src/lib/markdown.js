@@ -66,6 +66,11 @@ function render(md, { idPrefix = '' } = {}) {
     let m;
     if (/^\|.*\|$/.test(line.trim())) { flushPara(); flushList(); table.push(line.trim()); continue; }
     flushTable();
+    if ((m = line.match(/^!\[([^\]]*)\]\((\/img\/[^)\s]+)(?:\s+"([^"]*)")?\)$/))) {
+      flushPara(); flushList();
+      html.push(`<figure><img src="${m[2]}" alt="${esc(m[1])}" loading="lazy" decoding="async">${m[3] ? `<figcaption>${inline(m[3])}</figcaption>` : ''}</figure>`);
+      continue;
+    }
     if (!line.trim()) { flushPara(); flushList(); continue; }
     if ((m = line.match(/^(#{2,4})\s+(.*)$/))) {
       flushPara(); flushList();
