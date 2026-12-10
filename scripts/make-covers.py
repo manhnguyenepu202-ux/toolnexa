@@ -73,6 +73,7 @@ COVERS={
 'how-to-choose-email-marketing-software':['brevo','kit','mailerlite','klaviyo'],
 'kommodo-first-look':['kommodo'],'medo-first-look':['medo'],'pacdora-first-look':['pacdora'],'pexo-first-look':['pexo'],
 'sell-ai-3d-prints-license':[tripo,rodin,meshy],
+'photo-to-stl-3d-print':[tripo,'meshy',rodin],
 'test-ai-tool-before-you-pay':['base44','ahaslides','fliki','kommodo'],
 'toolsaday-first-look':['toolsaday'],'verdent-first-look':['verdent'],'vidu-first-look':['vidu'],
 }
