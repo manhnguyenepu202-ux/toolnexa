@@ -69,6 +69,8 @@ Pricing checked November 2026.
 
 ## 1. ZeroBounce: best overall
 
+![ZeroBounce documentation for email list validation](/img/shots/zerobounce.jpg)
+
 **Who it's for:** marketing teams with mixed consumer and business lists, and anyone who wants validation and deliverability tools in one account.
 
 ZeroBounce earns the top spot for breadth and steadiness. Beyond validation, it covers email finding, activity data, warm-up, inbox placement tests, and blacklist and DMARC monitoring. On Trustpilot it holds 4.8 from 2,138 reviews with just 2% one-star, though only 64 of those reviews came in the last 12 months. Unknown results are free, which is a real point in its favour.
@@ -78,6 +80,8 @@ ZeroBounce earns the top spot for breadth and steadiness. Beyond validation, it 
 Pay-as-you-go starts at $39 for 2,000, which is a poor rate for anything but a one-off.
 
 ## 2. BounceBan: best for catch-all lists on a budget
+
+![BounceBan home page](/img/shots/bounceban.jpg)
 
 **Who it's for:** outbound teams, founders and agencies with B2B lists full of catch-all domains.
 
@@ -89,6 +93,8 @@ Read our [full BounceBan review](/tools/bounceban), or see [BounceBan vs ZeroBou
 
 ## 3. Allegrow: best for scaled B2B outbound
 
+![Allegrow home page](/img/shots/allegrow.jpg)
+
 **Who it's for:** larger B2B sales teams that need CRM and sequencer integrations, and security paperwork.
 
 Allegrow topped its own test, so take that with care, but it isn't the only signal. It holds about 4.8 on G2 from roughly 60 reviews, with support and accuracy among the praise. It offers primary email detection, domain health tracking, and SOC 2 reports on its Scale Plus and API plans. Its unlimited plan makes costs predictable at high volume.
@@ -96,6 +102,8 @@ Allegrow topped its own test, so take that with care, but it isn't the only sign
 **The trade-off:** there's little in between. Starter is $99 a month for 5,000 contacts with no native integrations. Scale Plus is $1,340 a month billed annually. G2 reviewers mention limited integrations on lower tiers and a lack of individual logins. Its Trustpilot profile has no reviews, and in ZeroBounce's benchmark it scored 82.05%.
 
 ## 4. MillionVerifier: cheapest bulk cleaning
+
+![MillionVerifier home page](/img/shots/millionverifier.jpg)
 
 **Who it's for:** anyone cleaning large, older lists on a tight budget, mostly of non-catch-all addresses.
 

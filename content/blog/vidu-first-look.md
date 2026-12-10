@@ -25,6 +25,8 @@ This is research only, without first-hand test videos of our own. We read Vidu's
 
 Vidu is an AI video generator from ShengShu AI HK Limited. It offers text-to-video, image-to-video and reference-to-video, where you supply images of characters or scenes to keep them consistent. It also lists an agent, templates and sound effects, plus an API.
 
+![Vidu home page](/img/shots/vidu.jpg)
+
 Reviews agree on where it shines. Anime-style motion gets the most praise, and reference-to-video is a useful way to hold a character steady. They're less kind about realistic humans, physics and complex movement.
 
 ## Who it's for

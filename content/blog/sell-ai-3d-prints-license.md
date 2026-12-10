@@ -51,6 +51,8 @@ A "yes" to the first one does not answer the other two.
 
 Meshy's help centre and pricing documentation say the same thing in two parts.
 
+![Meshy documentation on 3D printing problems](/img/shots/meshy-docs-troubleshooting.jpg)
+
 On the **free plan**, your models are licensed to you under CC BY 4.0. You can sell them, including prints on third-party marketplaces, but you have to credit Meshy in the listing. Meshy suggests a line like "Model created with Meshy – CC BY 4.0 License".
 
 On **paid plans**, Meshy says you own the assets and can use them commercially without credit. There are two conditions to notice. Private ownership applies as long as you don't publish the model to the Meshy Community, and your source material must not infringe anyone's copyright.
@@ -64,6 +66,8 @@ Meshy also says models made while you were paying keep their paid-plan rights af
 ## Tripo: read this before using the free plan
 
 Tripo's Terms of Service, marked last updated November 13, 2026, are clear on one point that many guides miss.
+
+![Tripo home page](/img/shots/tripo.jpg)
 
 **Free outputs are public by default.** To the extent the law allows, you waive copyright in them, so anyone can use, change or sell them without asking, paying or crediting you. Where a waiver isn't legally possible, you grant the public an equivalent licence instead. Upgrading later, or deleting the model, does not undo it.
 
@@ -109,6 +113,8 @@ Safer starting points are your own photos, your own sketches and your own origin
 ## Can you copyright an AI-generated model?
 
 In the United States, often not on the prompt alone. The Copyright Office's January 2025 report concluded that AI output can be protected only where a human author has determined enough of the expressive elements, and that prompts by themselves are not enough.
+
+![Hyper3D Rodin home page](/img/shots/rodin.jpg)
 
 The same report says that using AI as a tool, or including AI material in a larger human-made work, does not rule out protection. So editing matters. If you resculpt, combine and design around a generated base, you have more of your own work to point to. How much is enough is decided case by case.
 

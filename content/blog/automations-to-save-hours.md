@@ -28,6 +28,8 @@ Automation tools like [Zapier](/tools/zapier) and [Make](/tools/make) turn repet
 
 ## 4. Meeting notes → task list
 
+![Make home page](/img/shots/make.jpg)
+
 **Trigger:** new meeting transcript
 **Actions:** AI extracts action items with owners, then creates tasks in your PM tool or a [Notion](/tools/notion) database.
 
@@ -43,6 +45,8 @@ Automation tools like [Zapier](/tools/zapier) and [Make](/tools/make) turn repet
 
 ## 7. Abandoned demo booking follow-up
 
+![MailerLite home page](/img/shots/mailerlite.jpg)
+
 **Trigger:** someone starts but doesn't finish a booking
 **Actions:** add to a short follow-up sequence with a direct booking link.
 
@@ -52,6 +56,8 @@ Automation tools like [Zapier](/tools/zapier) and [Make](/tools/make) turn repet
 **Actions:** create accounts checklist, schedule welcome meetings, share the onboarding doc.
 
 ## Zapier or Make?
+
+![Zapier plans and pricing page](/img/shots/zapier.jpg)
 
 - Choose **Zapier** if you want the fastest setup and the most app integrations.
 - Choose **Make** if your workflows branch, loop over lists or run at high volume — it is usually cheaper per operation.

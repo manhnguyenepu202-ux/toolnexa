@@ -13,7 +13,7 @@ cover: book
 
 Verdent is an AI coding agent that plans a task, splits it up and runs several agents at once, then shows you the diff to approve. It comes from a team led by TikTok's former head of algorithms, and it posts strong benchmark numbers. Whether it beats the coding agent you already use is harder to say.
 
-![Verdent home page showing the agent task view](/img/shots/verdent.jpg "Screenshot: verdent.ai, captured December 10, 2026.")
+![Verdent home page showing the agent task view](/img/shots/verdent.jpg)
 
 ## Why this is a first look, not a review
 

@@ -13,6 +13,8 @@ Most disappointing AI output comes from vague prompts. A short structure fixes t
 
 ## The RCTFE framework
 
+![Claude pricing page](/img/shots/claude.jpg)
+
 - **Role** — who the AI should act as. *"You are a senior email copywriter for B2B SaaS."*
 - **Context** — what it needs to know: audience, product, goal, constraints.
 - **Task** — exactly what to produce.
@@ -22,6 +24,8 @@ Most disappointing AI output comes from vague prompts. A short structure fixes t
 It works the same in [ChatGPT](/tools/chatgpt), [Claude](/tools/claude) and [Gemini](/tools/gemini).
 
 ## 10 templates you can copy
+
+![Google Gemini app overview page](/img/shots/gemini.jpg)
 
 1. **Subject lines:** "Act as an email marketer. Our audience is [audience]. Write 10 subject lines under 45 characters for an email about [topic]. Mix curiosity, benefit and urgency. Return a numbered list."
 2. **Welcome sequence:** "Write a 5-email welcome sequence for [product]. Goal: [goal]. Each email: subject, preview text, 120-word body, one CTA."
@@ -35,6 +39,8 @@ It works the same in [ChatGPT](/tools/chatgpt), [Claude](/tools/claude) and [Gem
 10. **Review responses:** "Write a polite, specific reply to this customer review: [paste]. Acknowledge the issue and offer a next step."
 
 ## Tips that make a big difference
+
+![Jasper home page](/img/shots/jasper.jpg)
 
 - **Iterate:** ask for three versions, pick the best, then refine.
 - **Give constraints:** word counts and character limits reduce fluff.

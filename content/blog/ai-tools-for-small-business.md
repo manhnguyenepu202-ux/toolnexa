@@ -15,6 +15,8 @@ There are thousands of AI tools, but a small business only needs a handful. We p
 
 Drafting emails, summarising documents, writing job ads, brainstorming campaign ideas: a general assistant covers dozens of small tasks. [ChatGPT](/tools/chatgpt) is the best all-rounder; [Claude](/tools/claude) is excellent for long documents and natural writing. Not sure which? Read [ChatGPT vs Claude](/compare/chatgpt-vs-claude).
 
+![Claude pricing page](/img/shots/claude.jpg)
+
 **Time saved:** 3–5 hours a week for most office roles.
 
 ## 2. Perplexity for research
@@ -25,13 +27,19 @@ When you need facts — competitor pricing, regulations, market sizes — [Perpl
 
 [Canva](/tools/canva) plus its Magic Studio AI turns a product photo into social posts, ads and presentations in minutes.
 
+![Canva home page](/img/shots/canva.jpg)
+
 ## 4. Grammarly for everything you type
 
 [Grammarly](/tools/grammarly) catches errors and tone issues in emails, proposals and support replies — across every app.
 
+![Grammarly home page](/img/shots/grammarly.jpg)
+
 ## 5. Zapier to connect your apps
 
 Use [Zapier](/tools/zapier) to move leads from forms into your CRM, post new blog articles to social, or summarise support emails with AI steps.
+
+![Zapier plans and pricing page](/img/shots/zapier.jpg)
 
 ## 6. A CRM with AI built in
 

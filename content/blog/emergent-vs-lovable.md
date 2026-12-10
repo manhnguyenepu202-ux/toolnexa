@@ -13,9 +13,9 @@ cover: sparkles
 
 **The short answer:** choose **Lovable** if you want a web app and prefer to review each change as it happens. Choose **Emergent** if you want AI agents to do more of the build on their own, or you need iOS and Android apps. Always test both on the same small brief before paying.
 
-![Emergent start screen for describing an app idea](/img/shots/emergent.jpg "Screenshot: emergent.sh, captured December 10, 2026.")
+![Emergent start screen for describing an app idea](/img/shots/emergent.jpg)
 
-![Lovable home page with its prompt box](/img/shots/lovable.jpg "Screenshot: lovable.dev, captured December 10, 2026.")
+![Lovable home page with its prompt box](/img/shots/lovable.jpg)
 
 ## Quick comparison
 

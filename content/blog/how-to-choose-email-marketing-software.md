@@ -15,6 +15,8 @@ Choosing an email platform feels simple until you are three years in, paying fiv
 
 Every email tool claims automation, templates and analytics. The real differences show up when you match a platform to **how you make money**:
 
+![Brevo home page](/img/shots/brevo.jpg)
+
 - **E-commerce store** — you need purchase data, abandoned-cart flows and product recommendations. Look at [Klaviyo](/tools/klaviyo) first.
 - **Creator or course seller** — tagging, simple funnels and selling digital products matter most. Look at [Kit](/tools/kit) or [beehiiv](/tools/beehiiv).
 - **B2B or service business** — lead scoring, CRM and conditional automations pay off. Look at [ActiveCampaign](/tools/activecampaign).
@@ -23,6 +25,8 @@ Every email tool claims automation, templates and analytics. The real difference
 ## 2. Understand how pricing scales
 
 Most platforms charge by **contacts stored**. A few, like Brevo, charge by **emails sent**. The difference is huge once your list grows:
+
+![MailerLite home page](/img/shots/mailerlite.jpg)
 
 - If you have a large list but email only a few times a month, send-based pricing is usually cheaper.
 - If you email a small, engaged list very often, contact-based pricing can be fine.
@@ -43,6 +47,8 @@ Read our [email deliverability checklist](/blog/email-deliverability-checklist) 
 
 Sign up for a trial and build one real automation, for example a five-email welcome sequence that branches when someone clicks a link. You will learn more in 30 minutes than from any comparison table:
 
+![Kit home page](/img/shots/kit.jpg)
+
 1. Is the builder visual and easy to follow?
 2. Can you branch on behaviour (opens, clicks, purchases, tags)?
 3. Can you see where subscribers are inside the flow?
@@ -50,6 +56,8 @@ Sign up for a trial and build one real automation, for example a five-email welc
 ## 5. Think about migration before you commit
 
 Moving platforms is painful: automations rarely export, and you may need to re-warm your sending reputation. Pick a tool you can grow with for at least two to three years.
+
+![Klaviyo home page](/img/shots/klaviyo.jpg)
 
 ## Our quick recommendations
 

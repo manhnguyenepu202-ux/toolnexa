@@ -19,6 +19,8 @@ We haven't used Kommodo ourselves. We read its pricing page, terms and privacy p
 
 Trustpilot shows a single review. Most of what's written about Kommodo online comes from its own blog or from sites promoting alternatives. That's not enough to say how reliable it is, or how good its AI guides are. We'd rather say so than guess.
 
+![Kommodo home page](/img/shots/kommodo.jpg)
+
 ## What it does
 
 You record your screen and webcam from a Chrome extension, a desktop app or an iPhone app. You get a link to share, an AI transcript and viewer analytics. It can also record meetings through your Google calendar.

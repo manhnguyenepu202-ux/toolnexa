@@ -19,6 +19,8 @@ This plan comes from patterns we keep seeing while researching reviews. When buy
 
 Three things make AI subscriptions riskier than ordinary software.
 
+![Base44 home page](/img/shots/base44.jpg)
+
 **Refunds are rare.** In our [study of 26 tools' refund terms](/blog/ai-tool-refund-policies-study), half refused refunds outright, and most of the rest only refunded if you hadn't used the product. So paying to try something is usually paying for good.
 
 **Credits hide the real price.** Plans are sold in credits, minutes or characters, and different actions burn them at very different rates. At getimg.ai, the same plan buys far more cheap images than video. At Fliki, avatars and AI clips use credits much faster than plain narration. The headline price tells you little until you know what your task costs.
@@ -36,6 +38,8 @@ Before you sign up, open three pages and note three things:
 If you can't find a refund rule or a company name, that's information too.
 
 ## The 7-day plan
+
+![Fliki home page](/img/shots/fliki.jpg)
 
 ### Day 1: Run your real task, not the demo
 
@@ -85,6 +89,8 @@ If the tool still wins, buy the monthly plan, not yearly.
 - **Switch to yearly only after a month** of real use, if the tool has earned it.
 
 ## Red flags that should end the test
+
+![AhaSlides home page](/img/shots/ahaslides.jpg)
 
 - No company name or address in the terms.
 - Legal pages years older than the product.

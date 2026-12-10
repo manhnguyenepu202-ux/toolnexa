@@ -273,6 +273,8 @@ function tool(t) {
       <p><strong>Best for:</strong> ${t.bestFor}</p>
     </section>
 
+    ${t.shot ? html`<figure class="post-figure"><img src="${t.shot}" alt="${t.name} official website" loading="lazy" decoding="async"></figure>` : ''}
+
     <section aria-labelledby="scores">
       <h2 id="scores">Score breakdown</h2>
       ${scoreBars(t)}

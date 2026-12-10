@@ -57,15 +57,15 @@ A printable mesh is **watertight** (no gaps) and **manifold** (every edge joins 
 
 [Try Meshy](/go/meshy) if you want generating and repairing in one place.
 
-![Meshy documentation table of 3D printing problems, causes and fixes](/img/shots/meshy-docs-troubleshooting.jpg "Screenshot: docs.meshy.ai, captured December 10, 2026.")
+![Meshy documentation table of 3D printing problems, causes and fixes](/img/shots/meshy-docs-troubleshooting.jpg)
 
 **Tripo** says its meshes are watertight at generation. Treat that as a good starting point and still run your slicer's check, especially after editing or splitting the model. [See Tripo](/go/tripo).
 
 **Rodin** is strong on surface detail, but plan on checking its STL with a repair tool before you print. [See Rodin](/go/rodin).
 
-![Tripo home page with image upload box](/img/shots/tripo.jpg "Tripo turns a photo, image or sketch into a 3D model. Screenshot: tripo3d.ai, captured December 10, 2026.")
+![Tripo home page with image upload box](/img/shots/tripo.jpg "Tripo turns a photo, image or sketch into a 3D model.")
 
-![Hyper3D Rodin home page with image to 3D panel](/img/shots/rodin.jpg "Screenshot: hyper3d.ai, captured December 10, 2026.")
+![Hyper3D Rodin home page with image to 3D panel](/img/shots/rodin.jpg)
 
 ### Option B: use your slicer
 
@@ -75,7 +75,7 @@ Many slicers fix small faults on import. Prusa's help centre notes that PrusaSli
 
 For stubborn files, Blender is free and gives you the most control. On Blender 4.2 LTS or later, install **3D Print Toolbox** from **Get Extensions**.
 
-![3D Print Toolbox highlighting non-manifold edges on a rabbit model](/img/shots/blender-3d-print-toolbox.jpg "The Solid check counting non-manifold edges. Screenshot: extensions.blender.org, captured December 10, 2026.")
+![3D Print Toolbox highlighting non-manifold edges on a rabbit model](/img/shots/blender-3d-print-toolbox.jpg "The Solid check counting non-manifold edges.")
 
 1. Import the model and select it.
 2. Press **N** to open the sidebar, then choose the **3D-Print** tab.

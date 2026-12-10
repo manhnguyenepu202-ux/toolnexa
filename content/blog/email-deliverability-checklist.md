@@ -13,6 +13,8 @@ Great copy is worthless if it lands in spam. Since Gmail and Yahoo tightened the
 
 ## Authentication (do this first)
 
+![Brevo home page](/img/shots/brevo.jpg)
+
 - **Send from your own domain**, never a free address like @gmail.com.
 - **SPF** — publish a record that authorises your email platform to send for your domain.
 - **DKIM** — enable signing in your platform and add the DNS records it gives you.
@@ -29,6 +31,8 @@ Most good platforms, including [Brevo](/tools/brevo), [MailerLite](/tools/mailer
 
 ## List hygiene
 
+![MailerLite home page](/img/shots/mailerlite.jpg)
+
 - Use **confirmed (double) opt-in** for new subscribers where practical.
 - Never buy or rent lists.
 - Remove hard bounces automatically.
@@ -42,6 +46,8 @@ Most good platforms, including [Brevo](/tools/brevo), [MailerLite](/tools/mailer
 - Avoid spammy patterns: all caps subject lines, misleading "Re:" prefixes, link shorteners.
 
 ## Content checks before every send
+
+![ActiveCampaign home page](/img/shots/activecampaign.jpg)
 
 1. Plain-text version included
 2. Images have alt text and the email still makes sense without them

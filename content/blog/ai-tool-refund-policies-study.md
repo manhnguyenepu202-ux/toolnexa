@@ -17,6 +17,8 @@ The short version: if you pay for an AI or SaaS tool and change your mind, the d
 
 ## Key findings
 
+![Wispr Flow home page](/img/shots/wispr-flow.jpg)
+
 - **13 of 26 tools (50%) refuse refunds in their written terms**, apart from what the law requires.
 - **Another 6 (23%) allow only a narrow exception**, from 24 hours to 14 days, and usually only if you haven't used credits, generated anything or downloaded results.
 - **7 tools (27%) offer 14 days or more, and every one of them comes with a condition.** None of the 26 offers a plain, no-questions 30-day refund.
@@ -30,6 +32,8 @@ We used the 26 tools we reviewed or compared between November 5 and November 10,
 There are limits worth stating plainly. This is the set of tools we happened to review, not a random sample of the market, and it leans towards AI video, writing and creator tools. Policies change, so a rule we read in November may not apply when you buy. And we didn't request refunds ourselves: this is what the documents say, not a test of what support does. Where users report a different experience, we say so.
 
 ## The four kinds of refund policy
+
+![OpusClip home page](/img/shots/opusclip.jpg)
 
 ### 1. No refunds (13 tools)
 
@@ -124,6 +128,8 @@ The discount is real. So is the risk. A year paid up front on a non-refundable p
 ## What your rights are anyway
 
 Written terms aren't the whole story. In the EU and the UK, consumers usually have a 14-day right to cancel online purchases. For digital services that right can be lost once you start using the service, if you agreed to that at checkout, which many sign-up flows ask you to do. Jenni AI's terms acknowledge the EU right, and Domestika's terms note mandatory rights in the EEA, UK and Switzerland. Business purchases usually don't get the same protection.
+
+![InVideo home page](/img/shots/invideo.jpg)
 
 If you're charged for something you didn't agree to, such as a duplicate charge or a renewal after a documented cancellation, most of these policies do allow a correction, and your card issuer's dispute process exists for exactly that. Treat it as a last resort, and keep evidence: screenshots of your cancellation, emails and dates. This isn't legal advice, and rules differ by country.
 

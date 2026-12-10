@@ -25,11 +25,15 @@ This is research only, without first-hand test videos of our own. We read Pexo's
 
 Pexo calls itself a conversational AI video agent. You start from an idea, URL, PDF, image, video or audio file. It plans the video, picks models behind the scenes, then adds voiceover, captions, music and pacing. You mark what to fix and revise through chat.
 
+![Pexo home page](/img/shots/pexo.jpg)
+
 The site names models including Seedance, Kling and Veo, and there are developer options too, including skills and a command-line tool.
 
 ## Who it's for
 
 Pexo says it's built for product marketers, indie developers, creators, agencies and small businesses. On paper, the best fit is someone who wants a finished short video from a product page without learning an editor. It looks less suited to anyone who needs frame-level control, or a predictable cost per video.
+
+![VideoGen home page](/img/shots/videogen.jpg)
 
 ## Pricing: what we can confirm
 
@@ -50,6 +54,8 @@ Subscription credits don't roll over, and you can't get paid plan credits back. 
 ## What users complain about
 
 Pexo's Trustpilot score is 2.8 from 15 reviews, all from 2026, and nine of those are one-star. That sample is tiny, so treat it as an early warning rather than a verdict. The themes overlap:
+
+![Synthesia home page](/img/shots/synthesia.jpg)
 
 1. **Output misses the prompt, or has poor quality: about 6.**
 2. **Credits lost on failed or repeated generations: about 5.**

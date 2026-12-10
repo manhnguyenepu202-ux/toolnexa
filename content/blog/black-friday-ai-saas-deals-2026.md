@@ -18,12 +18,16 @@ color: #111827
 
 ## The quick version
 
+![OpusClip home page](/img/shots/opusclip.jpg)
+
 - **OpusClip:** on December 3 we saw no sale banner in the part of its pricing page we could read. Pro was $29 monthly, or $174 billed yearly.
 - **Fliki:** on December 3 we saw no sale banner or code on its pricing page, only a standard 25% off for annual billing. Deal sites disagreed on the sale's end date: some said December 2, others said none was published.
 - **InVideo:** a deal site listed 50% off annual plans until November 30.
 - **Most Black Friday software deals were annual plans.** If you missed one, starting monthly lets you test the tool before paying for a year.
 
 ## What was reported in 2026
+
+![Tripo home page](/img/shots/tripo.jpg)
 
 | Tool | What it does | Reported for Black Friday 2026 | Price |
 |---|---|---|---|
@@ -40,11 +44,15 @@ color: #111827
 
 ## Should you buy now or wait for another sale?
 
+![Notta home page](/img/shots/notta.jpg)
+
 **Buy now if** you need the tool for work this week. Start on the free tier or a monthly plan, and move to yearly once you know you'll use it.
 
 **Wait if** you only want an annual plan at a discount and have no deadline. We can't say when the next sale will be. For Tripo, read [our Tripo review](/tools/tripo) for the real cost per model.
 
 ## How to spot a real software deal
+
+![FocuSee home page](/img/shots/focusee.jpg)
 
 1. **Compare against the normal yearly price**, not the monthly price. Many "50% off" banners compare a yearly deal with 12 months of monthly billing, which is usually ~20% cheaper anyway.
 2. **Check what renews.** Some deals only discount the first year. Others lock in the discounted price.

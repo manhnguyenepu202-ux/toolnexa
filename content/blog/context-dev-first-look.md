@@ -19,6 +19,8 @@ We haven't built with it ourselves. We read its pricing page, documentation home
 
 Trustpilot shows no reviews at all, and the articles we found are mostly short affiliate-style pieces with conflicting numbers. Speed, success rates on hard sites, and data quality are what matter for a tool like this, and we found no independent measurements. So this is a first look.
 
+![Context.dev home page](/img/shots/context-dev.jpg)
+
 ## What it does
 
 One API covers several jobs:

@@ -11,7 +11,11 @@ const firstLooks = require('../data/firstlooks');
 
 // Tools with a file in public/img/logos show it; the rest fall back to initials.
 const logoDir = path.join(__dirname, '..', '..', 'public', 'img', 'logos');
-tools.forEach((t) => { t.logo = fs.existsSync(path.join(logoDir, `${t.slug}.png`)); });
+const shotDir = path.join(__dirname, '..', '..', 'public', 'img', 'shots');
+tools.forEach((t) => {
+  t.logo = fs.existsSync(path.join(logoDir, `${t.slug}.png`));
+  t.shot = fs.existsSync(path.join(shotDir, `${t.slug}.jpg`)) ? `/img/shots/${t.slug}.jpg` : null;
+});
 
 const toolMap = Object.fromEntries(tools.map((t) => [t.slug, t]));
 const firstLookMap = Object.fromEntries(firstLooks.map((t) => [t.slug, t]));
@@ -91,7 +95,7 @@ const posts = fs.readdirSync(blogDir).filter((f) => f.endsWith('.md')).map((f) =
     readTime: Number(data.readTime) || 5,
     cover: data.cover || 'book',
     coverColor: data.color || coverFor(f.replace(/\.md$/, '')),
-    image: fs.existsSync(path.join(__dirname, '..', '..', 'public', 'img', 'covers', f.replace(/\.md$/, '.svg'))) ? `/img/covers/${f.replace(/\.md$/, '.svg')}` : null,
+    image: fs.existsSync(path.join(__dirname, '..', '..', 'public', 'img', 'covers', f.replace(/\.md$/, '.jpg'))) ? `/img/covers/${f.replace(/\.md$/, '.jpg')}` : null,
     type: data.type || (f.endsWith('-first-look.md') ? 'first-look' : 'guide'),
     tools: (data.tools || '').split(',').map((s) => s.trim()).filter((s) => toolMap[s]),
     html,

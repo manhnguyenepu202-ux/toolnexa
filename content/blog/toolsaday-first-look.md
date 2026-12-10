@@ -19,6 +19,8 @@ We haven't used Toolsaday ourselves. We read its email generator page, pricing p
 
 There isn't enough independent evidence. Trustpilot shows 7 reviews, and two of those seem to be about a different product entirely, a pair of glasses. SourceForge has 4. Most other write-ups we found are directory listings with conflicting prices, some of them clearly out of date. So this is a first look, not a scored review.
 
+![Toolsaday email generator](/img/shots/toolsaday.jpg)
+
 ## What the email generator does
 
 You choose whether to write a new email or reply to one. Then you describe the purpose, and optionally add a subject line, recipient and sender. You can set a length from 50 to 500 words, a tone, a language, and plain text or HTML output. For replies, you paste in the email you received and say what you want your answer to achieve.
@@ -42,6 +44,8 @@ Pro and above add unlimited use of Toolsaday's basic models and custom AI tools.
 There's no free trial, the FAQ says, but there is a free version. Its limits aren't published on the pricing page.
 
 ## The fine print
+
+![Copy.ai home page](/img/shots/copy-ai.jpg)
 
 **Old legal pages.** The terms and privacy policy both say they were last updated on March 11, 2021. They don't name a registered company or an address. The governing law clause names the United States but leaves the state blank, which looks like unfinished template text. For a company that takes card payments, that's a weak start.
 

@@ -25,6 +25,8 @@ This is research only, without building an app of our own. We read MeDo's credit
 
 MeDo generates web and mobile apps from a conversation, including the front end, login, backend and database. You publish to a MeDo link, connect a custom domain on paid plans, and can link tools such as Stripe, Google Sheets, Slack and Notion.
 
+![MeDo home page](/img/shots/medo.jpg)
+
 The company behind it is SAILAI PRIVATE LIMITED, registered in Singapore. Several directories describe MeDo as a Baidu product, but none of the official pages we read mention Baidu, so we can't confirm that link.
 
 ## Who it's for
