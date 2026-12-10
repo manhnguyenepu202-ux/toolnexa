@@ -336,7 +336,32 @@ def scene_automations(c):
     return s
 
 
+def scene_ai_print_license(c):
+    # A 3D print on a build plate, a "sell" price tag, and one licence card per tool.
+    s = card(70, 90, 520, 570, r=34)
+    s += f'<rect x="130" y="540" width="400" height="34" rx="12" fill="{INK}"/>'
+    # layered low-poly vase
+    for i, w in enumerate([150, 196, 232, 250, 238, 206, 166, 134, 120, 134, 164]):
+        y = 508 - i * 30
+        s += f'<rect x="{330 - w / 2}" y="{y}" width="{w}" height="28" rx="13" fill="{mix(c, "#FFFFFF", 0.05 + i * 0.045)}"/>'
+    s += f'<g transform="rotate(10 505 170)"><rect x="420" y="125" width="170" height="92" rx="20" fill="{GREEN}" filter="url(#sh2)"/><circle cx="438" cy="171" r="8" fill="#fff"/><text x="515" y="186" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800" fill="#fff">SELL?</text></g>'
+    for i, (slug, name, kind, fill) in enumerate([("meshy", "Meshy", "check", GREEN), ("tripo", "Tripo", "lock", AMBER), ("rodin", "Rodin", "star", "#2563EB")]):
+        y = 112 + i * 184
+        s += card(640, y, 490, 150, shadow="sh2")
+        logo = ROOT / "public" / "img" / "logos" / f"{slug}.png"
+        if logo.exists():
+            data = base64.b64encode(logo.read_bytes()).decode()
+            s += f'<image x="668" y="{y + 31}" width="88" height="88" preserveAspectRatio="xMidYMid meet" xlink:href="data:image/png;base64,{data}"/>'
+        else:
+            s += f'<rect x="668" y="{y + 31}" width="88" height="88" rx="22" fill="#0F766E"/><text x="712" y="{y + 94}" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="800" fill="#fff">{name[0]}</text>'
+        s += f'<text x="782" y="{y + 72}" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800" fill="{INK}">{name}</text>'
+        s += line(782, y + 96, 190, 14)
+        s += badge(1064, y + 75, 36, fill, kind)
+    return s
+
+
 SCENES = {
+    "sell-ai-3d-prints-license": scene_ai_print_license,
     "test-ai-tool-before-you-pay": scene_test_week,
     "ai-tool-refund-policies-study": scene_refund,
     "toolsaday-first-look": lambda c: first_look(c, "toolsaday", "email"),
