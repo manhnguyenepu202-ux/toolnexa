@@ -360,7 +360,29 @@ def scene_ai_print_license(c):
     return s
 
 
+def scene_fix_ai_model(c):
+    # Before/after: a broken mesh with a hole becomes a closed, printable solid.
+    def mesh(cx, broken):
+        top, l, r, bl, br, bot, mid = (cx, 190), (cx - 170, 290), (cx + 170, 290), (cx - 170, 480), (cx + 170, 480), (cx, 580), (cx, 385)
+        faces = [(top, r, mid, 0.55), (top, mid, l, 0.7), (l, mid, bot, 0.3), (l, bot, bl, 0.2), (mid, r, bot, 0.12), (r, br, bot, 0.05)]
+        out = ""
+        for i, (a, b, d, t) in enumerate(faces):
+            pts = " ".join(f"{x},{y}" for x, y in (a, b, d))
+            if broken and i in (1, 4):
+                out += f'<polygon points="{pts}" fill="#FEE2E2" stroke="{RED}" stroke-width="7" stroke-dasharray="16 12" stroke-linejoin="round"/>'
+            else:
+                out += f'<polygon points="{pts}" fill="{mix(c, "#FFFFFF", t)}" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>'
+        return out
+    s = card(70, 110, 470, 540, r=34) + card(660, 110, 470, 540, r=34)
+    s += mesh(305, True) + mesh(895, False)
+    s += f'<circle cx="505" cy="150" r="46" fill="{RED}" filter="url(#sh2)"/><path d="M505 126 v30 M505 174 v1" stroke="#fff" stroke-width="12" stroke-linecap="round"/>'
+    s += badge(1095, 150, 46, GREEN, "check")
+    s += f'<circle cx="600" cy="380" r="52" fill="{INK}" filter="url(#sh2)"/><path d="M574 380 h46 M600 358 l24 22 l-24 22" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    return s
+
+
 SCENES = {
+    "fix-ai-3d-models-for-printing": scene_fix_ai_model,
     "sell-ai-3d-prints-license": scene_ai_print_license,
     "test-ai-tool-before-you-pay": scene_test_week,
     "ai-tool-refund-policies-study": scene_refund,
