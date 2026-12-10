@@ -20,6 +20,7 @@ jobs:
       - name: Post today's entry
         env:
           SOCIAL_ACCOUNTS: ${{ secrets.SOCIAL_ACCOUNTS }}
+          THREADS_TOKEN_BUILDNREVIEW: ${{ secrets.THREADS_TOKEN_BUILDNREVIEW }}
           SITE_URL: https://toolkenzon.com
         run: node scripts/social-post.js
       - name: Save posted state

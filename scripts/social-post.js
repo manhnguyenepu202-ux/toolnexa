@@ -8,6 +8,8 @@
  *   [{"name":"ToolKenzon","fbPageId":"...","fbToken":"<page token>","igUserId":"..."}]
  * Account names must be ToolKenzon / BuildNReview; each only receives its own site's posts. igUserId is optional (the IG token is the same Page token).
  *
+ * Threads (BuildNReview only) uses its own long-lived token in THREADS_TOKEN_BUILDNREVIEW (valid 60 days). No token, no Threads post.
+ *
  * Usage:  node scripts/social-post.js            post today's entry
  *         DRY_RUN=1 node scripts/social-post.js  print what would be posted, send nothing
  *         DATE=2026-12-07 node ...               override the date (testing)
@@ -22,6 +24,9 @@ const DRY = !!process.env.DRY_RUN;
 const links = require('../src/data/social-links.js');
 const bnrLinks = require('./social-buildnreview.js');
 const BNR_SITE = 'https://buildnreview.com';
+const THREADS_API = 'https://graph.threads.net/v1.0';
+const THREADS_LIMIT = 500;
+const threadsTokens = { BuildNReview: (process.env.THREADS_TOKEN_BUILDNREVIEW || '').trim() };
 
 const jstDate = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const today = process.env.DATE || jstDate();
@@ -40,13 +45,29 @@ const captions = (e) => {
   };
 };
 
+// Threads: 500 characters, our review link only (Amazon tracking IDs are per platform), blurb cut at a sentence end.
+const bnrThreads = (e) => {
+  if (e.th) return e.th;
+  if (!e.blurb) return '';
+  const tail = `\n\n${BNR_SITE}${e.path}?utm_source=threads&utm_medium=social\n\nWe haven't tested it hands-on. We may earn a commission from links on our site.`;
+  let text = '';
+  for (const s of e.blurb.split(/(?<=[.!?])\s+/)) {
+    const next = text ? `${text} ${s}` : s;
+    if (next.length + tail.length > THREADS_LIMIT) break;
+    text = next;
+  }
+  return text ? text + tail : '';
+};
+
 const bnrCaptions = (e) => {
-  if (e.fb && e.ig) return { fb: e.fb, ig: e.ig }; // hand-written captions (e.g. multi-product posts)
+  const th = bnrThreads(e);
+  if (e.fb && e.ig) return { fb: e.fb, ig: e.ig, th }; // hand-written captions (e.g. multi-product posts)
   const tags = e.hashtags || '#3Dprinting #3Dprinter #makers';
   const note = "We haven't tested it hands-on; this is based on vendor pages and published reviews.";
   const amazon = e.amazon ? `See it on Amazon: ${e.amazon}\n\n` : '';
   const disclosure = e.amazon ? 'As an Amazon Associate we earn from qualifying purchases.' : 'BuildNReview may earn a commission if you buy through our links.';
   return {
+    th,
     fb: `${e.blurb}\n\nOur review: ${BNR_SITE}${e.path}?utm_source=facebook&utm_medium=social&utm_campaign=bnr_dec\n\n${amazon}${note}\n\n${disclosure}\n\n${tags}`,
     ig: `${e.blurb}\n\n📖 Review: buildnreview.com (link in bio)\n\n${note}\n\n${disclosure}\n\n${tags}`
   };
@@ -93,6 +114,32 @@ async function postInstagram(acc, image, caption) {
   return p.id;
 }
 
+async function postThreads(token, image, text) {
+  const get = async (path) => (await fetch(`${THREADS_API}/${path}&access_token=${token}`)).json();
+  const me = await get('me?fields=id');
+  if (!me.id) throw new Error('Threads token rejected (expired?): ' + JSON.stringify(me.error || me));
+  const c = await call(`${THREADS_API}/${me.id}/threads`, { media_type: 'IMAGE', image_url: image, text, access_token: token });
+  let status;
+  for (let i = 0; i < 20 && status !== 'FINISHED'; i++) {
+    await new Promise((r) => setTimeout(r, 3000));
+    const s = await get(`${c.id}?fields=status,error_message`);
+    status = s.status;
+    if (status === 'ERROR') throw new Error('Threads container error ' + JSON.stringify(s));
+  }
+  const p = await call(`${THREADS_API}/${me.id}/threads_publish`, { creation_id: c.id, access_token: token });
+  return p.id;
+}
+
+async function checkThreads() {
+  for (const [name, token] of Object.entries(threadsTokens)) {
+    if (!token) { console.log(`check ${name}: Threads off (no token)`); continue; }
+    try {
+      const j = await (await fetch(`${THREADS_API}/me?fields=username&access_token=${token}`)).json();
+      console.log(`check ${name}: Threads ${j.username ? 'OK (@' + j.username + ')' : 'FAIL ' + (j.error && j.error.message)}`);
+    } catch (err) { console.log(`check ${name}: Threads error ${err.message}`); }
+  }
+}
+
 async function checkAccounts() {
   const accounts = JSON.parse(process.env.SOCIAL_ACCOUNTS || '[]');
   if (!accounts.length) { console.log('SOCIAL_ACCOUNTS not set (check skipped)'); return; }
@@ -106,7 +153,7 @@ async function checkAccounts() {
 }
 
 (async () => {
-  if (!DRY) await checkAccounts();
+  if (!DRY) { await checkAccounts(); await checkThreads(); }
   const due = SOURCES.flatMap((src) => src.links.filter((e) => e.date === today).map((e) => ({ src, e })));
   if (!due.length) { console.log(`No entry dated ${today}.`); return; }
   const accounts = DRY && !process.env.SOCIAL_ACCOUNTS
@@ -117,13 +164,16 @@ async function checkAccounts() {
     const acc = accounts.find((a) => String(a.name).toLowerCase() === src.account.toLowerCase());
     if (!acc) { failed = true; console.error(`FAILED: no SOCIAL_ACCOUNTS entry named ${src.account}`); continue; }
     const image = /^https:/.test(e.image) ? e.image : `${src.site}${e.image}`;
-    const { fb, ig } = src.captions(e);
-    for (const [net, fn, text, id] of [['fb', postFacebook, fb, acc.fbPageId], ['ig', postInstagram, ig, acc.igUserId]]) {
-      if (!id) continue;
+    const { fb, ig, th } = src.captions(e);
+    const nets = [['fb', postFacebook, fb, acc.fbPageId && acc], ['ig', postInstagram, ig, acc.igUserId && acc]];
+    const token = threadsTokens[src.account];
+    if (th && (token || DRY)) nets.push(['th', postThreads, th, token || 'x']);
+    for (const [net, fn, text, auth] of nets) {
+      if (!auth) continue;
       const key = `${e.date}|${e.path}|${src.account}|${net}`;
       if (posted[key]) { console.log('skip (already posted):', key); continue; }
       if (DRY) { console.log(`--- [DRY] ${key}\nimage: ${image}\n${text}\n`); continue; }
-      try { posted[key] = { id: await fn(acc, image, text), at: new Date().toISOString() }; console.log('posted:', key); }
+      try { posted[key] = { id: await fn(auth, image, text), at: new Date().toISOString() }; console.log('posted:', key); }
       catch (err) { failed = true; console.error('FAILED:', key, err.message); }
     }
   }

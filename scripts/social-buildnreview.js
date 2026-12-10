@@ -1,4 +1,4 @@
-// BuildNReview posting queue (FB + IG). Fields: date (JST), path (review page), image (public JPEG URL),
+// BuildNReview posting queue (FB + IG + Threads; optional `th` = hand-written Threads text, max 500). Fields: date (JST), path (review page), image (public JPEG URL),
 // blurb, amazon (affiliate link), hashtags (max 5 for Instagram).
 module.exports = [
   { date: '2026-12-10', path: '/en/review/flashforge-adventurer-5m-pro/', amazon: 'https://link.amazon/B02fbLMXm',
@@ -8,6 +8,7 @@ module.exports = [
   { date: '2026-12-11', path: '/en/blog/xtool-vs-laserpecker-vs-longer/',
     image: 'https://buildnreview.com/social/xtool-vs-laserpecker-vs-longer-social.jpg',
     fb: "Choosing between xTool, LaserPecker and LONGER? Start with the job, not the brand. 🔥\n\n• Biggest bed on a budget: LONGER Ray5\n• Portable: LaserPecker LP2 Plus\n• Enclosed craft machine: xTool M2\n• Fast marking at markets: xTool F2\n• Metal engraving: LaserPecker LP5\n\nOur comparison: https://buildnreview.com/en/blog/xtool-vs-laserpecker-vs-longer/?utm_source=facebook&utm_medium=social&utm_campaign=xtool_vs_laserpecker_vs_longer\n\nWe haven't tested these hands-on. We may earn a commission from links on our site.\n\n#laserengraver #xtool #laserpecker #longerlaser #diodelaser #makers",
+    th: "Choosing between xTool, LaserPecker and LONGER? Start with the job, not the brand. 🔥\n\n• Big bed on a budget: LONGER Ray5\n• Portable: LaserPecker LP2 Plus\n• Enclosed crafts: xTool M2\n• Market stalls: xTool F2\n• Metal: LaserPecker LP5\n\nhttps://buildnreview.com/en/blog/xtool-vs-laserpecker-vs-longer/?utm_source=threads&utm_medium=social\n\nWe haven't tested these hands-on. We may earn a commission from links on our site.",
     ig: "Choosing between xTool, LaserPecker and LONGER? Start with the job, not the brand. 🔥\n\n• Biggest bed on a budget: LONGER Ray5\n• Portable: LaserPecker LP2 Plus\n• Enclosed craft machine: xTool M2\n• Fast marking at markets: xTool F2\n• Metal engraving: LaserPecker LP5\n\n📖 Our comparison: link in bio\n\nWe haven't tested these hands-on. We may earn a commission from links on our site.\n\n#laserengraver #xtool #laserpecker #diodelaser #makers" },
   { date: '2026-12-12', path: '/en/review/anycubic-kobra-x-combo/', amazon: 'https://link.amazon/B0damxH1k',
     image: 'https://buildnreview.com/social/anycubic-kobra-x-combo-social.jpg',

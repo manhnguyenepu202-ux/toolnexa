@@ -25,3 +25,11 @@ in `social-posted.json` so nothing posts twice. To publish a new post: add one l
 5. Actions tab → "Daily social post" → Run workflow once to test.
 
 Instagram must be a Business/Creator account linked to the Page. Images must be public URLs (the cards on the site).
+
+## Threads (BuildNReview)
+
+1. developers.facebook.com -> create an app with the "Access the Threads API" use case; add permissions `threads_basic` and `threads_content_publish`.
+2. App roles: invite @buildnreview_3d as a Threads Tester, then accept in Threads (Settings -> Account -> Website permissions -> Invites).
+3. In the Threads use case settings, use the User Token Generator to create a token for @buildnreview_3d.
+4. GitHub repo -> Settings -> Secrets and variables -> Actions -> New secret `THREADS_TOKEN_BUILDNREVIEW` = the token only.
+5. The token lasts 60 days: repeat steps 3 and 4 before it expires. Turn off Buffer posts for the same content.
