@@ -41,6 +41,7 @@ const captions = (e) => {
 };
 
 const bnrCaptions = (e) => {
+  if (e.fb && e.ig) return { fb: e.fb, ig: e.ig }; // hand-written captions (e.g. multi-product posts)
   const tags = e.hashtags || '#3Dprinting #3Dprinter #makers';
   const note = "We haven't tested it hands-on; this is based on vendor pages and published reviews.";
   const amazon = e.amazon ? `See it on Amazon: ${e.amazon}\n\n` : '';
