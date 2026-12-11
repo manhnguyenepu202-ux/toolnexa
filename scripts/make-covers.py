@@ -77,6 +77,12 @@ COVERS={
 'free-ai-3d-model-generator-plans':[tripo,'meshy',rodin],
 'test-ai-tool-before-you-pay':['base44','ahaslides','fliki','kommodo'],
 'toolsaday-first-look':['toolsaday'],'verdent-first-look':['verdent'],'vidu-first-look':['vidu'],
+'tripo-pricing-guide':['tripo'],
+'meshy-3d-printing-workflow':['meshy'],
+'rodin-hyper3d-pricing-guide':['rodin'],
+'invideo-credits-explained':['invideo'],
+'videogen-pricing-guide':['videogen'],
+'fliki-faceless-video-guide':['fliki'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])
