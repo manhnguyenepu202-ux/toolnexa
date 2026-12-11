@@ -1,6 +1,6 @@
 ---
 title: Appy Pie App Builder Pricing and Hidden Costs (2026)
-description: Appy Pie Basic is $16 and Platinum $60 a month. Add Google and Apple fees, credit limits and download caps to see the real first-year cost.
+description: Appy Pie Basic is $16 and Platinum $60 a month. Add Google and Apple developer fees, AI credit limits and download caps to see the real first-year cost.
 date: 2026-12-11
 category: ai-tools
 author: ToolKenzon Editorial
@@ -135,25 +135,27 @@ How are downloads counted? Can I move my data out? What happens to the live list
 
 ### Is Appy Pie free?
 
-There is a free preview plan with 100 one-time AI credits in select countries. Publishing to a store needs a paid plan.
+There is a free plan in select countries with 100 one-time AI credits, an on-device preview and up to 30 days of data retention. It is useful for checking whether the builder understands your idea. Publishing to Google Play or the Apple App Store requires a paid plan.
 
 ### Does Appy Pie publish iPhone apps?
 
-Yes, on Platinum. You need your own Apple Developer account.
+Yes, on the Platinum plan, which costs $60 monthly or $600 a year. You also need your own Apple Developer Program membership at $99 a year, billed by Apple. Approval is decided by Apple under its review rules, so allow time for corrections before launch.
 
-### How much does it cost to put an app on Google Play with Appy Pie?
+### What does it cost to put an app on Google Play?
 
-Basic is $160 a year on annual billing, plus Google's one-time $25 fee.
+On annual billing, Basic costs $160 a year, and Google charges a one-time $25 fee for your Play Console account, for about $185 in the first year. Basic includes 500 AI credits and 50 app downloads a month. Check how downloads are counted before launching.
 
-### Can I cancel?
+### Can I cancel Appy Pie?
 
-The pricing page says you can cancel any time. Check the terms for refunds.
+The pricing page says you can upgrade or cancel at any time, but the text we read did not set out a refund policy. Read the Terms of Use first and ask support what happens to a published app after cancellation. Get that answer in writing before buying a year.
 
 ## Verdict
 
 Appy Pie can be an affordable way to put a simple app on Google Play. For iPhone, the first year is several times more expensive, so be sure the app is worth it. Preview first, then pay monthly until the app is live.
 
 [Try Appy Pie](/go/appy-pie)
+
+**Related reading:** [our Base44 app cost guide](/blog/base44-pricing-app-cost-guide), [Emergent vs Lovable](/blog/emergent-vs-lovable) and [how to test a tool before you pay](/blog/test-ai-tool-before-you-pay).
 
 ## Sources
 

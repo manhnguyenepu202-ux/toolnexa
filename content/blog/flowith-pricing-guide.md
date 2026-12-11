@@ -1,6 +1,6 @@
 ---
 title: Flowith Pricing Guide: Credits and Plans (2026)
-description: Flowith sells monthly credits for AI images, video and coding agents on one canvas. Here is what the Go, Pro and Ultimate plans include.
+description: Flowith sells monthly credits for AI images, video and coding agents on one canvas. Compare Go, Pro and Ultimate prices, limits and commercial license.
 date: 2026-12-11
 category: ai-tools
 author: ToolKenzon Editorial
@@ -123,25 +123,27 @@ A commercial license from a platform does not clear everything. You still need r
 
 ### How much does Flowith cost?
 
-During the sale we saw $9, $19 and $44 a month on yearly billing for Go, Pro and Ultimate. Regular prices may be higher.
+During the Black Pass sale on December 11, 2026 we saw $9, $19 and $44 a month on yearly billing for Go, Pro and Ultimate, billed as $108, $228 and $528 a year. The offer was close to ending, so regular prices are likely higher. Check the pricing page before paying.
 
 ### Do Flowith credits roll over?
 
-No. Subscription credits reset at the end of each billing cycle.
+No. Flowith's help center says subscription credits reset at the end of each billing cycle and unused ones do not carry over. Buy the plan that matches a normal month, not your busiest one, and avoid paying for capacity you only need a few times a year.
 
 ### Can I use Flowith work commercially?
 
-A commercial license is listed on Pro and Ultimate. Read the terms for the models you use.
+The pricing page lists a commercial license on Pro and Ultimate. That does not give you rights to photos, voices, faces or brands you upload or imitate, and individual models may have their own conditions. Read the terms before using output in paid client work or advertising.
 
 ### What is the refund policy?
 
-Read the Subscriptions and Billing page in Flowith's documentation before paying, especially for yearly plans.
+Flowith publishes a Subscriptions and Billing page in its documentation that covers refunds. Read it before you pay, particularly for yearly plans and sale offers with bonus items, because conditions can differ. If anything is unclear, ask support and keep the answer with your receipt.
 
 ## Verdict
 
 Flowith is worth a look if you juggle several creative models and like to work visually. Buy the smallest plan that has the models you need, measure one real project, and avoid a yearly commitment until your usage is steady.
 
 [Try Flowith](/go/flowith)
+
+**Related reading:** [Genspark pricing and credits](/blog/genspark-pricing-credits-guide), [our PixVerse pricing guide](/blog/pixverse-pricing-guide) and [how to test an AI tool before you pay](/blog/test-ai-tool-before-you-pay).
 
 ## Sources
 

@@ -1,6 +1,6 @@
 ---
 title: Xmind Pricing: Free vs Pro vs Premium (2026)
-description: Xmind Pro is $4.92 and Premium $8.25 a month on yearly billing. See map limits, AI credits, devices and which plan is worth paying for.
+description: Xmind Pro costs $4.92 and Premium $8.25 a month on yearly billing. Compare map limits, exports, AI credits and devices to pick the right plan for you.
 date: 2026-12-11
 category: saas
 author: ToolKenzon Editorial
@@ -138,25 +138,27 @@ Xmind's strengths are a focused editor, wide device support and a low yearly pri
 
 ### Is Xmind free?
 
-Yes, there is a free plan with up to 10 hand-made online maps and 50 AI credits at sign-up.
+Yes. The free plan lets you create up to 10 online maps by hand, use basic themes and stickers, keep a 3-day version history and publish maps with a link. It also gives 50 AI credits when you sign up. Clean exports without a watermark are part of the paid plans.
 
 ### Does Xmind have a free trial?
 
-Yes, 7 days, for yearly subscriptions only.
+Xmind offers a 7-day free trial, but only on yearly subscriptions, not monthly ones. Set a reminder before it ends if you are unsure. Use the week to test the features that made you consider paying, such as collaboration, Gantt view or turning a long document into a map.
 
-### Can I upgrade from Pro to Premium?
+### What is the difference between Pro and Premium?
 
-Yes. Xmind recommends upgrading on the same platform where you bought Pro.
+Pro gives up to 50 online maps, exports to PNG, SVG, PDF, Markdown and Office formats, and custom themes. Premium adds unlimited collaborative maps, real-time editing, Gantt charts, task assignees, 30-day history and 500 AI credits a month. On yearly billing the gap is about $40 a year.
 
-### Does Xmind work on Linux?
+### Does Xmind work on Linux and mobile?
 
-Yes. Xmind lists Windows, macOS, Linux, iOS, iPadOS and Android.
+Yes. Xmind lists Windows, macOS, Linux, iOS, iPadOS and Android. One Pro or Premium subscription can upgrade up to five computers and five mobile devices, which covers most people who switch between a work machine, a laptop at home, a phone and a tablet.
 
 ## Verdict
 
 Start free. Pay for Pro when you need clean exports, and pay for Premium when other people or AI become part of how you map. Use the yearly trial to check Premium before you commit.
 
 [Try Xmind](/go/xmind)
+
+**Related reading:** [xTiles pricing for visual planners](/blog/xtiles-pricing-visual-planner-guide), [AI tools for small businesses](/blog/ai-tools-for-small-business) and [how to test a tool before you pay](/blog/test-ai-tool-before-you-pay).
 
 ## Sources
 

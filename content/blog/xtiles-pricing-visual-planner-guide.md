@@ -1,6 +1,6 @@
 ---
 title: xTiles Pricing: Is the Visual Planner Worth It? (2026)
-description: xTiles is free to start, with Plus at $12.42 and Pro at $24.92 per user a month on annual billing. Compare limits and AI access.
+description: xTiles is free to start, with Plus at $12.42 and Pro at $24.92 per user a month on annual billing. Compare limits, AI access and who should upgrade.
 date: 2026-12-11
 category: saas
 author: ToolKenzon Editorial
@@ -131,25 +131,27 @@ If you plan mainly in a calendar, or your team already works well in a project t
 
 ### Is xTiles free?
 
-Yes. The free plan includes unlimited pages and projects and 3 personal spaces.
+Yes. The free plan includes unlimited pages and projects, free templates, three personal spaces, Google and Outlook calendar, 1,000 AI Assistant credits and limited AI integrations. For one person organizing study, work and home, that can be enough. Recurring tasks require Plus.
 
 ### How much is xTiles Plus?
 
-$19 a month, or $12.42 a month on annual billing.
+Plus costs $19 per user a month on monthly billing, or $12.42 per user a month on annual billing, in US dollars. The pricing page says annual billing saves $79 a year and that VAT may apply. We checked these figures on December 11, 2026.
 
 ### Does xTiles have AI?
 
-Yes. Free includes 1,000 AI credits and Plus lists an unlimited AI Assistant.
+Yes. The free plan lists an AI Assistant with 1,000 credits and limited AI integrations. Plus lists an unlimited AI Assistant with basic integrations, and Pro adds unlimited AI integrations with agent editing. The page we read did not say how many actions one credit covers.
 
 ### Does xTiles sync with calendars?
 
-The pricing page lists Google and Outlook calendar.
+The pricing page lists Google and Outlook calendar, including on the free plan. Before relying on it, connect your own calendar and check which events appear, whether changes flow in both directions and how all-day events display on your phone as well as your computer.
 
 ## Verdict
 
 Start free and stay there until a limit gets in your way. Plus is reasonable for a person who plans every day. Pro is worth it only if shared spaces and AI agent control are central to your work.
 
 [Try xTiles](/go/xtiles)
+
+**Related reading:** [Xmind pricing for mind mapping](/blog/xmind-pricing-pro-vs-premium), [automations that save hours](/blog/automations-to-save-hours) and [AI tools for small businesses](/blog/ai-tools-for-small-business).
 
 ## Sources
 
