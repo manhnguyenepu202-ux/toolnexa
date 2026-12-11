@@ -89,6 +89,12 @@ COVERS={
 'joggai-avatar-ads-guide':['joggai'],
 'crayo-faceless-shorts-guide':['crayo'],
 'focusee-screen-recording-guide':['focusee'],
+'wispr-flow-dictation-guide':['wispr-flow'],
+'krisp-remote-calls-guide':['krisp'],
+'notta-transcription-pricing-guide':['notta'],
+'jenni-ai-pricing-students-guide':['jenni'],
+'getimg-ai-pricing-guide':['getimg'],
+'base44-pricing-app-cost-guide':['base44'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])
