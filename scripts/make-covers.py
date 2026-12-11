@@ -95,6 +95,12 @@ COVERS={
 'jenni-ai-pricing-students-guide':['jenni'],
 'getimg-ai-pricing-guide':['getimg'],
 'base44-pricing-app-cost-guide':['base44'],
+'vista-social-agency-pricing-guide':['vista-social'],
+'ahaslides-live-polls-pricing-guide':['ahaslides'],
+'bounceban-catch-all-verification-guide':['bounceban'],
+'scrape-do-pricing-credit-guide':['scrape-do'],
+'domestika-plus-pricing-guide':['domestika'],
+'easeus-recover-deleted-files-guide':['easeus-data-recovery'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])

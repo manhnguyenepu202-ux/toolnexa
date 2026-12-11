@@ -113,6 +113,10 @@ It fits less well if you want to shoot and cut your own footage, or if you need 
 
 Not every video needs a subscription. If you publish one short clip a month, a screen recording or a slideshow made in tools you already own may be all you need. VideoGen earns its price when you produce on a schedule and the time saved on assembly is worth more than $19 to $29. Judge that by timing one real video from script to export, including your corrections, and comparing it with how long the same job takes you today.
 
+## Preparing a script that generates well first time
+
+Each regeneration costs credits, so the cheapest improvement is a clearer script. Split it into short scenes, one idea per scene, and write a one-line visual note under each: what should be on screen, and whether it can be a still image. Spell brand names and numbers the way they should be spoken. Mark the two or three moments that deserve motion. Decide the aspect ratio before you start, since switching later can mean redoing visuals. Then generate one scene and check voice, captions and style before you run the whole video. If that scene is wrong, you have spent a few credits instead of a few thousand.
+
 ## FAQ
 
 ### How much does VideoGen cost?

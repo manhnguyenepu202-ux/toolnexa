@@ -103,6 +103,10 @@ List the three images you most need next month and the model you expect to use f
 
 By the page's own figures, one UGC video costs about as much as four or five premium images, and Seedance 2.5 videos cost far more: Core's 19,000 credits cover about 15 of them, or roughly 1,270 credits each. If video is your main need, work out the monthly clip count first, because it will decide the plan on its own. Make a still image you are happy with before animating it, keep clips short, and ask for one simple movement. Each retry on video costs as much as many images.
 
+## Organizing what you make
+
+Credits are spent twice when you cannot find an image and generate it again. Use clear file names with the project, subject and version. Keep a folder of approved images and a note of the prompt and model for each. Delete near-duplicates after choosing. For a product line, build a small set of repeatable scenes with the same light and angle, so new items match the old ones. Consistency makes a shop look intentional and cuts the number of attempts, which at about 13 cents per premium image adds up over a year.
+
 ## FAQ
 
 ### How much does getimg.ai cost?

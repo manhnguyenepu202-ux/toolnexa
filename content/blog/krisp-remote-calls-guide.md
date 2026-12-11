@@ -109,6 +109,10 @@ Accent conversion changes how a voice sounds to help listeners follow it. Core l
 
 If others hear no sound, confirm the call app is using the Krisp microphone and that Krisp itself points to your physical microphone. If your voice sounds robotic, turn off the second noise filter in the call app. If notes are missing, check which calendar is connected and whether recording was switched on. If the laptop fan spins up, close video effects and other heavy programs. Restarting both apps after changing devices solves many of these before you need support.
 
+## Free alternatives to try first
+
+Zoom, Google Meet and Microsoft Teams each include some noise suppression, and several meeting platforms offer built-in transcripts on business plans. Check what you already pay for. Run the same one-minute recording with the built-in setting and with Krisp's trial, with your real background noise, and ask a colleague to pick the clearer one without telling them which is which. If they cannot hear a difference, keep your money. If the built-in filter chops your words or lets voices through, you have a concrete reason to subscribe.
+
 ## FAQ
 
 ### How much does Krisp cost?

@@ -104,6 +104,10 @@ It does not find an audience, check facts or give you rights. If a story claims 
 
 Work out your true cost before you commit. On monthly Hobby, $29 spread over 30 narrated videos is about 97 cents each in software. If each video also takes 40 minutes of writing and review, your time is by far the bigger expense. Improving the script by ten minutes will usually matter more than any plan feature. Track both for two weeks. If you are not willing to spend the writing time, a faster tool will only help you produce more videos that nobody watches.
 
+## A checklist before you publish
+
+Is the story yours, or used with permission? Would a viewer know if it is fiction? Does any name, logo or screenshot belong to a real person or company? Is the voice clear over the background audio, and are captions readable on a small screen? Does the first line give a reason to stay? Is this video different from your last five in more than the text? If you answer no to any of these, fix it before posting. A slower schedule of distinct videos is safer for a channel than a daily stream of look-alikes.
+
 ## FAQ
 
 ### How much is Crayo?

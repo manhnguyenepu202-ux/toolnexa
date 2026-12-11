@@ -109,6 +109,10 @@ Pick your best-selling item, since it already converts. Make three ads that diff
 
 Translating one ad into several languages is cheap in credits, which makes it tempting to publish everything at once. Resist that. Machine translation can get product claims, units and idioms wrong, and a claim that is fine in English may be restricted elsewhere. Have a native speaker review each version before you spend ad money on it. Start with the one market where you can actually ship and support buyers. A translated ad that leads to an English-only checkout wastes the click.
 
+## Keeping scripts accurate
+
+Avatar tools will say anything you type, with the same confident delivery. Check every claim against your product page and supplier documents before you generate: materials, sizes, compatibility, shipping times and warranty. Remove words such as "best", "guaranteed" or "clinically proven" unless you can prove them. If a price or discount is mentioned, set a date to take the ad down. Have one person other than the writer read the script. This takes ten minutes and prevents the most expensive kind of mistake, an ad that gets rejected, refunded or reported after money has already been spent on it.
+
 ## FAQ
 
 ### How much does JoggAI cost?

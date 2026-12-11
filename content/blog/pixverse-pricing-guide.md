@@ -113,6 +113,10 @@ Suppose you want 12 short product clips a month, each five seconds long. At the 
 
 If you cannot say which of those lines describes you, stay on Free for another week. The cost of waiting is nothing, while a yearly plan bought too early is $96 to $1,788 that you may not recover.
 
+## Checking output before you publish
+
+Watch every clip at full size, then once more frame by frame around hands, faces, text and product shapes, where generated video most often goes wrong. A product that changes shape between frames misrepresents what you sell. Do not generate real people or brands without permission. Label AI footage where a platform asks for it. Keep the prompt, model name and date with each published file, so you can answer a question about how it was made, or recreate a style that worked. Rejecting a flawed clip costs credits; publishing it can cost trust.
+
 ## FAQ
 
 ### How much does PixVerse cost?

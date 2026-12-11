@@ -99,6 +99,10 @@ Does it capture your app correctly, including pop-up menus? Is the zoom level re
 
 Record the five questions customers ask most often, one short video each. Put them on your help page and link them in replies. This is where automatic zoom pays off: you can update a clip in minutes when a screen changes, without relearning an editor. Count how many support emails those topics produce before and after. If the number falls, you have a clear return on a $49.99 license. If nobody watches, shorten the videos, put the answer in the first ten seconds and add the same steps as text underneath for people who prefer to read.
 
+## Sharing and hosting the finished video
+
+Choose where the video will live before you export. For a help center, host it where you can replace the file without changing the link. For social, export vertical and keep the key interface in the middle of the frame. Add a short written version of the steps underneath, which helps search engines, people on slow connections and anyone who cannot use audio. Include the app version or date in the description. When a button moves, you will know exactly which videos to redo, and viewers will know whether what they see is current.
+
 ## FAQ
 
 ### How much does FocuSee cost?

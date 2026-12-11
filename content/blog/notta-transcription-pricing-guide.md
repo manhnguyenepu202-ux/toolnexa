@@ -105,6 +105,10 @@ With 58 languages on offer, check the exact one you need, including regional acc
 
 A transcript is easier to copy than a recording, so treat it with more care, not less. Remove names, phone numbers and health or financial details before sharing outside the group that attended. Set an expiry for shared links where possible, and delete old files on a schedule, for example at the end of each term or project. If a participant asks for their words to be removed, have a plan for doing it. Check your organization's rules on where recordings may be stored, since a free account used for work can break them without anyone noticing.
 
+## Turning a transcript into something useful
+
+A raw transcript is long and hard to use. Right after the meeting, pull out three things: decisions, actions with an owner and date, and open questions. Send those, not the whole file. For lectures, turn headings into your own outline. For interviews, tag passages by theme so you can find quotes later, and note the time stamp beside each quote you plan to use. This step takes ten minutes per hour of audio and is where the value of transcription appears. Without it, you are paying to store text nobody will read.
+
 ## FAQ
 
 ### How much does Notta cost?

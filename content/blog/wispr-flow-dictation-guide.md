@@ -101,6 +101,14 @@ One of the most useful places for voice is the prompt box. People type short pro
 
 The comparison table lists support for more than 100 languages. Support does not mean equal quality. Test the language and accent you actually use, and try switching mid-sentence if you do that in real life. If you write in two languages, check punctuation and proper names in both before relying on it for anything that goes to a client.
 
+## When to switch back to the keyboard
+
+Voice is not always faster. Short replies of a few words, careful legal wording, lists of numbers and anything with unusual symbols are usually quicker to type. So is editing: moving a cursor by hand beats describing the change aloud. In shared spaces, speaking drafts can disturb others and can expose what you are writing to anyone nearby. A practical split is voice for the first pass of long text and keyboard for everything that needs precision. If after two weeks that long-text share is small, the free allowance may be all you need.
+
+## A note on cost for households and freelancers
+
+Prices are per person, so two people mean two seats. A freelancer can usually treat one Pro seat as a business expense, subject to local tax rules, while a family member who dictates a few notes a week is likely fine on the free plan. Start each person on Free and upgrade only the one who keeps hitting the limit.
+
 ## FAQ
 
 ### How much does Wispr Flow cost?

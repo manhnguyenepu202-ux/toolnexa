@@ -103,6 +103,10 @@ Create a test account for each type of user and walk through signup, the main ta
 
 Describe the users, the screens, the data and the rules in one message. For example: two roles, coach and client; clients see only their own bookings; a booking has a date, a time and a status; the coach can cancel any booking; send a reminder the day before. Ask the builder to list its assumptions before it writes anything. Correcting a plan costs far less than rebuilding screens. Keep that description in a file and update it as the app changes, so every later request starts from the same facts.
 
+## Keeping the app maintainable
+
+A fast first build can become hard to change. After each working feature, write one or two lines about what it does and which data it uses. Name screens and fields plainly. Avoid asking for large redesigns once real users depend on the app; change one thing, then test the main task again. Review user roles whenever you add a screen, since new pages are where access mistakes appear. Once a month, export or sync what you can and note the date. These habits save message credits too, because you can describe problems precisely instead of asking the builder to guess.
+
 ## FAQ
 
 ### Is Base44 free?

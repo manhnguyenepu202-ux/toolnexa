@@ -107,6 +107,10 @@ Before publishing each clip, confirm that it makes sense to someone who has not 
 
 Skip a paid plan if you publish less than twice a month, if your content depends on what is on screen more than on what is said, or if you already have an editor who picks clips well. In those cases the free plan is enough to experiment, and your money is better spent on a microphone.
 
+## Measuring your real cost per usable clip
+
+Divide what you paid for a month by the number of clips you actually published, not the number the tool proposed. Suppose a weekly show on $29 monthly Pro yields eight good clips a month: that is about $3.60 per published clip, plus your review time. If only two survive review, it is $14.50 each and worth questioning. Improve the input before you change plans: a clearer microphone, tighter questions and trimmed small talk usually raise the share of usable clips. Track the figure for a month and you will know whether the subscription earns its place.
+
 ## FAQ
 
 ### How much is OpusClip per month?

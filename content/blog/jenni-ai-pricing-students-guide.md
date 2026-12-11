@@ -102,6 +102,10 @@ Before you hand in work drafted with any assistant, do four passes. Check every 
 
 Autocomplete helps with momentum: finishing a transition, rephrasing a clumsy line or suggesting where a paragraph could go next. It is weak at knowing what your study found, how strong a result was, or which limitation matters. Never accept a number, a causal claim or a quotation you did not put there. A useful habit is to write the claim and the evidence yourself, then let the tool help with the wording around them. If you accept three suggestions in a row without changing a word, stop and ask whether the paragraph still says what you think.
 
+## Keeping evidence of your own work
+
+Save dated versions of your draft, your reading notes and your outline. If an instructor or editor asks how you wrote a paper, this record is the clearest answer, and it matters more than any detector score. Write your argument in your own outline first, so you can show where each section came from. Note where you used AI help and for what, which also makes a disclosure statement easy to write. Do not paste generated paragraphs you have not rewritten and checked. The goal is a paper you can discuss in detail without looking at it.
+
 ## FAQ
 
 ### Is Jenni AI free?
