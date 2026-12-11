@@ -101,6 +101,12 @@ COVERS={
 'scrape-do-pricing-credit-guide':['scrape-do'],
 'domestika-plus-pricing-guide':['domestika'],
 'easeus-recover-deleted-files-guide':['easeus-data-recovery'],
+'genspark-pricing-credits-guide':['genspark'],
+'xmind-pricing-pro-vs-premium':['xmind'],
+'flowith-pricing-guide':['flowith'],
+'appy-pie-pricing-app-builder-guide':['appy-pie'],
+'packify-ai-packaging-design-pricing':['packify'],
+'xtiles-pricing-visual-planner-guide':['xtiles'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])

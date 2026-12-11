@@ -11,5 +11,11 @@ module.exports = [
   { slug: 'pacdora', name: 'Pacdora', website: 'https://www.pacdora.com', affiliateUrl: 'https://pacdora.sjv.io/c/6833997/2114187/26804' },
   { slug: 'toolsaday', name: 'Toolsaday', website: 'https://toolsaday.com', affiliateUrl: 'https://toolsaday.com/writing/email-generator?via=Tatsuki' },
   { slug: 'chatcut', name: 'ChatCut', website: 'https://chatcut.io', affiliateUrl: 'https://chatcutcn.pxf.io/7Xvzer' },
-  { slug: 'emergent', name: 'Emergent', website: 'https://app.emergent.sh', affiliateUrl: 'https://emergent.sjv.io/dyMxXM' }
+  { slug: 'emergent', name: 'Emergent', website: 'https://app.emergent.sh', affiliateUrl: 'https://emergent.sjv.io/dyMxXM' },
+  { slug: 'genspark', name: 'Genspark', website: 'https://www.genspark.ai', affiliateUrl: 'https://mainfuncpteltd.sjv.io/1G4M7d' },
+  { slug: 'xmind', name: 'Xmind', website: 'https://xmind.com', affiliateUrl: 'https://xmindltd.sjv.io/ZVgvN1' },
+  { slug: 'flowith', name: 'Flowith', website: 'https://flowith.io', affiliateUrl: 'https://flowith.sjv.io/gR3eGB' },
+  { slug: 'appy-pie', name: 'Appy Pie', website: 'https://www.appypie.com', affiliateUrl: 'https://appypie.pxf.io/4avXWn' },
+  { slug: 'packify', name: 'Packify', website: 'https://www.packify.ai', affiliateUrl: 'https://packify.sjv.io/B54VPL' },
+  { slug: 'xtiles', name: 'xTiles', website: 'https://xtiles.app', affiliateUrl: 'https://xtiles.sjv.io/zzJ54M' }
 ];
