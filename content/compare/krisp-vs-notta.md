@@ -1,7 +1,7 @@
 ---
 title: Krisp vs Notta (2026): Bot-Free Notes or Cheap Multilingual Transcription?
 description: Krisp cleans up your calls and takes notes without a bot; Notta transcribes 58 languages for less. We compare pricing, privacy, billing risk and which to choose.
-updated: 2026-11-15
+updated: 2026-12-11
 evidence: research
 ---
 
@@ -9,7 +9,7 @@ evidence: research
 
 ## How we evaluated this
 
-This is a research-based comparison, without running either tool on our own meetings. We read both pricing pages and help centres, G2, App Store and Trustpilot reviews, and independent write-ups. Checked November 15, 2026.
+This is a research-based comparison, without running either tool on our own meetings. We read both pricing pages and help centres, G2, App Store and Trustpilot reviews, and independent write-ups. Checked November 15, 2026; Krisp plans re-checked December 11, 2026.
 
 ## The short answer
 
@@ -20,7 +20,7 @@ Pick **Krisp** if noisy calls are your problem and you want notes without a bot 
 - Background noise or other voices are hurting your calls.
 - Clients or your company don't allow meeting bots.
 - You mostly hold meetings in English.
-- You want a usable free plan for daily calls.
+- You want to test everything for 7 days before paying.
 
 ## Choose Notta if
 
@@ -38,7 +38,7 @@ Pick **Krisp** if noisy calls are your problem and you want notes without a bot 
 | Languages | Fewer, English-first | 58 |
 | File uploads | Limited | Yes |
 | Mobile recording | Limited | Yes |
-| Free plan | 60 min/day noise cancellation, 7-day notes | 120 min/month, 3 min per recording |
+| Free option | 7-day trial only | Free plan: 120 min/month, 3 min per recording |
 | Biggest complaint | Support, lost notes | Charges after cancelling |
 
 ## Pricing head-to-head
@@ -63,7 +63,7 @@ Krisp scores around 4.6–4.7 on G2, with praise centred on how well it removes 
 
 ## Verdict
 
-Krisp is the safer, more polished choice for live calls. Notta gives more transcription for the money and far wider language support, but only choose it if you're careful with billing. Both have free plans, so test your real use case before paying.
+Krisp is the safer, more polished choice for live calls. Notta gives more transcription for the money and far wider language support, but only choose it if you're careful with billing. Krisp has a 7-day trial and Notta a limited free plan, so test your real use case before paying.
 
 ## FAQ
 

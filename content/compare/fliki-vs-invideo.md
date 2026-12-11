@@ -1,7 +1,7 @@
 ---
 title: Fliki vs InVideo (2026): Which AI Video Tool Should You Pay For?
 description: Fliki is built for narrated stock videos; InVideo's agent generates and edits footage. We compare real credit costs, refunds and recent complaints.
-updated: 2026-11-05
+updated: 2026-12-11
 evidence: research
 ---
 
@@ -48,14 +48,14 @@ Pick by the kind of video you make. For narrated videos using stock footage, esp
 | Entry paid, yearly | $21 a month | $10 a month |
 | Entry credits | 180 | 400 |
 | Next tier, monthly | Premium, $88, 600 credits | Plus, $60, 2,000 credits |
-| Next tier, yearly | $66 a month | $30 a month |
+| Next tier, yearly | $66 a month | $24 a month |
 | Unused credits | Reset monthly | Expire |
 | Extra credits | 180 days | Expire too |
 | Priced | Per user | Per seat |
 
 InVideo looks cheaper on every row, and it does cost less to start. But credit counts mean nothing across tools, as each one charges differently.
 
-Pricing checked November 2026.
+Fliki prices checked November 2026; InVideo prices December 11, 2026.
 
 ## What the money buys
 
@@ -122,7 +122,7 @@ No. Monthly credits don't carry over on either tool.
 
 ## Sources
 
-Pricing checked November 2026.
+Fliki prices checked November 2026; InVideo prices December 11, 2026.
 
 - [Fliki pricing](https://fliki.ai/pricing)
 - [Fliki credit guide](https://fliki.ai/masterclass/tutorials/credits)

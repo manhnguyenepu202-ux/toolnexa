@@ -1,7 +1,7 @@
 ---
 title: Krisp Review (2026): Noise Cancellation Plus Bot-Free Meeting Notes
-description: Krisp cleans up noisy calls and writes meeting notes without a bot joining. Here's what the free plan covers, what Core costs, and who should look elsewhere.
-updated: 2026-11-15
+description: Krisp cleans up noisy calls and writes meeting notes without a bot joining. Here's what the 7-day trial covers, what Core costs, and who should look elsewhere.
+updated: 2026-12-11
 evidence: research
 ---
 
@@ -10,14 +10,14 @@ evidence: research
 ## Key takeaways
 
 - **What it is:** a desktop app that removes background noise and other voices from your calls, then transcribes and summarises the meeting.
-- **What it really costs:** Core is $16 a month, or $8 a month billed yearly. The free plan gives 60 minutes of noise cancellation a day.
+- **What it really costs:** Core is $16 a month, or $8 a month billed yearly. There is a 7-day trial, but no free plan any more.
 - **Best for:** remote workers in noisy homes, cafés or shared offices who want notes without a recording bot in the call.
-- **Skip it if:** you need long-term note history for free, or you mainly take calls on your phone.
+- **Skip it if:** you need a free tool, or you mainly take calls on your phone.
 - **Our score:** 8.0/10. Excellent at its core job, with weaker reviews on support and billing.
 
 ## How we evaluated this
 
-This is a research-based review, without running Krisp on our own calls. We read Krisp's pricing and plan pages, its help centre, G2 reviews, Trustpilot reviews and independent write-ups. Checked November 15, 2026.
+This is a research-based review, without running Krisp on our own calls. We read Krisp's pricing and plan pages, its help centre, G2 reviews, Trustpilot reviews and independent write-ups. Checked November 15, 2026; plans, prices and trial terms re-checked December 11, 2026.
 
 ## What Krisp actually is
 
@@ -40,13 +40,14 @@ On top of that, Krisp records and transcribes the meeting from your own device, 
 
 **Works almost everywhere.** Because it acts as a virtual microphone and speaker, any call app that lets you choose devices can use it.
 
-**A useful free plan.** Sixty minutes a day of noise cancellation covers many people's daily calls, and transcription is included.
+**A no-card trial.** Seven days with all premium features is enough to test it on real calls.
 
 ## What users complain about
 
 - **Support and billing.** Trustpilot reviews are noticeably more negative than G2, with complaints about slow support replies and problems around cancellations.
 - **Lost or missing notes.** Some users report recordings or notes that didn't save. Keep important meetings backed up another way until you trust it.
-- **Short free history.** Notes on the free plan are kept for 7 days, so it's a trial for note-taking rather than an archive.
+- **No free plan.** Krisp's terms say all access ends when the trial does unless you subscribe. You get 90 days to export your content.
+- **No refunds on renewals.** The terms say fees are non-refundable, with narrow exceptions.
 - **Desktop focus.** The noise cancellation people pay for is built around the desktop app, not phone calls.
 - **Resource use.** On older laptops, a few users notice extra CPU load during calls.
 
@@ -54,9 +55,10 @@ On top of that, Krisp records and transcribes the meeting from your own device, 
 
 | Plan | Price | Key limits |
 |---|---|---|
-| Free | $0 | 60 min/day noise cancellation, transcription, a few AI notes per day, 7-day history |
-| Core | $16/mo, or $8/mo billed yearly | Unlimited noise cancellation, AI notes, longer history |
-| Advanced / Business | Higher, per seat | Team features, admin controls, accent conversion add-ons |
+| Free trial | $0 for 7 days | All premium features, no credit card |
+| Core | $16/mo, or $8/mo billed yearly | Unlimited noise cancellation and AI notes, 1 hour a day of accent conversion, 10 GB storage |
+| Advanced | $30/mo, or $15/mo billed yearly | 4 hours a day of speaker-side accent conversion, SSO, advanced admin, 60 GB storage |
+| Enterprise | Custom | HIPAA compliance, unlimited storage |
 
 Prices vary by region and change often. Check the pricing page through the Visit button before you pay, and note that the $8 figure means paying for the whole year upfront.
 
@@ -73,7 +75,7 @@ Overall: 8.0/10.
 
 **Notta** is cheaper for heavy transcription and covers far more languages, but it sends a bot into meetings and has serious billing complaints. See our [Krisp vs Notta comparison](/compare/krisp-vs-notta).
 
-**Built-in noise suppression** in Zoom, Teams and Meet is free and good enough for many people. Try it first if your background is only mildly noisy.
+**Built-in noise suppression** in Zoom, Teams and Meet is included with those apps and good enough for many people. Try it first if your background is only mildly noisy.
 
 **NVIDIA Broadcast** is a free alternative for noise removal if you have a supported NVIDIA graphics card, though it has no meeting notes.
 
@@ -81,7 +83,7 @@ Overall: 8.0/10.
 
 1. Install the desktop app and set Krisp as the microphone and speaker in your call app.
 2. Join a test call with a fan or music on and listen to a recording of yourself.
-3. Check how many minutes a day you actually use before paying.
+3. Note how many calls a week really need it before paying.
 4. Run one real meeting with notes on, and read the summary against your own memory.
 5. If you upgrade, put a calendar reminder a week before renewal.
 
@@ -89,18 +91,18 @@ Overall: 8.0/10.
 
 - You need transcription in many languages.
 - You take most calls on a phone.
-- You want a free, long-term archive of meeting notes.
+- You want a free tool or a free archive of meeting notes.
 - Your call app's built-in noise suppression already does the job.
 
 ## Verdict
 
-Krisp is the easiest way to sound professional from a noisy place, and the bot-free notes are a genuine extra rather than a gimmick. Start on the free plan, because 60 minutes a day tells you quickly whether you need more. If you pay, the yearly plan is the sensible choice, but set a renewal reminder given the support complaints.
+Krisp is the easiest way to sound professional from a noisy place, and the bot-free notes are a genuine extra rather than a gimmick. Start with the 7-day trial on your noisiest calls, and mark the end date. If you pay, the yearly plan is the sensible choice, but set a renewal reminder given the support complaints.
 
 ## FAQ
 
 ### Is Krisp free?
 
-Yes. The free plan includes 60 minutes of noise cancellation a day, transcription and a small number of AI notes, with 7 days of history.
+No, not any more. There is a 7-day free trial with no card needed, and access ends afterwards unless you subscribe.
 
 ### Does Krisp join my meetings as a bot?
 
@@ -116,9 +118,10 @@ Its noise cancellation is mainly a desktop feature. Check the current app store 
 
 ## Sources
 
-Pricing checked November 2026.
+Pricing checked December 11, 2026.
 
 - [Krisp pricing](https://krisp.ai/pricing/)
+- [Krisp terms of use](https://krisp.ai/terms-of-use/)
 - [Krisp help centre](https://help.krisp.ai/)
 - [Krisp reviews on G2](https://www.g2.com/products/krisp/reviews)
 - [Trustpilot page for Krisp](https://www.trustpilot.com/review/krisp.ai)

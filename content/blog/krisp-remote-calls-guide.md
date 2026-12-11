@@ -30,7 +30,7 @@ Krisp runs on your computer between your microphone and your call app. It remove
 
 [See today's Krisp prices on the official site](/go/krisp)
 
-Checked December 11, 2026 on Krisp's pricing page, which advertised 50% savings for annual billing. In November, monthly Core was $16. The page showed a trial rather than the permanent free tier we had noted earlier, so do not count on free use after the week ends without checking inside the app.
+Checked December 11, 2026 on Krisp's pricing page, which advertised 50% savings for annual billing. Month to month, Core was $16 and Advanced $30. There is no free plan: Krisp's terms say access ends when the trial does, with 90 days to export your content.
 
 ## Which plan do you need?
 
@@ -117,11 +117,11 @@ Zoom, Google Meet and Microsoft Teams each include some noise suppression, and s
 
 ### How much does Krisp cost?
 
-Core was $8 and Advanced $15 per user per month with annual billing on December 11, 2026. Monthly billing costs more. Enterprise is quoted individually.
+Core was $8 and Advanced $15 per user per month with annual billing on December 11, 2026. Month to month they were $16 and $30. Enterprise is quoted individually.
 
 ### Is Krisp free?
 
-The pricing page listed a 7-day free trial with no card needed. We noted a limited free plan in November, so check the app for what remains after the trial.
+Only for 7 days. The trial needs no card, and Krisp's terms say access ends afterwards unless you subscribe.
 
 ### Does Krisp join my meeting as a bot?
 

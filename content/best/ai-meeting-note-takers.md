@@ -1,7 +1,7 @@
 ---
 title: Best AI Meeting Note Takers (2026): Granola, Krisp, Otter, Fireflies, Notta
 description: Bot-free or bot-based? We compare five AI meeting note takers on note quality, privacy and consent, languages and real cost, and explain which suits your calls.
-updated: 2026-11-15
+updated: 2026-12-11
 evidence: research
 ---
 
@@ -17,7 +17,7 @@ evidence: research
 
 ## How we evaluated this
 
-This is a research-based guide. We didn't record meetings with these tools for this page. We read each vendor's pricing and help pages, public reviews and 2026 coverage of AI note-taker lawsuits, plus our own [Krisp](/tools/krisp) and [Notta](/tools/notta) reviews. Checked November 15, 2026.
+This is a research-based guide. We didn't record meetings with these tools for this page. We read each vendor's pricing and help pages, public reviews and 2026 coverage of AI note-taker lawsuits, plus our own [Krisp](/tools/krisp) and [Notta](/tools/notta) reviews. Checked November 15, 2026; Krisp plans re-checked December 11, 2026.
 
 ## Bot or no bot?
 
@@ -40,8 +40,8 @@ You type rough notes as usual. Granola listens to your computer's audio and, whe
 
 Krisp removes background noise and voices, then records and summarises the meeting without a bot. If you take calls from home, a café or an open office, it fixes two problems at once.
 
-- **Price:** free plan with 60 minutes of noise cancellation a day; Core $16 a month or $8 a month billed yearly.
-- **Watch out for:** support complaints, and only 7 days of note history on the free plan.
+- **Price:** 7-day free trial; Core $16 a month or $8 a month billed yearly.
+- **Watch out for:** support complaints, and no free plan after the trial.
 
 ## 3. Otter: best cheap transcription
 
@@ -69,7 +69,7 @@ Notta transcribes 58 languages, handles bilingual meetings, and also transcribes
 | Tool | Bot joins? | Free plan | Paid, billed yearly | Paid, monthly |
 |---|---|---|---|---|
 | Granola | No | Yes | Not offered | ~$14/user |
-| Krisp | No | Yes | $8/mo | $16/mo |
+| Krisp | No | No (7-day trial) | $8/mo | $16/mo |
 | Otter | Yes | Yes | $8.33/mo | $16.99/mo |
 | Fireflies | Yes | Yes | $10/seat | $18/seat |
 | Notta | Yes | Yes | ~$8.17/mo | ~$13.99/mo |

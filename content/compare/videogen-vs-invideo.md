@@ -1,7 +1,7 @@
 ---
 title: VideoGen vs InVideo (2026): Which AI Video Tool Costs Less?
 description: VideoGen and InVideo both turn scripts into AI video and both draw heavy billing complaints. We compare real credit costs, refunds and reviews.
-updated: 2026-11-05
+updated: 2026-12-11
 evidence: research
 ---
 
@@ -9,7 +9,7 @@ evidence: research
 
 ## How we evaluated this
 
-This is a research-based comparison, without first-hand test footage of our own. We read both pricing pages and terms, VideoGen's rate card and help centre, InVideo's documentation, and Trustpilot profiles for both, including the 20 latest one-star reviews for each. Checked November 5, 2026.
+This is a research-based comparison, without first-hand test footage of our own. We read both pricing pages and terms, VideoGen's rate card and help centre, InVideo's documentation, and Trustpilot profiles for both, including the 20 latest one-star reviews for each. Checked November 5, 2026; InVideo prices re-checked December 11, 2026.
 
 ## The short answer
 
@@ -29,7 +29,7 @@ VideoGen looks like the better deal for most people, because its entry plans giv
 
 ## The real differences
 
-**Entry price.** VideoGen Pro is $29 monthly or $19 yearly. InVideo Starter is $20 monthly or $10 yearly, which looks cheaper, but it has just 400 credits and no access to Seedance 2.5. InVideo's closer equivalent, Plus, is $60 monthly or $30 yearly.
+**Entry price.** VideoGen Pro is $29 monthly or $19 yearly. InVideo Starter is $20 monthly or $10 yearly, which looks cheaper, but it has just 400 credits and no access to Seedance 2.5. InVideo's closer equivalent, Plus, is $60 monthly or $24 yearly.
 
 **Refunds.** VideoGen's terms say all purchases are non-refundable. InVideo's terms allow a refund within seven days of purchase or renewal, provided you haven't used credits or premium features. That condition limits it, since you can't test much without spending credits.
 
@@ -42,9 +42,9 @@ VideoGen looks like the better deal for most people, because its entry plans giv
 | | VideoGen | InVideo |
 |---|---|---|
 | Entry plan | Pro, $29 monthly, $19 yearly | Starter, $20 monthly, $10 yearly |
-| Mid plan | Advanced, $59, $39 | Plus, $60, $30 |
-| Top self-serve plan | Ultra, $149, $99 | Max, $250 |
-| Plan credits | 6,000, 18,000, 60,000 | 400, 2,000, 8,000 |
+| Mid plan | Advanced, $59, $39 | Plus, $60, $24 |
+| Top self-serve plan | Ultra, $149, $99 | Max, from $150, $60 yearly |
+| Plan credits | 6,000, 18,000, 60,000 | 400, 2,000, 5,000 or more |
 | Rollover | No, but bought credits never expire | No, and bought credits expire too |
 | Refunds | Non-refundable | 7 days, if unused |
 | Commercial use | All plans | Licence in terms; stock has its own licence |
@@ -54,11 +54,11 @@ Credits aren't comparable between these tools, so ignore the raw numbers. A roug
 - **VideoGen Pro:** about 4 minutes of generative video at Standard quality, by its own estimate.
 - **InVideo Plus:** about 35 five-second Seedance 2.5 clips at 720p, or just under 3 minutes.
 
-So VideoGen's estimate is higher, at a lower monthly price. The models and quality differ, though, so treat this as a guide. At yearly prices, the gap closes: $19 against $30 on these plans.
+So VideoGen's estimate is higher, at a lower monthly price. The models and quality differ, though, so treat this as a guide. At yearly prices, the gap closes: $19 against $24 on these plans.
 
 Top-up costs at VideoGen are $10 per 1,000 credits. High quality there uses 100 credits per second, which would burn through Pro's allowance in 60 seconds. Whichever tool you choose, your quality setting matters more than your plan name.
 
-Pricing checked November 2026.
+VideoGen prices checked November 2026; InVideo prices December 11, 2026.
 
 ## What users complain about in each
 
@@ -117,7 +117,7 @@ Neither is our first choice. Synthesia is built around avatars and has a stronge
 
 ## Sources
 
-Pricing checked November 2026.
+VideoGen prices checked November 2026; InVideo prices December 11, 2026.
 
 - [VideoGen pricing](https://videogen.io/pricing)
 - [VideoGen rate card](https://videogen.io/rate-card)

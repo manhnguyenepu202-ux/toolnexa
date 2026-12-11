@@ -203,7 +203,7 @@ module.exports = [
     alternatives: ['invideo', 'synthesia', 'runway'], affiliateUrl: 'https://videogen.io/ai-video-generator?fp_ref=harry-40e5ba'
   }),
   t({
-    slug: 'invideo', name: 'InVideo', vendor: 'Invideo', category: 'ai-tools', sub: 'ai-video',
+    slug: 'invideo', pricingChecked: '2026-12', name: 'InVideo', vendor: 'Invideo', category: 'ai-tools', sub: 'ai-video',
     color: '#111827', website: 'https://invideo.io',
     tagline: 'Agentic AI video editor that generates and cuts video from your instructions.',
     description: 'InVideo is an agentic video editor that generates, cuts and revises video from your instructions, with access to many AI models. It is clever and quick for short videos, but many recent reviews say credits ran out before they got a usable result.',
@@ -372,15 +372,15 @@ module.exports = [
     alternatives: ['opusclip', 'submagic', 'fliki'], affiliateUrl: 'http://crayo.ai/?ref=manhrz'
   }),
   t({
-    slug: 'focusee', pricingChecked: null, name: 'FocuSee', vendor: 'iMobie Inc.', category: 'ai-tools', sub: 'ai-video',
-    color: '#6D28D9', website: 'https://focusee.imobie.com',
+    slug: 'focusee', pricingChecked: '2026-12', name: 'FocuSee', vendor: 'iMobie Inc.', category: 'ai-tools', sub: 'ai-video',
+    color: '#6D28D9', website: 'https://focusee.ai',
     tagline: 'Screen recorder that adds auto-zoom and cursor effects for you.',
     description: 'FocuSee records your screen and webcam, then automatically zooms in on clicks, smooths the cursor and adds backgrounds, so demos and tutorials look edited without manual keyframes. It runs on Windows and Mac.',
-    pricingModel: 'Paid', freePlan: false, startingPrice: 'About $50–60/yr', priceValue: 5,
+    pricingModel: 'Paid', freePlan: false, startingPrice: '$49.99/yr', priceValue: 5,
     score: 7.4, scores: { ease: 8.7, features: 7.8, value: 7.4, support: 6.2 },
     bestFor: 'Creators, marketers and SaaS teams making product demos and tutorials.',
-    pros: ['Auto-zoom follows your clicks', 'Windows and Mac (Screen Studio is Mac-only)', 'Lifetime licence option', '60-day refund on annual and lifetime plans'],
-    cons: ['Free trial exports one watermarked video', 'Prices differ across official pages', 'Some reports of bugs and audio sync issues', 'Not a full video editor'],
+    pros: ['Auto-zoom follows your clicks', 'Windows and Mac (Screen Studio is Mac-only)', 'Lifetime licence option', '60-day refund on yearly and lifetime plans'],
+    cons: ['Free trial exports one watermarked video', 'Prices have shifted between official pages', 'Some reports of bugs and audio sync issues', 'Not a full video editor'],
     features: ['Auto-zoom', 'Cursor smoothing', 'Webcam overlay', 'Auto captions', 'Vertical export'],
     alternatives: ['submagic', 'invideo'], affiliateUrl: 'https://focusee.sjv.io/c/6833997/4097798/59646'
   }),
@@ -438,15 +438,15 @@ module.exports = [
     alternatives: ['wispr-flow']
   }),
   t({
-    slug: 'krisp', name: 'Krisp', vendor: 'Krisp Technologies, Inc.', category: 'ai-tools', sub: 'ai-voice',
+    slug: 'krisp', pricingChecked: '2026-12', name: 'Krisp', vendor: 'Krisp Technologies, Inc.', category: 'ai-tools', sub: 'ai-voice',
     color: '#1C1C3A', website: 'https://krisp.ai',
     tagline: 'Noise cancellation and a bot-free AI meeting note-taker.',
     description: 'Krisp removes background noise and voices from your calls, then transcribes and summarises meetings without sending a bot into the call. It runs as a desktop app alongside Zoom, Meet, Teams and most other call apps.',
-    pricingModel: 'Freemium', freePlan: true, startingPrice: '$8/mo (annual)', priceValue: 8,
+    pricingModel: 'Paid', freePlan: false, startingPrice: '$8/mo (annual)', priceValue: 8,
     score: 8.0, scores: { ease: 8.8, features: 8.3, value: 7.8, support: 6.5 },
     bestFor: 'Remote workers who take calls in noisy places and want notes without a meeting bot.',
-    pros: ['Strong noise and voice cancellation', 'No bot joins your meetings', 'Works with almost any call app', 'Free plan with 60 minutes a day of noise cancellation'],
-    cons: ['Free plan keeps notes for 7 days only', 'Support complaints on Trustpilot', 'Noise cancellation is desktop-focused', 'Paid tiers add up for teams'],
+    pros: ['Strong noise and voice cancellation', 'No bot joins your meetings', 'Works with almost any call app', '7-day free trial with no card needed'],
+    cons: ['No free plan after the trial', 'Support complaints on Trustpilot', 'Noise cancellation is desktop-focused', 'Paid tiers add up for teams'],
     features: ['Noise cancellation', 'Background voice cancellation', 'Meeting transcription', 'AI meeting notes', 'Accent conversion'],
     alternatives: ['notta', 'wispr-flow'], affiliateUrl: 'https://krisp.pxf.io/c/6833997/2859289/33230'
   }),

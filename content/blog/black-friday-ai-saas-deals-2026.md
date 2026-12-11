@@ -22,7 +22,7 @@ color: #111827
 
 - **OpusClip:** on December 3 we saw no sale banner in the part of its pricing page we could read. Pro was $29 monthly, or $174 billed yearly.
 - **Fliki:** on December 3 we saw no sale banner or code on its pricing page, only a standard 25% off for annual billing. Deal sites disagreed on the sale's end date: some said December 2, others said none was published.
-- **InVideo:** a deal site listed 50% off annual plans until November 30.
+- **InVideo:** on December 11 its pricing page showed 50% to 60% off annual plans.
 - **Most Black Friday software deals were annual plans.** If you missed one, starting monthly lets you test the tool before paying for a year.
 
 ## What was reported in 2026
@@ -33,7 +33,7 @@ color: #111827
 |---|---|---|---|
 | [Fliki](/tools/fliki) | Script to narrated video | 50% off annual Standard and Premium with a code (deal sites) | [Check price](/go/fliki) |
 | [OpusClip](/tools/opusclip) | Clip long videos into Shorts | Up to 65% off for "Cyber Month" (deal sites) | [Check price](/go/opusclip) |
-| [InVideo](/tools/invideo) | AI video editor | 50% off annual plans until November 30 (deal site) | [Check price](/go/invideo) |
+| [InVideo](/tools/invideo) | AI video editor | 50% to 60% off annual plans on the official page (December 11) | [Check price](/go/invideo) |
 | [Krisp](/tools/krisp) | Noise cancellation + AI notes | We didn't confirm an offer | [Check price](/go/krisp) |
 | [Tripo](/tools/tripo) | AI 3D model generator | We didn't confirm an offer | [Check price](/go/tripo) |
 | [Submagic](/tools/submagic) | AI captions | We didn't confirm an offer | [Check price](/go/submagic) |

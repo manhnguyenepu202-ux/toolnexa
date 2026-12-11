@@ -1,7 +1,7 @@
 ---
 title: InVideo Review (2026): Clever Agent, Thirsty Credits
 description: InVideo's AI agent can edit and generate video from a prompt, but many users run out of credits first. Here's how far each plan really goes.
-updated: 2026-11-05
+updated: 2026-12-11
 evidence: research
 ---
 
@@ -10,14 +10,14 @@ evidence: research
 ## Key takeaways
 
 - **What it is:** an AI video editor where an agent generates, cuts and revises video from your instructions.
-- **What it really costs:** $20 or $60 a month per seat, $10 or $30 yearly, and $250 for Max. Credits, not the plan name, decide your real output.
+- **What it really costs:** Starter $20 a month, Plus $60 and Max from $150 per seat; $10, $24 and $60 when billed yearly (December 11, 2026 offer). Credits, not the plan name, decide your real output.
 - **Best for:** creators and small teams making short videos, who'll watch their credits closely.
 - **Skip it if:** you need long videos, a predictable monthly bill, or a tool you can leave running unattended.
 - **Our score:** 7.3/10. Impressive software with a pricing model that catches a lot of people out.
 
 ## How we evaluated this
 
-This is a research-based review, without first-hand test footage of our own. We read InVideo's pricing page, documentation and terms, the 20 latest one-star reviews on each of its two Trustpilot profiles, and G2 and Capterra data through search summaries. Everything was checked on November 5, 2026.
+This is a research-based review, without first-hand test footage of our own. We read InVideo's pricing page, documentation and terms, the 20 latest one-star reviews on each of its two Trustpilot profiles, and G2 and Capterra data through search summaries. Plans and prices were re-checked on December 11, 2026; the rest on November 5, 2026.
 
 ## What InVideo actually is
 
@@ -66,12 +66,12 @@ Trustpilot's own summary also mentions praise for support and creative potential
 | Plan | Monthly | Yearly, per month | Credits | Per 1,000 credits |
 |---|---|---|---|---|
 | Starter | $20 | $10 | 400 | $25 to $50 |
-| Plus | $60 | $30 | 2,000 | $15 to $30 |
-| Max | $250 | $250 | 8,000 | $31.25 |
+| Plus | $60 | $24 | 2,000 | $12 to $30 |
+| Max | $150 | $60 | 5,000, with 8,000 and 10,000 options | $12 to $30 |
 
 Prices are per seat. Plan credits reset each month, and extra credits expire too, unlike at some rivals.
 
-Here's what Plus's 2,000 credits buy using InVideo's published Seedance 2.5 rates:
+The yearly prices for Plus and Max were shown as a 60% off promotion, so they may not last. Here's what Plus's 2,000 credits buy using the Seedance 2.5 rates InVideo published when we checked in November:
 
 | Quality | Credits per 5 seconds | Footage from 2,000 credits |
 |---|---|---|
@@ -84,13 +84,13 @@ That's one take of each second, with no retries. Four 30-second ads at 1080p nee
 Some things to know before you pay:
 
 - **Starter is tight.** It doesn't include Seedance 2.5 at all, and 400 credits go quickly.
-- **Max looks like poor value.** There's no yearly discount, so credits cost about twice the yearly Plus rate. Compare several Plus seats first, and check how credits work across seats.
+- **Max is for heavy use.** At the 5,000-credit level it costs about the same per credit as Plus, so buy it for volume, not savings.
 - **Draft first.** Sort out the idea at Draft quality, then spend on the final version.
 - **Check for failed runs.** We found no statement that credits return for a failed or unusable generation.
 
-**Which plan should you pick?** Plus on monthly billing for your first month, so you learn your real credit use. Yearly saves 50%, but the refund rule makes that a commitment.
+**Which plan should you pick?** Plus on monthly billing for your first month, so you learn your real credit use. Yearly billing saved 50% on Starter and 60% on Plus and Max at the December offer, but the refund rule makes that a commitment.
 
-Pricing checked November 2026.
+Pricing checked December 11, 2026.
 
 ## Score breakdown
 
@@ -152,7 +152,7 @@ For agent-led editing, it's more ambitious. For cost per video at entry level, w
 
 ## Sources
 
-Pricing checked November 2026.
+Pricing checked December 11, 2026.
 
 - [InVideo pricing](https://invideo.io/pricing/)
 - [InVideo homepage](https://invideo.io/)

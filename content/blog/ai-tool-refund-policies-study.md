@@ -118,7 +118,7 @@ These counts come from small, negative-only samples, so they say nothing about h
 This is the finding we'd most want a buyer to remember. Many of these tools offer large discounts for paying a year up front:
 
 - AhaSlides' monthly price is about three times its yearly rate.
-- InVideo and OpusClip offer around 50% off for yearly billing.
+- InVideo (50% to 60% on December 11, 2026) and OpusClip (around 50%) offer large discounts for yearly billing.
 - VideoGen saves 33%, which means paying $228 or more up front, under terms that say all purchases are non-refundable.
 - Creatify shows a 30% saving and getimg.ai about 26%, with both plans hard to refund.
 - Base44 saves 20%, and Vista Social's terms let annual renewals rise by up to 7%. Its annual plans renew unless you cancel at least 30 days ahead.

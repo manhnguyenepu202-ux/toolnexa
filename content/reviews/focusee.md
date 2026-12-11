@@ -1,7 +1,7 @@
 ---
 title: FocuSee Review (2026): Auto-Zoom Screen Recording for Windows and Mac
 description: FocuSee makes screen recordings look edited with automatic zoom and cursor effects. What it does well, what the plans cost, and when Screen Studio or Loom fit better.
-updated: 2026-11-15
+updated: 2026-12-11
 evidence: research
 ---
 
@@ -10,14 +10,14 @@ evidence: research
 ## Key takeaways
 
 - **What it is:** a screen recorder that automatically zooms in on your clicks, smooths your cursor and adds backgrounds, for polished demos without manual editing.
-- **What it really costs:** yearly plans start around $50–60, with a lifetime licence available. Prices differ between FocuSee's own pages, so check at checkout.
+- **What it really costs:** Standard is $49.99 a year, Advanced $79.99 a year, and an Advanced lifetime licence $199.99 (December 11, 2026 offer).
 - **Best for:** SaaS teams, course creators and marketers making product demos and tutorials.
 - **Skip it if:** you need quick async messages (Loom is simpler) or full video editing.
 - **Our score:** 7.4/10. Great results for little effort, with some reliability complaints.
 
 ## How we evaluated this
 
-This is a research-based review, without recording with FocuSee ourselves. We read FocuSee's product, pricing and refund pages, its FocuSee 2.0 release notes from April 2026, Trustpilot reviews and independent write-ups. Checked November 15, 2026.
+This is a research-based review, without recording with FocuSee ourselves. We read FocuSee's product, pricing and refund pages, its FocuSee 2.0 release notes from April 2026, Trustpilot reviews and independent write-ups. Checked November 15, 2026; plans and prices re-checked December 11, 2026.
 
 ## What FocuSee actually is
 
@@ -40,12 +40,12 @@ It's made by iMobie and runs on both Windows and Mac, which matters because its 
 
 **Quick exports for several formats.** Landscape for YouTube and vertical for Shorts, Reels and TikTok from the same recording.
 
-**Refund window.** FocuSee states a 60-day money-back guarantee on annual and lifetime plans, which is generous for this category. Monthly plans have a much shorter window, and used AI credits may be deducted.
+**Refund window.** FocuSee's pricing page states a 60-day money-back guarantee on its yearly and lifetime plans, which is generous for this category. Monthly plans have a much shorter window, and used AI credits may be deducted.
 
 ## What users complain about
 
 - **Bugs and export issues.** Some Trustpilot reviewers report crashes, audio drifting out of sync or slow exports.
-- **Confusing pricing.** Different official pages show different yearly prices and plan names.
+- **Shifting prices.** Older official pages have listed different figures, and current ones are shown as discounts.
 - **Limited trial.** The free trial exports one watermarked video, so you can't fully test it before paying.
 - **Editing depth.** It's a recorder with smart effects, not a replacement for a full editor.
 
@@ -54,16 +54,17 @@ It's made by iMobie and runs on both Windows and Mac, which matters because its 
 | Plan | Price | Notes |
 |---|---|---|
 | Free trial | $0 | One watermarked export |
-| Standard (yearly) | About $50–60/yr | Core auto-zoom recording |
-| Advanced | About $25/mo, about $100/yr, or about $200 lifetime | More AI features and credits |
+| Standard | $19.99/mo or $49.99/yr | 1 computer, no AI credits included |
+| Advanced | $24.99/mo or $79.99/yr | 3 computers, 3,600 AI credits a year on yearly |
+| Advanced lifetime | $199.99 once | 5 computers, 1,000 AI credits for one year, version 2.x with a stated free upgrade to 3.x |
 
-These are ranges because FocuSee's pages disagree. The checkout page through the Visit button shows the current price for your region.
+These were shown as discounts from higher list prices, and some countries see local currency. Confirm the amount at checkout.
 
 ## Score breakdown
 
 - **Ease of use, 8.7.** Record, and most of the editing is done for you.
 - **Features, 7.8.** Strong auto-effects, light on manual editing.
-- **Value for money, 7.4.** Good yearly value, but confusing tiers.
+- **Value for money, 7.4.** Good yearly value, though prices have moved around.
 - **Support, 6.2.** Mixed reviews, though the refund window helps.
 
 Overall: 7.4/10.
@@ -114,8 +115,8 @@ Screen Studio is often considered more polished, but it only runs on Mac. On Win
 
 ## Sources
 
-Pricing checked November 2026; prices conflicted across official pages.
+Pricing checked December 11, 2026.
 
-- [FocuSee official site](https://focusee.imobie.com/)
-- [FocuSee pricing](https://focusee.imobie.com/buy.htm)
+- [FocuSee official site](https://focusee.ai/)
+- [FocuSee pricing](https://focusee.ai/pricing.htm)
 - [Trustpilot page for FocuSee](https://www.trustpilot.com/review/focusee.imobie.com)
