@@ -107,6 +107,12 @@ COVERS={
 'appy-pie-pricing-app-builder-guide':['appy-pie'],
 'packify-ai-packaging-design-pricing':['packify'],
 'xtiles-pricing-visual-planner-guide':['xtiles'],
+'mindmanager-pricing-plans-guide':['mindmanager'],
+'terabox-free-vs-premium':['terabox'],
+'book-bolt-pricing-kdp-guide':['bookbolt'],
+'popai-pricing-credits-guide':['popai'],
+'pixazo-pricing-guide':['pixazo'],
+'tapnow-pricing-tapies-guide':['tapnow'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])

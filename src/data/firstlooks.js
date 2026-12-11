@@ -17,5 +17,11 @@ module.exports = [
   { slug: 'flowith', name: 'Flowith', website: 'https://flowith.io', affiliateUrl: 'https://flowith.sjv.io/gR3eGB' },
   { slug: 'appy-pie', name: 'Appy Pie', website: 'https://www.appypie.com', affiliateUrl: 'https://appypie.pxf.io/4avXWn' },
   { slug: 'packify', name: 'Packify', website: 'https://www.packify.ai', affiliateUrl: 'https://packify.sjv.io/B54VPL' },
-  { slug: 'xtiles', name: 'xTiles', website: 'https://xtiles.app', affiliateUrl: 'https://xtiles.sjv.io/zzJ54M' }
+  { slug: 'xtiles', name: 'xTiles', website: 'https://xtiles.app', affiliateUrl: 'https://xtiles.sjv.io/zzJ54M' },
+  { slug: 'mindmanager', name: 'MindManager', website: 'https://www.mindmanager.com', affiliateUrl: 'https://mindmanager.sjv.io/c/6833997/1740331/20231' },
+  { slug: 'terabox', name: 'TeraBox', website: 'https://www.terabox.com', affiliateUrl: 'https://flextechterabox.sjv.io/c/6833997/4038541/57861' },
+  { slug: 'bookbolt', name: 'Book Bolt', website: 'https://bookbolt.io', affiliateUrl: 'https://bookboltio.pxf.io/c/6833997/3979906/55913' },
+  { slug: 'popai', name: 'PopAi', website: 'https://www.popai.pro', affiliateUrl: 'https://01aipteltd.pxf.io/c/6833997/3106551/38580' },
+  { slug: 'pixazo', name: 'Pixazo', website: 'https://www.pixazo.ai', affiliateUrl: 'https://goto.pixazo.ai/c/6833997/3889044/52618' },
+  { slug: 'tapnow', name: 'TapNow', website: 'https://www.tapnow.ai', affiliateUrl: 'https://tapnowai.pxf.io/c/6833997/4036012/57806' }
 ];
