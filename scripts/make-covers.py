@@ -83,6 +83,12 @@ COVERS={
 'invideo-credits-explained':['invideo'],
 'videogen-pricing-guide':['videogen'],
 'fliki-faceless-video-guide':['fliki'],
+'submagic-captions-pricing-guide':['submagic'],
+'opusclip-podcast-clips-guide':['opusclip'],
+'pixverse-pricing-guide':['pixverse'],
+'joggai-avatar-ads-guide':['joggai'],
+'crayo-faceless-shorts-guide':['crayo'],
+'focusee-screen-recording-guide':['focusee'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])
