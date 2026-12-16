@@ -700,7 +700,7 @@ const privacy = () => simple({
   path: '/privacy', title: 'Privacy Policy', h1: 'Privacy Policy',
   description: 'How ToolKenzon collects and uses information.',
   content: `
-<p><em>Last updated: November 5, 2026</em></p>
+<p><em>Last updated: December 16, 2026</em></p>
 <p>This policy explains what information ToolKenzon.com ("we") collects, why we collect it and the choices you have. Questions go to <a href="mailto:${site.email}">${site.email}</a>.</p>
 <h2 id="collect">Information we collect</h2>
 <ul>
@@ -710,7 +710,7 @@ const privacy = () => simple({
 <li><strong>Your device:</strong> we save your light or dark theme choice in your browser's local storage. It stays on your device.</li>
 </ul>
 <h2 id="cookies">Cookies and analytics</h2>
-<p>ToolKenzon does not set its own advertising cookies, and we do not currently run analytics. If we add analytics such as Google Analytics, we will update this page first.</p>
+<p>ToolKenzon does not set its own advertising cookies. We use Google Analytics to measure how the site is used, such as pages viewed, approximate location, device type and clicks on outbound links. Google Analytics sets cookies and processes this data for us. You can block cookies in your browser or install the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out add-on</a>.</p>
 <h2 id="affiliate">Affiliate links</h2>
 <p>Some links go through <code>/go/</code> pages and on to a vendor or affiliate network. After you click, those companies may set cookies or use similar technology to attribute a purchase to us. Their own privacy policies apply. We do not receive your payment details.</p>
 <h2 id="use">How we use it</h2>
