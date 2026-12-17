@@ -126,6 +126,10 @@ STL stores shape only. The colours you saw in the web viewer are lost, which sur
 4. Add supports under overhangs, and a brim if the base is small.
 5. Print a small, quick version first.
 
+**Need filament for that test print?** [Check PLA filament prices on AliExpress](https://sovrn.co/134xtah)
+
+*Affiliate link: ToolKenzon may earn a commission if you buy through this link, at no extra cost to you.*
+
 Holes, thin walls or lost colour? Follow our [step-by-step repair guide for AI 3D models](/blog/fix-ai-3d-models-for-printing).
 
 ## Troubleshooting bad results
