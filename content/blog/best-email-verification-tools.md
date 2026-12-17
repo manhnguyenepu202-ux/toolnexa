@@ -9,7 +9,7 @@ tools: zerobounce, bounceban, allegrow, millionverifier
 cover: mail
 ---
 
-*Affiliate note: ToolKenzon may earn a commission from BounceBan if you buy through our links. The other tools here aren't affiliate partners, and our top pick isn't the one that pays us.*
+*Affiliate note: ToolKenzon may earn a commission from ZeroBounce and BounceBan if you buy through our links, at no extra cost to you. The other tools here aren't affiliate partners, and commission doesn't change our ranking.*
 
 Most email verifiers do a fine job on easy addresses. The real difference shows up on catch-all domains, where the server accepts everything and a basic check learns nothing. If you sell to businesses, that can cover a big share of your list, and it's where these tools stop looking alike.
 
@@ -78,6 +78,8 @@ ZeroBounce earns the top spot for breadth and steadiness. Beyond validation, it 
 **The trade-off:** you pay for it. At $9.90 per 1,000 on its entry subscription, it costs nearly three times BounceBan. Billing and credit surprises were the top theme in its first 20 one-star reviews, including one about Email Finder costing more credits than expected.
 
 Pay-as-you-go starts at $39 for 2,000, which is a poor rate for anything but a one-off.
+
+[Try ZeroBounce](/go/zerobounce), or read our [ZeroBounce review](/tools/zerobounce).
 
 ## 2. BounceBan: best for catch-all lists on a budget
 

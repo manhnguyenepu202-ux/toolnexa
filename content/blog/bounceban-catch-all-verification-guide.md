@@ -9,7 +9,7 @@ tools: bounceban, zerobounce, allegrow
 cover: book
 ---
 
-*Affiliate note: ToolKenzon may earn a commission if you buy through the BounceBan links in this article. It costs you nothing extra and it doesn't change what we say.*
+*Affiliate note: ToolKenzon may earn a commission if you buy through the BounceBan or ZeroBounce links in this article. It costs you nothing extra and it doesn't change what we say.*
 
 **Short answer:** BounceBan is built to judge catch-all addresses that many verifiers mark as risky. A 10,000-credit pack was shown at $34 on the monthly subscription option, about $40 pay-as-you-go. Test it with a small real send before trusting any accuracy claim. We have not run our own benchmark.
 

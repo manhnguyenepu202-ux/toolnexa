@@ -842,7 +842,7 @@ module.exports = [
     pros: ['Broad deliverability toolkit in one account', 'Unknown results are free', 'Long public track record of user reviews'],
     cons: ['Costs far more per check than specialist verifiers', 'Pay-as-you-go pricing is hard to compare', 'Billing and credit surprises lead its one-star reviews'],
     features: ['Email validation', 'Catch-all resolution', 'Activity data', 'Email finder', 'Warm-up', 'Inbox placement tests', 'Blacklist and DMARC monitoring'],
-    alternatives: ['bounceban', 'allegrow', 'millionverifier']
+    alternatives: ['bounceban', 'allegrow', 'millionverifier'], affiliateUrl: 'https://aff.zerobounce.net/Ag4LYD'
   }),
   t({
     slug: 'allegrow', name: 'Allegrow', vendor: 'Allegrow (Direct Software Limited)', category: 'email-marketing', sub: 'email-verification',

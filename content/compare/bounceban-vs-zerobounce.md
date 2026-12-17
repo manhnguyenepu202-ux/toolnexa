@@ -5,7 +5,7 @@ updated: 2026-11-05
 evidence: research
 ---
 
-*Affiliate note: ToolKenzon may earn a commission through the BounceBan link on this page. ZeroBounce is not an affiliate partner here, and we think it's the better choice for some readers.*
+*Affiliate note: ToolKenzon may earn a commission through the BounceBan and ZeroBounce links on this page, at no extra cost to you.*
 
 ## How we evaluated this
 
