@@ -119,6 +119,7 @@ COVERS={
 'best-ai-app-builders-non-coders':['base44','emergent','medo','appy-pie'],
 'xmind-vs-mindmanager-vs-xtiles':['xmind','mindmanager','xtiles'],
 'searchanise-pricing-shopify-search-guide':['searchanise-home'],
+'how-to-use-scrape-do-api-tutorial':['scrape-do-docs'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])

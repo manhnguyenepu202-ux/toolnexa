@@ -38,6 +38,7 @@ function render(md, { idPrefix = '' } = {}) {
   let para = [];
   let list = null; // { type, items }
   let table = [];
+  let code = null; // lines inside a ``` fence
 
   const flushPara = () => {
     if (para.length) html.push(`<p>${inline(para.join(' '))}</p>`);
@@ -64,6 +65,12 @@ function render(md, { idPrefix = '' } = {}) {
   for (const raw of lines) {
     const line = raw.trimEnd();
     let m;
+    if (code) {
+      if (/^```\s*$/.test(line)) { html.push(`<pre class="code-block"><code>${esc(code.join('\n'))}</code></pre>`); code = null; }
+      else code.push(raw);
+      continue;
+    }
+    if (/^```[\w-]*\s*$/.test(line)) { flushTable(); flushPara(); flushList(); code = []; continue; }
     if (/^\|.*\|$/.test(line.trim())) { flushPara(); flushList(); table.push(line.trim()); continue; }
     flushTable();
     if ((m = line.match(/^!\[([^\]]*)\]\((\/img\/[^)\s]+)(?:\s+"([^"]*)")?\)$/))) {
@@ -94,6 +101,7 @@ function render(md, { idPrefix = '' } = {}) {
     flushList();
     para.push(line.trim());
   }
+  if (code) html.push(`<pre class="code-block"><code>${esc(code.join('\n'))}</code></pre>`);
   flushTable(); flushPara(); flushList();
   return { html: html.join('\n'), toc };
 }
