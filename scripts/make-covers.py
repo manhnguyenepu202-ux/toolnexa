@@ -113,6 +113,12 @@ COVERS={
 'popai-pricing-credits-guide':['popai'],
 'pixazo-pricing-guide':['pixazo'],
 'tapnow-pricing-tapies-guide':['tapnow'],
+'genspark-vs-flowith-vs-popai':['genspark','flowith','popai'],
+'pacdora-vs-packify':['pacdora','packify'],
+'focusee-vs-kommodo':['focusee','kommodo'],
+'best-ai-app-builders-non-coders':['base44','emergent','medo','appy-pie'],
+'xmind-vs-mindmanager-vs-xtiles':['xmind','mindmanager','xtiles'],
+'searchanise-pricing-shopify-search-guide':['searchanise-home'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])

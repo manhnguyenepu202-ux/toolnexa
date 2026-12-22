@@ -23,5 +23,6 @@ module.exports = [
   { slug: 'bookbolt', name: 'Book Bolt', website: 'https://bookbolt.io', affiliateUrl: 'https://bookboltio.pxf.io/c/6833997/3979906/55913' },
   { slug: 'popai', name: 'PopAi', website: 'https://www.popai.pro', affiliateUrl: 'https://01aipteltd.pxf.io/c/6833997/3106551/38580' },
   { slug: 'pixazo', name: 'Pixazo', website: 'https://www.pixazo.ai', affiliateUrl: 'https://goto.pixazo.ai/c/6833997/3889044/52618' },
-  { slug: 'tapnow', name: 'TapNow', website: 'https://www.tapnow.ai', affiliateUrl: 'https://tapnowai.pxf.io/c/6833997/4036012/57806' }
+  { slug: 'tapnow', name: 'TapNow', website: 'https://www.tapnow.ai', affiliateUrl: 'https://tapnowai.pxf.io/c/6833997/4036012/57806' },
+  { slug: 'searchanise', name: 'Searchanise', website: 'https://searchanise.io', affiliateUrl: 'https://searchanise.io/affiliate-program/get/?fpr=tatsuki59' }
 ];
