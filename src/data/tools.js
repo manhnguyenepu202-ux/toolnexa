@@ -700,6 +700,19 @@ module.exports = [
     alternatives: ['surfer-seo']
   }),
   t({
+    slug: 'bluehost', pricingChecked: '2026-12', name: 'Bluehost', vendor: 'Newfold Digital', category: 'saas', sub: 'web-hosting',
+    color: '#196BDE', website: 'https://www.bluehost.com',
+    tagline: 'WordPress-focused shared hosting with a free first-year domain and 24/7 chat.',
+    description: 'Bluehost is a long-running web host recommended by WordPress.org. Its shared plans bundle a free first-year domain, SSL, weekly backups, malware scanning and free WordPress migration. Intro prices need a 3-year term and renew much higher.',
+    pricingModel: 'Paid', freePlan: false, startingPrice: '$2.99/mo (36-mo term)', priceValue: 2.99,
+    score: 7.6, scores: { ease: 8.6, features: 7.8, value: 7.0, support: 7.2 },
+    bestFor: 'Small businesses and bloggers launching a WordPress site who want simple setup and someone to call.',
+    pros: ['Easy WordPress setup and free migration', 'Free domain and SSL in year one', 'Phone support on Business and above', '30-day money-back guarantee'],
+    cons: ['Renewal prices are roughly 3 to 4 times the intro price', 'Lowest prices need a 3-year term', 'Only weekly backups on shared plans', 'Domain fee kept if you refund in year one'],
+    features: ['Shared WordPress hosting', 'Free domain (year one)', 'Free SSL and CDN', 'Weekly backups', 'Malware scanning', 'Staging site', 'WooCommerce plans', 'VPS and dedicated servers'],
+    alternatives: ['webflow'], affiliateUrl: 'https://bluehost.sjv.io/c/6833997/795082/11352'
+  }),
+  t({
     slug: 'webflow', name: 'Webflow', vendor: 'Webflow', category: 'saas', sub: 'website-builder',
     color: '#146EF5', website: 'https://webflow.com',
     tagline: 'Visual website builder with designer-level control and a built-in CMS.',

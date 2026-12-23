@@ -34,7 +34,8 @@ module.exports = [
       { slug: 'web-scraping', name: 'Web Scraping APIs' },
       { slug: 'seo-marketing', name: 'SEO & Marketing' },
       { slug: 'social-media', name: 'Social Media' },
-      { slug: 'website-builder', name: 'Website Builders' }
+      { slug: 'website-builder', name: 'Website Builders' },
+      { slug: 'web-hosting', name: 'Web Hosting' }
     ]
   },
   {
