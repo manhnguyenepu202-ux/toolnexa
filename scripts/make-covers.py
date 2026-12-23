@@ -61,6 +61,7 @@ tripo,rodin,meshy='tripo','rodin','meshy-docs-troubleshooting'
 COVERS={
 'ai-3d-printed-miniatures-figurines':['meshy','tripo'],
 'best-ai-dictation-apps-mac-windows':['wispr-flow','superwhisper','aqua-voice'],
+    'best-web-hosting-for-small-business':['bluehost','hostinger','siteground','dreamhost'],
 'text-to-3d-model-prompts-guide':['tripo','meshy','rodin'],
 'how-to-transcribe-audio-to-text':['notta','krisp','otter','wispr-flow'],
 'how-to-clean-an-email-list':['zerobounce','bounceban','millionverifier'],
