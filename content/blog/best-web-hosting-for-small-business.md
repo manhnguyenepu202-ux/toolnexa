@@ -167,7 +167,7 @@ Yes. Bluehost shows a 30-day money-back guarantee on its plans. If you took the 
 
 Pricing checked December 2026.
 
-- [Bluehost pricing](https://www.bluehost.com/pricing)
+- [Bluehost pricing](/go/bluehost)
 - [Hostinger web hosting](https://www.hostinger.com/web-hosting)
 - [SiteGround web hosting](https://www.siteground.com/web-hosting.htm)
 - [DreamHost web hosting](https://www.dreamhost.com/hosting/shared/)

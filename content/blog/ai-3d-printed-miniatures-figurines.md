@@ -157,7 +157,7 @@ Yes. Use image-to-3D in Tripo, Meshy or Rodin. A clean, front-facing drawing on 
 
 Pricing checked December 2026.
 
-- [Tripo official site and pricing](https://www.tripo3d.ai)
-- [Meshy official site and pricing](https://www.meshy.ai)
-- [Rodin (Hyper3D) official site](https://hyper3d.ai)
+- [Tripo official site and pricing](/go/tripo)
+- [Meshy official site and pricing](/go/meshy)
+- [Rodin (Hyper3D) official site](/go/rodin)
 - [Resin vs FDM 3D printers, BuildNReview](https://buildnreview.com/en/blog/resin-vs-fdm-3d-printer/)
