@@ -47,7 +47,7 @@ Higgsfield puts video, image and audio models under one login, including Seedanc
 | Plus | $47 first month, then $59 | $30 a month | 1,200 | About 34 |
 | Ultra | $79 first month, then $129 | $45 a month | 3,000 | About 85 |
 
-On December 23 the pricing page was running a Christmas sale with a countdown that ended around December 25, so check what you are offered at checkout. Plans also include short unlimited windows on selected models, several of them for only 7 days.
+On December 23 the pricing page was running a Christmas sale advertised as lasting until December 24, so check what you are offered at checkout. Plans also include short unlimited windows on selected models, several of them for only 7 days.
 
 **Our math:** the pricing table lists Seedance 2.5 at 720p as 35 credits for 5 seconds. On Plus at $59, 34 clips works out to about $1.74 each. Keep one clip in three and each usable clip costs about $5.20. The plan card advertises a higher count (80 Seedance 2.5 videos on Plus), which implies fewer credits per video, so check the resolution and length you actually need.
 
