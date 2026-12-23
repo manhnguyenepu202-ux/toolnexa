@@ -18,6 +18,7 @@ async function pageToken(acc) {
 
 (async () => {
   let done = 0, failed = 0;
+  const feeds = {};
   for (const [key, links] of Object.entries(map)) {
     if (done >= LIMIT) break;
     const [, , name] = key.split('|');
@@ -25,6 +26,14 @@ async function pageToken(acc) {
     if (!acc || !posted[key]) { console.log('no account or post:', key); continue; }
     const token = await pageToken(acc);
     let id = String(posted[key].id);
+    if (id === 'manual') {
+      // Older posts were recorded without an id: find them on the Page by the page path in the text.
+      const path = key.split('|')[1];
+      const list = feeds[name] || (feeds[name] = (await get(`${acc.fbPageId}/published_posts?fields=id,message&limit=100&access_token=${token}`)).data || []);
+      const hit = list.find((p) => p.message && new RegExp(`${path.replace(/\/$/, '')}(?![a-z0-9-])`).test(p.message));
+      if (!hit) { console.log('not found on the Page:', key); continue; }
+      id = hit.id;
+    }
     if (!id.includes('_')) id = `${acc.fbPageId}_${id}`;
     const cur = await get(`${id}?fields=message&access_token=${token}`);
     if (cur.error || !cur.message) { failed++; console.log('cannot read:', key, cur.error && cur.error.message); continue; }
@@ -39,7 +48,7 @@ async function pageToken(acc) {
     done++;
     if (!APPLY) continue;
     const r = await (await fetch(`${API}/${id}`, { method: 'POST', body: new URLSearchParams({ message, access_token: token }) })).json();
-    if (r.error) { failed++; console.log('FAILED:', key, r.error.message); break; }
+    if (r.error) { failed++; console.log('FAILED:', key, r.error.message); continue; }
     console.log('edited:', key);
     if (done < LIMIT) await new Promise((res) => setTimeout(res, 90000));
   }
