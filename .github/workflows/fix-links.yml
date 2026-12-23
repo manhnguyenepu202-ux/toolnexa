@@ -1,0 +1,20 @@
+name: Add affiliate links to published posts
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'preview or apply', default: 'preview' }
+      limit: { description: 'max posts', default: '1' }
+permissions:
+  contents: read
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22 }
+      - run: node scripts/fix-links.js
+        env:
+          SOCIAL_ACCOUNTS: ${{ secrets.SOCIAL_ACCOUNTS }}
+          MODE: ${{ inputs.mode }}
+          LIMIT: ${{ inputs.limit }}

@@ -42,14 +42,20 @@ const DISCLOSURE = 'ToolKenzon may earn a commission if you buy through our link
 const NOT_TESTED = "We haven't tested it hands-on; this is based on vendor pages and published reviews.";
 
 // Affiliate links go in the Facebook text (Instagram links are not clickable, so IG keeps "link in bio").
-const shopBlock = (e) => (e.shop && e.shop.length ? `Affiliate links (we may earn a commission):\n${e.shop.map(([n, u]) => `${n}: ${u}`).join('\n')}\n\n` : '');
+const line = (label, url) => `👉 ${label} (affiliate link): ${url}`;
+// At most two buy links, placed right after the hook so they show before "See more".
+const shopBlock = (e, amazonLink) => {
+  const lines = (e.shop || []).slice(0, amazonLink ? 1 : 2).map(([n, u]) => line(n, u));
+  if (amazonLink) lines.push(line('See it on Amazon', amazonLink));
+  return lines.length ? `${lines.join('\n')}\n\n` : '';
+};
 
 const captions = (e) => {
   const tags = e.hashtags || '#AItools #SaaS #Reviews';
   const body = e.blurb || e.title;
   const url = `${SITE}${e.path}`;
   return {
-    fb: `${body}\n\nOur review: ${url}\n\n${shopBlock(e)}${e.notTested === false ? '' : NOT_TESTED + '\n\n'}${DISCLOSURE}\n\n${tags}`,
+    fb: `${body}\n\n${shopBlock(e)}Our review: ${url}\n\n${e.notTested === false ? '' : NOT_TESTED + '\n\n'}${DISCLOSURE}\n\n${tags}`,
     ig: `${body}\n\n📖 Link in bio\n\n${e.notTested === false ? '' : NOT_TESTED + '\n\n'}${DISCLOSURE}\n\n${tags}`
   };
 };
@@ -74,11 +80,10 @@ const bnrCaptions = (e) => {
   const tags = e.hashtags || '#3Dprinting #3Dprinter #makers';
   const note = "We haven't tested it hands-on; this is based on vendor pages and published reviews.";
   const amazonLink = e.amazonUrl || e.amazon;
-  const amazon = amazonLink ? `See it on Amazon${e.amazonName ? ` (${e.amazonName})` : ''}: ${amazonLink}\n\n` : '';
   const disclosure = amazonLink ? 'As an Amazon Associate we earn from qualifying purchases.' : 'BuildNReview may earn a commission if you buy through our links.';
   return {
     th,
-    fb: `${e.blurb}\n\nOur review: ${BNR_SITE}${e.path}?utm_source=facebook&utm_medium=social&utm_campaign=bnr_dec\n\n${shopBlock(e)}${amazon}${note}\n\n${disclosure}\n\n${tags}`,
+    fb: `${e.blurb}\n\n${shopBlock(e, amazonLink)}Our review: ${BNR_SITE}${e.path}?utm_source=facebook&utm_medium=social&utm_campaign=bnr_dec\n\n${note}\n\n${disclosure}\n\n${tags}`,
     ig: `${e.blurb}\n\n📖 Review: buildnreview.com (link in bio)\n\n${note}\n\n${e.shop && e.shop.length ? 'BuildNReview may earn a commission if you buy through our links.' : disclosure}\n\n${tags}`
   };
 };
@@ -86,7 +91,7 @@ const bnrCaptions = (e) => {
 const kzCaptions = (e) => {
   const note = 'The guide may contain affiliate links: we may earn a commission at no extra cost to you.';
   return {
-    fb: `${e.blurb}\n\nOur guide: ${KZ_SITE}${e.path}?utm_source=facebook&utm_medium=social\n\n${shopBlock(e)}${note}\n\n${e.hashtags}`,
+    fb: `${e.blurb}\n\n${shopBlock(e)}Our guide: ${KZ_SITE}${e.path}?utm_source=facebook&utm_medium=social\n\n${note}\n\n${e.hashtags}`,
     ig: `${e.blurb}\n\nOur guide: link in bio\n\n${note}\n\n${e.hashtags}`
   };
 };
