@@ -6,7 +6,8 @@
  *
  * Accounts come from the SOCIAL_ACCOUNTS environment variable (a GitHub secret), a JSON array:
  *   [{"name":"ToolKenzon","fbPageId":"...","fbToken":"<page token>","igUserId":"..."}]
- * Account names must be ToolKenzon / BuildNReview; each only receives its own site's posts. igUserId is optional (the IG token is the same Page token).
+ * Account names must be ToolKenzon / BuildNReview; each only receives its own site's posts.
+ * KenzonReview uses its own secret, KENZONREVIEW_PAGE_TOKEN (the Page token only). igUserId is optional (the IG token is the same Page token).
  *
  * Threads (BuildNReview only) uses its own long-lived token in THREADS_TOKEN_BUILDNREVIEW (valid 60 days). No token, no Threads post.
  *
@@ -24,6 +25,11 @@ const DRY = !!process.env.DRY_RUN;
 const links = require('../src/data/social-links.js');
 const bnrLinks = require('./social-buildnreview.js');
 const BNR_SITE = 'https://buildnreview.com';
+const kzLinks = require('./social-kenzonreview.js');
+const KZ_SITE = 'https://kenzonreview.com';
+// KenzonReview has its own secret holding only the Page token; its Page id is fixed and the IG id is looked up.
+const KZ_PAGE_ID = '1564927446698160';
+const kzToken = (process.env.KENZONREVIEW_PAGE_TOKEN || '').trim();
 const THREADS_API = 'https://graph.threads.net/v1.0';
 const THREADS_LIMIT = 500;
 const threadsTokens = { BuildNReview: (process.env.THREADS_TOKEN_BUILDNREVIEW || '').trim() };
@@ -73,10 +79,35 @@ const bnrCaptions = (e) => {
   };
 };
 
+const kzCaptions = (e) => {
+  const note = 'The guide may contain affiliate links: we may earn a commission at no extra cost to you.';
+  return {
+    fb: `${e.blurb}\n\nOur guide: ${KZ_SITE}${e.path}?utm_source=facebook&utm_medium=social\n\n${note}\n\n${e.hashtags}`,
+    ig: `${e.blurb}\n\nOur guide: link in bio\n\n${note}\n\n${e.hashtags}`
+  };
+};
+
+async function loadAccounts() {
+  const accounts = JSON.parse(process.env.SOCIAL_ACCOUNTS || '[]').filter((a) => a.name !== 'KenzonReview');
+  if (kzToken) {
+    const acc = { name: 'KenzonReview', fbPageId: KZ_PAGE_ID, fbToken: kzToken };
+    try {
+      const j = await (await fetch(`${API}/${KZ_PAGE_ID}?fields=access_token,instagram_business_account&access_token=${kzToken}`)).json();
+      if (j.error) console.log('KenzonReview token problem:', j.error.message);
+      if (j.access_token) acc.fbToken = j.access_token;
+      if (j.instagram_business_account) acc.igUserId = j.instagram_business_account.id;
+    } catch (err) { console.log('KenzonReview lookup failed:', err.message); }
+    accounts.push(acc);
+  }
+  return accounts;
+}
+
 // Each source posts ONLY to the SOCIAL_ACCOUNTS entry with the same name.
 const SOURCES = [
   { account: 'ToolKenzon', site: SITE, links, captions },
-  { account: 'BuildNReview', site: BNR_SITE, links: bnrLinks, captions: bnrCaptions }
+  { account: 'BuildNReview', site: BNR_SITE, links: bnrLinks, captions: bnrCaptions },
+  // Stays silent until its token is added, so it never fails the other sites' run.
+  { account: 'KenzonReview', site: KZ_SITE, links: kzLinks, captions: kzCaptions, optional: !kzToken }
 ];
 
 async function call(url, params) {
@@ -141,7 +172,7 @@ async function checkThreads() {
 }
 
 async function checkAccounts() {
-  const accounts = JSON.parse(process.env.SOCIAL_ACCOUNTS || '[]');
+  const accounts = await loadAccounts();
   if (!accounts.length) { console.log('SOCIAL_ACCOUNTS not set (check skipped)'); return; }
   for (const acc of accounts) {
     try {
@@ -158,10 +189,11 @@ async function checkAccounts() {
   if (!due.length) { console.log(`No entry dated ${today}.`); return; }
   const accounts = DRY && !process.env.SOCIAL_ACCOUNTS
     ? SOURCES.map((s) => ({ name: s.account, fbPageId: 'x', fbToken: 'x', igUserId: 'x' }))
-    : JSON.parse(process.env.SOCIAL_ACCOUNTS || '[]');
+    : await loadAccounts();
   let failed = false;
   for (const { src, e } of due) {
     const acc = accounts.find((a) => String(a.name).toLowerCase() === src.account.toLowerCase());
+    if (!acc && src.optional && !DRY) { console.log(`${src.account}: no token yet, skipped`); continue; }
     if (!acc) { failed = true; console.error(`FAILED: no SOCIAL_ACCOUNTS entry named ${src.account}`); continue; }
     const image = /^https:/.test(e.image) ? e.image : `${src.site}${e.image}`;
     const { fb, ig, th } = src.captions(e);

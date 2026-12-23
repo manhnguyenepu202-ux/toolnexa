@@ -21,6 +21,7 @@ jobs:
         env:
           SOCIAL_ACCOUNTS: ${{ secrets.SOCIAL_ACCOUNTS }}
           THREADS_TOKEN_BUILDNREVIEW: ${{ secrets.THREADS_TOKEN_BUILDNREVIEW }}
+          KENZONREVIEW_PAGE_TOKEN: ${{ secrets.KENZONREVIEW_PAGE_TOKEN }}
           SITE_URL: https://toolkenzon.com
         run: node scripts/social-post.js
       - name: Save posted state
