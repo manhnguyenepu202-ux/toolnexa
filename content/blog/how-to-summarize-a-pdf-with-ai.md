@@ -162,6 +162,10 @@ It depends on the tool's data policy and your organization's rules. Avoid upload
 
 Summarize each one with the same prompt, then ask the tool to compare the summaries.
 
+### Can AI summarize a PDF in another language?
+
+Yes. All three tools here can read a PDF in one language and write the summary in another. Say the output language clearly in your prompt, for example "Summarize this in plain English," and check names, numbers and technical terms against the original, because translation adds one more place for small errors to creep in.
+
 ## Sources
 
 Pricing checked December 2026.

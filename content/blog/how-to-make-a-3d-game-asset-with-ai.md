@@ -147,6 +147,18 @@ It depends on the platform and camera distance: a few thousand triangles for sma
 
 Some tools advertise auto-rigging. For full control, rig in Blender or use Mixamo for humanoids.
 
+### How long does it take to make one game-ready asset with AI?
+
+Generating a draft takes a few minutes. Expect another 20 to 60 minutes per prop to clean the mesh, check the UVs, set the scale and test it in your engine, and longer for a rigged character. AI saves most of the time on the first model, not on the checks that make it game-ready.
+
+### Do AI-generated models need retopology?
+
+Often, yes, for anything that deforms or appears close to the camera. Static background props can usually ship after a quick polygon reduction. Characters that bend at the joints work better with clean, even topology, so check the edge flow in Blender before you rig them, or use the tool's own retopology option where it has one.
+
+### Should I keep the original prompt and files?
+
+Keep the prompt, the generated file and the date for every asset. If a question about licensing or style comes up later, you can show where the asset came from and make a matching one quickly.
+
 ## Sources
 
 Pricing and licence terms checked December 2026.

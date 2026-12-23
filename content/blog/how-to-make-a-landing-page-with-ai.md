@@ -165,6 +165,10 @@ Ask the builder to save form entries to a table, or connect an email marketing t
 
 Base44 is a strong fit because it saves entries to a database out of the box; Emergent suits waitlists for products you will build on the same platform.
 
+### How long does it take to build a landing page with AI?
+
+A first draft usually takes a few minutes. Plan an hour or two more to rewrite the headline and copy in your own words, connect the form, add your domain and test the page on a phone. That extra time is what turns a generic draft into a page people trust.
+
 ## Sources
 
 Pricing checked December 2026.

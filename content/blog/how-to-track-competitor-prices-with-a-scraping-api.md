@@ -119,6 +119,12 @@ A 200 response can still be a block page or an empty template. Check that each p
 
 ![Scrape.do pricing page](/img/shots/scrape-do-pricing.jpg)
 
+## Turning price data into decisions
+
+A price history is only useful if it changes what you do. Start with a simple weekly review: list the products where a competitor is now cheaper than you, the products where you are much cheaper than everyone else, and any product that went out of stock at a competitor. The first group tells you where you may be losing sales. The second shows where you may be leaving margin on the table. The third is a short window where you can often hold your price, because shoppers have fewer places to buy.
+
+Keep a note of what you changed and when, so you can see later whether a price move helped. Avoid matching every drop the moment it happens. Many shops run short promotions, and chasing each one can start a price war that hurts everyone's margin. A rule such as "review only if a competitor stays lower for three days" keeps you calm and saves credits, because you can check less often.
+
 ## How much will it cost?
 
 At our last check, Scrape.do listed:
@@ -178,6 +184,10 @@ Use Scrape.do's free plan with 1,000 credits a month to test a handful of produc
 ### Can I track prices without coding?
 
 Some no-code tools offer price monitoring, but a scraping API with a short script gives more control and usually costs less at scale.
+
+### How many products should I track at first?
+
+Start with your top 20 to 50 products by revenue and two or three main competitors. That is enough to learn how the sites behave and what your credit use looks like before you scale up.
 
 ## Sources
 
