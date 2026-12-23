@@ -1,5 +1,5 @@
 const site = require('../config');
-const { html, raw, formatDate } = require('../lib/util');
+const { html, raw, formatDate, fromPrice } = require('../lib/util');
 const { icon } = require('../lib/icons');
 const C = require('../lib/content');
 const {
@@ -240,7 +240,7 @@ function tool(t) {
   const crumbs = [{ label: cat.name, href: `/category/${cat.slug}` }, { label: `${t.name} Review`, href: `/tools/${t.slug}` }];
   const a = t.article;
   const faqs = a && a.faqs.length ? a.faqs : [
-    [`Is ${t.name} free?`, t.freePlan ? `Yes. ${t.name} has a free plan, and paid plans start from ${t.startingPrice}.` : `${t.name} does not have a permanent free plan${t.pricingModel === 'Free Trial' ? ', but it offers a free trial' : ''}. Paid plans start from ${t.startingPrice}.`],
+    [`Is ${t.name} free?`, t.freePlan ? `Yes. ${t.name} has a free plan, and paid plans start ${fromPrice(t.startingPrice, 'from')}.` : `${t.name} does not have a permanent free plan${t.pricingModel === 'Free Trial' ? ', but it offers a free trial' : ''}. Paid plans start from ${t.startingPrice}.`],
     [`Who is ${t.name} best for?`, t.bestFor],
     [`What are the best ${t.name} alternatives?`, `The closest alternatives are ${alts.map((a) => a.name).join(', ')}. See the comparison section on this page for details.`],
     [`How does ToolKenzon score ${t.name}?`, `${t.name} scores ${t.score.toFixed(1)}/10 overall in our editorial review, based on ease of use (${t.scores.ease}), features (${t.scores.features}), value for money (${t.scores.value}) and support (${t.scores.support}).`]
@@ -339,7 +339,7 @@ ${newsletter('tool')}`;
 
   return page({
     title: (a && a.title) || `${t.name} Review (${site.year}): Pricing, Pros & Cons`,
-    description: (a && a.description) || `${t.name} review: ${t.tagline} Score ${t.score.toFixed(1)}/10. Pricing from ${t.startingPrice}, pros, cons and the best alternatives.`,
+    description: (a && a.description) || `${t.name} review: ${t.tagline} Score ${t.score.toFixed(1)}/10. Pricing ${fromPrice(t.startingPrice, 'from')}, pros, cons and the best alternatives.`,
     path: `/tools/${t.slug}`, body, ogType: 'article',
     jsonLd: [
       breadcrumbLd(site, crumbs),
@@ -404,7 +404,7 @@ function compare(c) {
         ${logoTile(t, 'lg')}
         <h2><a href="/tools/${t.slug}">${t.name}</a></h2>
         ${scoreRing(t.score, 76)}
-        <p class="small muted">From ${t.startingPrice}</p>
+        <p class="small muted">${fromPrice(t.startingPrice)}</p>
         ${visitBtn(t, 'btn btn-accent btn-sm', `Try ${t.name}`)}
       </div>`)}
       <span class="vs-mid" aria-hidden="true">VS</span>
@@ -459,7 +459,7 @@ function compare(c) {
   </section>`)}
 
   <section class="cta-split">
-    ${[A, B].map((t) => html`<div class="cta-card">${logoTile(t)}<div><b>${t.name}</b><span class="small muted">From ${t.startingPrice}</span></div>${visitBtn(t, 'btn btn-accent btn-sm', 'Visit')}</div>`)}
+    ${[A, B].map((t) => html`<div class="cta-card">${logoTile(t)}<div><b>${t.name}</b><span class="small muted">${fromPrice(t.startingPrice)}</span></div>${visitBtn(t, 'btn btn-accent btn-sm', 'Visit')}</div>`)}
   </section>
 
   <section>
@@ -631,7 +631,7 @@ function post(p) {
     <aside class="author-box" aria-label="About the author">
       <p class="f-label">About the author</p>
       <h2 class="author-name">${p.author}</h2>
-      <p>ToolKenzon Editorial is the research desk behind every review on this site. We read pricing pages, terms, refund policies, documentation and recent user reviews, and we show our sources at the end of each piece. We don't take payment for scores or rankings. <a href="/about#method">Read how we research</a>.</p>
+      <p>ToolKenzon is run by Van Manh Nguyen, founder and editor. ToolKenzon Editorial is the research desk behind every review on this site. We read pricing pages, terms, refund policies, documentation and recent user reviews, and we show our sources at the end of each piece. We don't take payment for scores or rankings. <a href="/about#method">Read how we research</a>.</p>
     </aside>
   </article>
   <aside class="post-tools" aria-label="Tools mentioned">
@@ -667,10 +667,12 @@ const about = () => simple({
   content: `
 <h2 id="mission">Our mission</h2>
 <p>Software buying is noisy. Vendor pages promise everything, and many "review" sites rank whoever pays the most. ToolKenzon exists to give you clear, honest guidance so you can pick the right AI, SaaS or email marketing tool quickly.</p>
+<h2 id="who">Who runs ToolKenzon</h2>
+<p>ToolKenzon is founded and edited by Van Manh Nguyen. Questions and corrections go through our <a href="/contact">contact page</a>.</p>
 <h2 id="method">How we review</h2>
 <ol>
 <li><strong>Research-based reviews.</strong> We read pricing pages, documentation and public user reviews. We say so on the page when a review draws on our own use of a tool, and we don't claim testing we haven't done.</li>
-<li><strong>Consistent scoring.</strong> Every tool gets an editorial score out of 10 based on four criteria: <em>ease of use</em>, <em>features</em>, <em>value for money</em> and <em>support</em>.</li>
+<li><strong>Consistent scoring.</strong> Every tool gets an editorial score out of 10 based on four criteria: <em>ease of use</em>, <em>features</em>, <em>value for money</em> and <em>support</em>. The score is an editorial judgment from our research, not the result of a lab test.</li>
 <li><strong>Real pricing.</strong> We report the entry price and flag where costs rise as you grow. Each page shows when pricing was last checked.</li>
 <li><strong>Updates.</strong> Tools change fast, so we update listings and scores when we learn of meaningful changes.</li>
 </ol>

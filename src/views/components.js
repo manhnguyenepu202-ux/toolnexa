@@ -1,4 +1,4 @@
-const { html, raw, formatDate } = require('../lib/util');
+const { html, raw, formatDate, fromPrice } = require('../lib/util');
 const { icon } = require('../lib/icons');
 const { catMap, subMap, toolMap } = require('../lib/content');
 
@@ -37,7 +37,7 @@ function toolCard(t) {
     <div class="tc-meta">
       ${scorePill(t.score)}
       ${pricingTag(t)}
-      <span class="tc-price">From ${t.startingPrice.replace(/\s*\(.*\)/, '')}</span>
+      <span class="tc-price">${fromPrice(t.startingPrice.replace(/\s*\(.*\)/, ''))}</span>
     </div>
     <div class="tc-actions">
       <a class="btn btn-ghost btn-sm" href="/tools/${t.slug}">Read review</a>
