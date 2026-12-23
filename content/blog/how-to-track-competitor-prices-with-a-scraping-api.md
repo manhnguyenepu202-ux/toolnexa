@@ -9,7 +9,7 @@ tools: scrape-do, scraperapi
 cover: book
 ---
 
-*Affiliate note: ToolKenzon may earn a commission if you buy through the Scrape.do or ScraperAPI links in this article. It costs you nothing extra and it doesn't change what we say.*
+*Affiliate note: ToolKenzon may earn a commission if you buy through the Scrape.do links in this article. It costs you nothing extra and it doesn't change what we say.*
 
 **Short answer:** to track competitor prices with a scraping API, list the product pages you want to watch, check that collecting the data is allowed, then send each URL through a scraping API such as [Scrape.do](/go/scrape-do), parse the price from the returned HTML, save it with a timestamp and alert yourself when it changes. Run the job on a schedule (daily is enough for most shops) and only switch on JavaScript rendering or residential proxies for the pages that need them, because they cost more credits. At our last check, Scrape.do's free plan gave 1,000 credits a month and its paid plans started at $29 for 250,000. We have not tested these tools ourselves. This guide is based on each tool's official documentation and pricing pages, checked December 2026.
 
