@@ -25,5 +25,7 @@ module.exports = [
   { slug: 'pixazo', name: 'Pixazo', website: 'https://www.pixazo.ai', affiliateUrl: 'https://goto.pixazo.ai/c/6833997/3889044/52618' },
   { slug: 'tapnow', name: 'TapNow', website: 'https://www.tapnow.ai', affiliateUrl: 'https://tapnowai.pxf.io/c/6833997/4036012/57806' },
   { slug: 'searchanise', name: 'Searchanise', website: 'https://searchanise.io', affiliateUrl: 'https://searchanise.io/affiliate-program/get/?fpr=tatsuki59' },
-  { slug: 'bluehost', name: 'Bluehost', website: 'https://www.bluehost.com', affiliateUrl: 'https://bluehost.sjv.io/c/6833997/795082/11352' }
+  { slug: 'bluehost', name: 'Bluehost', website: 'https://www.bluehost.com', affiliateUrl: 'https://bluehost.sjv.io/c/6833997/795082/11352' },
+  { slug: 'higgsfield', name: 'Higgsfield', website: 'https://higgsfield.ai', affiliateUrl: 'https://higgsfield.ai?fpr=manh-92df92' },
+  { slug: 'arcads', name: 'Arcads', website: 'https://arcads.ai', affiliateUrl: 'https://arcads.ai/?via=tatsuki' }
 ];
