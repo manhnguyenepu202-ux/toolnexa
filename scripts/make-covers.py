@@ -118,6 +118,9 @@ COVERS={
 'focusee-vs-kommodo':['focusee','kommodo'],
 'best-ai-app-builders-non-coders':['base44','emergent','medo','appy-pie'],
 'xmind-vs-mindmanager-vs-xtiles':['xmind','mindmanager','xtiles'],
+'how-to-make-a-mind-map':['xmind','mindmanager','xtiles'],'pixverse-vs-vidu':['pixverse','vidu'],
+'recover-deleted-photos-from-sd-card':['easeus-data-recovery','disk-drill'],'turn-blog-post-into-video':['fliki','invideo','videogen'],
+'schedule-instagram-posts-vista-social':['vista-social','buffer'],
 'searchanise-pricing-shopify-search-guide':['searchanise-home'],
 'how-to-use-scrape-do-api-tutorial':['scrape-do-docs'],
 }
