@@ -46,7 +46,7 @@ const line = (label, url) => `👉 ${label} (affiliate link): ${url}`;
 // At most two buy links, placed right after the hook so they show before "See more".
 const shopBlock = (e, amazonLink) => {
   const lines = (e.shop || []).slice(0, amazonLink ? 1 : 2).map(([n, u]) => line(n, u));
-  if (amazonLink) lines.push(line('See it on Amazon', amazonLink));
+  if (amazonLink) lines.push(`👉 See it on Amazon (affiliate link #ad): ${amazonLink}`);
   return lines.length ? `${lines.join('\n')}\n\n` : '';
 };
 
@@ -80,7 +80,7 @@ const bnrCaptions = (e) => {
   const tags = e.hashtags || '#3Dprinting #3Dprinter #makers';
   const note = "We haven't tested it hands-on; this is based on vendor pages and published reviews.";
   const amazonLink = e.amazonUrl || e.amazon;
-  const disclosure = amazonLink ? 'As an Amazon Associate we earn from qualifying purchases.' : 'BuildNReview may earn a commission if you buy through our links.';
+  const disclosure = amazonLink ? 'As an Amazon Associate I earn from qualifying purchases.' : 'BuildNReview may earn a commission if you buy through our links.';
   return {
     th,
     fb: `${e.blurb}\n\n${shopBlock(e, amazonLink)}Our review: ${BNR_SITE}${e.path}?utm_source=facebook&utm_medium=social&utm_campaign=bnr_dec\n\n${note}\n\n${disclosure}\n\n${tags}`,

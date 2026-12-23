@@ -39,10 +39,10 @@ async function pageToken(acc) {
     if (cur.error || !cur.message) { failed++; console.log('cannot read:', key, cur.error && cur.error.message); continue; }
     if (HAS_LINK.test(cur.message)) { console.log('already has a link:', key); continue; }
     const lines = links.shop.map(([n, u]) => `👉 ${n} (affiliate link): ${u}`);
-    if (links.amazon) lines.push(`👉 See it on Amazon (affiliate link): ${links.amazon}`);
+    if (links.amazon) lines.push(`👉 See it on Amazon (affiliate link #ad): ${links.amazon}`);
     const [first, ...rest] = cur.message.split('\n\n');
     let message = [first, lines.join('\n'), ...rest].join('\n\n');
-    if (links.amazon && !/Amazon Associate/i.test(message)) message += '\n\nAs an Amazon Associate we earn from qualifying purchases.';
+    if (links.amazon && !/Amazon Associate/i.test(message)) message += '\n\nAs an Amazon Associate I earn from qualifying purchases.';
     else if (!/commission|Amazon Associate/i.test(message)) message += `\n\n${name} may earn a commission if you buy through our links.`;
     console.log(`--- ${key} (${id})\n${message}\n`);
     done++;
