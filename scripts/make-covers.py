@@ -59,6 +59,11 @@ def grid(slugs):
 
 tripo,rodin,meshy='tripo','rodin','meshy-docs-troubleshooting'
 COVERS={
+'how-to-make-presentation-slides-with-ai':['genspark','popai'],
+'how-to-summarize-a-pdf-with-ai':['popai','jenni'],
+'how-to-make-a-3d-game-asset-with-ai':['tripo','meshy'],
+'how-to-make-a-landing-page-with-ai':['base44','emergent'],
+'how-to-track-competitor-prices-with-a-scraping-api':['scrape-do-home','scrape-do-pricing'],
 'ai-3d-printed-miniatures-figurines':['meshy','tripo'],
 'best-ai-dictation-apps-mac-windows':['wispr-flow','superwhisper','aqua-voice'],
     'best-web-hosting-for-small-business':['bluehost','hostinger','siteground','dreamhost'],
