@@ -141,6 +141,11 @@ COVERS={
 'schedule-instagram-posts-vista-social':['vista-social','buffer'],
 'searchanise-pricing-shopify-search-guide':['searchanise-home'],
 'how-to-use-scrape-do-api-tutorial':['scrape-do-docs'],
+'how-to-make-a-valentines-video-with-ai':['pixverse','vidu','pexo'],
+'how-to-make-a-valentines-card-with-ai':['getimg','pixazo','tapnow'],
+'how-to-add-captions-to-short-videos':['submagic','opusclip','crayo'],
+'how-to-make-a-valentines-day-sale-ad-with-ai':['higgsfield','joggai','arcads','getimg'],
+'how-to-take-meeting-notes-with-ai':['krisp','notta'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])
