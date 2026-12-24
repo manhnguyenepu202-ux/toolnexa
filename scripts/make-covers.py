@@ -146,6 +146,9 @@ COVERS={
 'how-to-add-captions-to-short-videos':['submagic','opusclip','crayo'],
 'how-to-make-a-valentines-day-sale-ad-with-ai':['higgsfield','joggai','arcads','getimg'],
 'how-to-take-meeting-notes-with-ai':['krisp','notta'],
+'how-to-make-an-ai-headshot':['getimg'],
+'how-to-make-a-coloring-book-for-kdp-with-ai':['getimg','bookbolt','canva'],
+'how-to-plan-your-year-with-ai':['xtiles','xmind','mindmanager','genspark'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])
