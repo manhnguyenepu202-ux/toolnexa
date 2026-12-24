@@ -347,7 +347,7 @@ module.exports = [
   }),
   t({
     slug: 'creatify', name: 'Creatify', vendor: 'Creatify Lab', category: 'ai-tools', sub: 'ai-video',
-    color: '#7C3AED', website: 'https://creatify.ai',
+    color: '#7C3AED', website: 'https://creatify.ai', affiliateUrl: 'https://creatify.ai/?via=manh-nguyen', pricingChecked: '2026-12',
     tagline: 'AI video ads with UGC-style actors and competitor ad research.',
     description: 'Creatify turns products into AI video ads, with hundreds of AI actors, templates, and ad research tools from Pro. It suits people running paid ads, but credits cover limited avatar time, and recent reviews raise billing and output concerns.',
     pricingModel: 'Freemium', freePlan: true, startingPrice: '$10/mo (annual)', priceValue: 10,
@@ -355,7 +355,7 @@ module.exports = [
     bestFor: 'Marketers running and testing paid video ads.',
     pros: ['Competitor ad tracker and Ad Clone from Pro', '300 to 1,500 AI actors', 'Low entry price'],
     cons: ['Unexpected annual renewals in recent reviews', 'Payments are non-refundable', 'Avatar minutes are limited at each plan'],
-    features: ['AI actors', 'URL to video', 'Ad templates', 'Competitor ad tracker', 'Ad Clone', 'API'],
+    features: ['AI actors', 'URL to video', 'Ad Clone', 'Competitor ad tracker', 'Creatify Max ad agent', 'Launch ads to Meta and TikTok', 'API and MCP'],
     alternatives: ['joggai', 'synthesia', 'invideo']
   }),
   t({

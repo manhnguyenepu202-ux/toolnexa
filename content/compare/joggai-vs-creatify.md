@@ -5,7 +5,7 @@ updated: 2026-11-06
 evidence: research
 ---
 
-*Affiliate note: ToolKenzon may earn a commission through the JoggAI link on this page. Creatify is not an affiliate partner here, and we recommend it where it fits better.*
+*Affiliate note: ToolKenzon may earn a commission through the JoggAI and Creatify links on this page. It costs you nothing extra and it doesn't change which tool we recommend.*
 
 ## How we evaluated this
 

@@ -9,7 +9,7 @@ tools: joggai, creatify
 cover: book
 ---
 
-*Affiliate disclosure: ToolKenzon earns a commission if you buy Higgsfield, Arcads or JoggAI through links marked "affiliate link" on this page, at no extra cost to you. TopView and Creatify links earn us nothing. We have not tested these tools hands-on; this comparison uses official pricing pages, terms and public reviews. Prices checked December 23, 2026 unless noted.*
+*Affiliate disclosure: ToolKenzon earns a commission if you buy Higgsfield, Creatify, Arcads or JoggAI through links marked "affiliate link" on this page, at no extra cost to you. TopView links earn us nothing. We have not tested these tools hands-on; this comparison uses official pricing pages, terms and public reviews. Prices checked December 23, 2026 unless noted.*
 
 **Short answer:** an AI video ad generator turns a product, script or prompt into an ad without a film crew. **Higgsfield** is our pick if you want many video and image models in one account and you will check credits before you pay. **TopView** fits product-link-to-ad work, **Creatify** fits people who test paid ads, **Arcads** fits teams that want actor-style UGC ads and can pay about $100 a month or more, and **JoggAI** fits low-cost talking avatar videos.
 
@@ -94,7 +94,7 @@ Creatify turns a product page into UGC-style video ads with AI actors. Its Pro p
 
 The sale was shown as ending December 31. **Watch out for:** payments are non-refundable, and some users report unexpected annual renewals. Read our [JoggAI vs Creatify comparison](/compare/joggai-vs-creatify) for the detail.
 
-[Visit Creatify](https://creatify.ai) (not an affiliate link)
+[Visit Creatify](/go/creatify) (affiliate link: we earn a commission if you buy) · [Read our Creatify review](/tools/creatify)
 
 ## 4. Arcads: best for actor-style UGC ads
 

@@ -105,6 +105,7 @@ COVERS={
 'opusclip-podcast-clips-guide':['opusclip'],
 'pixverse-pricing-guide':['pixverse'],
 'joggai-avatar-ads-guide':['joggai'],
+'how-to-turn-a-product-page-into-a-video-ad':['creatify-url-to-video'],
 'crayo-faceless-shorts-guide':['crayo'],
 'focusee-screen-recording-guide':['focusee'],
 'wispr-flow-dictation-guide':['wispr-flow'],
