@@ -150,6 +150,11 @@ COVERS={
 'how-to-make-an-ai-headshot':['getimg'],
 'how-to-make-a-coloring-book-for-kdp-with-ai':['getimg','bookbolt','canva'],
 'how-to-plan-your-year-with-ai':['xtiles','xmind','mindmanager','genspark'],
+'how-to-plan-valentines-social-posts-with-ai':['vista-social','getimg','pixverse'],
+'how-to-turn-a-drawing-into-a-3d-model-with-ai':['tripo','meshy','rodin'],
+'how-to-start-a-wordpress-blog':['bluehost'],
+'how-to-start-a-podcast-with-ai-tools':['krisp','notta','opusclip','submagic'],
+'how-to-learn-graphic-design-online':['domestika','skillshare'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])
