@@ -117,6 +117,14 @@ const server = http.createServer(async (req, res) => {
     const url = new URL(req.url, 'http://localhost');
     let pathname = decodeURIComponent(url.pathname);
 
+    // One canonical host: www.toolkenzon.com -> toolkenzon.com (301, keeps path + query)
+    const host = String(req.headers['x-forwarded-host'] || req.headers.host || '').split(',')[0].trim().toLowerCase();
+    if (host.startsWith('www.')) {
+      const code = (req.method === 'GET' || req.method === 'HEAD') ? 301 : 308;
+      res.writeHead(code, { Location: 'https://' + host.slice(4).replace(/:\d+$/, '') + url.pathname + url.search });
+      return res.end();
+    }
+
     // Tiny helper page that lets Meta Business Suite pull our own social images
     // (/img/ig/*.png) when scheduling posts. Only framable by business.facebook.com.
     if (pathname === '/social-bridge') {
