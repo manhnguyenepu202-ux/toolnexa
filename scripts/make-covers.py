@@ -156,6 +156,8 @@ COVERS={
 'how-to-start-a-podcast-with-ai-tools':['krisp','notta','opusclip','submagic'],
 'how-to-learn-graphic-design-online':['domestika','skillshare'],
 'how-to-make-a-youtube-thumbnail-with-ai':['getimg','canva'],
+'how-to-make-a-logo-with-ai':['getimg','chatgpt','canva'],
+'how-to-make-a-3d-logo-with-ai':['tripo','meshy','rodin'],
 'how-to-animate-a-photo-with-ai':['pixverse','vidu'],
 }
 for p,sl in COVERS.items():
