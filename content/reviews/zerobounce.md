@@ -78,7 +78,7 @@ Overall: 8.5/10.
 
 ## ZeroBounce vs rivals
 
-**BounceBan** is the specialist for catch-all-heavy B2B lists, and it's considerably cheaper per check if validation is all you need. It doesn't touch warm-up, inbox placement or monitoring. See our [ZeroBounce vs BounceBan comparison](/compare/bounceban-vs-zerobounce) and our [BounceBan review](/reviews/bounceban).
+**BounceBan** is the specialist for catch-all-heavy B2B lists, and it's considerably cheaper per check if validation is all you need. It doesn't touch warm-up, inbox placement or monitoring. See our [ZeroBounce vs BounceBan comparison](/compare/bounceban-vs-zerobounce) and our [BounceBan review](/tools/bounceban).
 
 For the wider field of verifiers, see our [best email verification tools guide](/blog/best-email-verification-tools).
 
