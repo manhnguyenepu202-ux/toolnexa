@@ -845,7 +845,7 @@ module.exports = [
     alternatives: ['zerobounce', 'allegrow', 'millionverifier'], affiliateUrl: 'https://bounceban.com/?via=harry'
   }),
   t({
-    slug: 'zerobounce', name: 'ZeroBounce', vendor: 'ZeroBounce', category: 'email-marketing', sub: 'email-verification',
+    slug: 'zerobounce', pricingChecked: '2026-12', name: 'ZeroBounce', vendor: 'ZeroBounce', category: 'email-marketing', sub: 'email-verification',
     color: '#2F3A4C', website: 'https://www.zerobounce.net',
     tagline: 'Email validation plus a wider set of deliverability tools.',
     description: 'ZeroBounce validates email lists and adds email finding, activity data, warm-up, inbox placement testing and monitoring. It costs more per check than specialists, but it is the steadier all-round choice for mixed lists.',
