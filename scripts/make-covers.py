@@ -155,6 +155,8 @@ COVERS={
 'how-to-start-a-wordpress-blog':['bluehost'],
 'how-to-start-a-podcast-with-ai-tools':['krisp','notta','opusclip','submagic'],
 'how-to-learn-graphic-design-online':['domestika','skillshare'],
+'how-to-make-a-youtube-thumbnail-with-ai':['getimg','canva'],
+'how-to-animate-a-photo-with-ai':['pixverse','vidu'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])
