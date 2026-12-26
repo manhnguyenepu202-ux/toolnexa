@@ -139,6 +139,7 @@ COVERS={
 'xmind-vs-mindmanager-vs-xtiles':['xmind','mindmanager','xtiles'],
 'how-to-make-a-mind-map':['xmind','mindmanager','xtiles'],'pixverse-vs-vidu':['pixverse','vidu'],
 'recover-deleted-photos-from-sd-card':['easeus-data-recovery','disk-drill'],'turn-blog-post-into-video':['fliki','invideo','videogen'],
+'how-to-make-a-photo-slideshow-video-with-ai':['invideo','fliki','pixverse'],'how-to-turn-a-long-video-into-shorts-with-ai':['opusclip','submagic'],
 'schedule-instagram-posts-vista-social':['vista-social','buffer'],
 'searchanise-pricing-shopify-search-guide':['searchanise-home'],
 'how-to-use-scrape-do-api-tutorial':['scrape-do-docs'],
