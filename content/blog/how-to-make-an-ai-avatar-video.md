@@ -32,7 +32,7 @@ An AI avatar video is a talking-presenter video where a digital person reads you
 | | JoggAI | VideoGen |
 |---|---|---|
 | Entry paid plan | Starter: $24 a month billed yearly | Pro: $19 a month billed yearly, or $29 monthly |
-| Free plan | Yes | Not shown on the pricing page we checked |
+| Free plan | Yes | Yes (its pricing page lists free and paid plans) |
 | Avatar video included | About 1,440 minutes a year on Starter (144,000 credits) | About 7 minutes of AI avatar video on Pro (6,000 credits); about 23 minutes on Advanced ($39 a month yearly, $59 monthly) |
 | Custom avatars | 3 on Starter | Listed by plan on the pricing page |
 | Voice cloning | Up to 50 voice clones a month on Starter | Listed by plan on the pricing page |
@@ -91,12 +91,12 @@ Avatar and voice-cloning tools require you to own or have permission for any fac
 
 - **Mostly talking-presenter videos and ads:** [JoggAI](/go/joggai), with far more avatar minutes per dollar on its entry plan.
 - **Mostly footage-based videos from scripts or blog posts:** [VideoGen](/go/videogen).
-- **Just testing the idea:** start on JoggAI's free plan and make one 30-second video before paying.
+- **Just testing the idea:** both list a free plan; make one 30-second video in each before paying.
 
 ## FAQ
 
 **How do I make an AI avatar video for free?**
-Some tools, including JoggAI, have a free plan with limits such as a watermark or fewer minutes. Make a short test video there before choosing a paid plan.
+JoggAI and VideoGen both list a free plan with limits such as a watermark or fewer minutes. Make a short test video there before choosing a paid plan.
 
 **Can I make an AI avatar of myself?**
 Yes. Most avatar tools create a custom avatar from a short video of you talking. Follow the tool's recording guide and only upload footage of yourself or someone who has given permission.
