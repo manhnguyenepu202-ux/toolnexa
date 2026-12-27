@@ -154,6 +154,8 @@ COVERS={
 'how-to-make-a-coloring-book-for-kdp-with-ai':['getimg','bookbolt','canva'],
 'how-to-make-a-kdp-book-cover-with-ai':['getimg','bookbolt','canva'],
 'how-to-make-a-gantt-chart':['xmind','mindmanager'],
+'how-to-make-a-study-guide-with-ai':['jenni','popai','xmind'],
+'how-to-make-a-book-trailer-with-ai':['pixverse','vidu','fliki','invideo'],
 'how-to-plan-your-year-with-ai':['xtiles','xmind','mindmanager','genspark'],
 'how-to-plan-valentines-social-posts-with-ai':['vista-social','getimg','pixverse'],
 'how-to-turn-a-drawing-into-a-3d-model-with-ai':['tripo','meshy','rodin'],
