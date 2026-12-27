@@ -152,6 +152,8 @@ COVERS={
 'how-to-take-meeting-notes-with-ai':['krisp','notta'],
 'how-to-make-an-ai-headshot':['getimg'],
 'how-to-make-a-coloring-book-for-kdp-with-ai':['getimg','bookbolt','canva'],
+'how-to-make-a-kdp-book-cover-with-ai':['getimg','bookbolt','canva'],
+'how-to-make-a-gantt-chart':['xmind','mindmanager'],
 'how-to-plan-your-year-with-ai':['xtiles','xmind','mindmanager','genspark'],
 'how-to-plan-valentines-social-posts-with-ai':['vista-social','getimg','pixverse'],
 'how-to-turn-a-drawing-into-a-3d-model-with-ai':['tripo','meshy','rodin'],
