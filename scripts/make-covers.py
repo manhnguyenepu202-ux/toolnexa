@@ -59,6 +59,8 @@ def grid(slugs):
 
 tripo,rodin,meshy='tripo','rodin','meshy-docs-troubleshooting'
 COVERS={
+'how-to-remove-background-noise-from-your-mic':['krisp'],
+'how-to-schedule-tiktok-posts':['vista-social','buffer'],
 'how-to-make-presentation-slides-with-ai':['genspark','popai'],
 'how-to-summarize-a-pdf-with-ai':['popai','jenni'],
 'how-to-make-a-3d-game-asset-with-ai':['tripo','meshy'],
