@@ -605,11 +605,27 @@ ${newsletter('blog')}`;
   });
 }
 
+// Posts that share tools, title words or category with p, best match first, newer first on ties.
+const SIM_STOP = new Set(['how','to','a','an','the','and','or','for','with','in','on','of','your','you','vs','is','it','its','what','best','guide','2026','do','can','which','from','at','by','that','this','are','be','why','when','tips','tool','tools','ai','review','explained','use','using','pricing','plans','plan','credits','free','make','cost','worth']);
+const simWords = (t) => new Set(String(t).toLowerCase().replace(/[^a-z0-9 -]/g, ' ').split(/[\s-]+/).filter((w) => w.length > 2 && !SIM_STOP.has(w)));
+function similarPosts(p) {
+  const pw = simWords(p.title + ' ' + p.slug);
+  return C.posts.filter((x) => x !== p).map((x) => {
+    let score = 0;
+    x.tools.forEach((t) => { if (p.tools.includes(t)) score += 3; });
+    simWords(x.title + ' ' + x.slug).forEach((w) => { if (pw.has(w)) score += 2; });
+    if (x.category === p.category) score += 1;
+    return { x, score };
+  }).sort((a, b) => b.score - a.score || String(b.x.date).localeCompare(String(a.x.date))).map((r) => r.x);
+}
+
 function post(p) {
   const cat = C.catMap[p.category];
   const crumbs = [{ label: 'Blog & Research', href: '/blog' }, { label: p.title, href: `/blog/${p.slug}` }];
   const tools = p.tools.map((s) => C.toolMap[s]);
-  const related = [...C.posts.filter((x) => x !== p && x.category === p.category), ...C.posts.filter((x) => x !== p && x.category !== p.category)].slice(0, 3);
+  const ranked = similarPosts(p);
+  const more = ranked.slice(0, 4);
+  const related = ranked.slice(4, 7);
   const body = html`
 <section class="page-hero post-hero" style="--cat:${cat.color}"><div class="container narrow">
   ${breadcrumbs(crumbs)}
@@ -634,10 +650,14 @@ function post(p) {
       <p>ToolKenzon is run by Van Manh Nguyen, founder and editor. ToolKenzon Editorial is the research desk behind every review on this site. We read pricing pages, terms, refund policies, documentation and recent user reviews, and we show our sources at the end of each piece. We don't take payment for scores or rankings. <a href="/about#method">Read how we research</a>.</p>
     </aside>
   </article>
-  <aside class="post-tools" aria-label="Tools mentioned">
+  <aside class="post-tools" aria-label="Tools and more from the blog">
     <div class="sticky">
-      <p class="f-label">Tools in this guide</p>
-      <ul class="mini-tools">${tools.map((t) => html`<li>${logoTile(t, 'sm')}<a href="/tools/${t.slug}">${t.name}</a>${scorePill(t.score)}</li>`)}</ul>
+      ${tools.length ? html`<p class="f-label">Tools in this guide</p>
+      <ul class="mini-tools">${tools.map((t) => html`<li>${logoTile(t, 'sm')}<a href="/tools/${t.slug}">${t.name}</a>${scorePill(t.score)}</li>`)}</ul>` : ''}
+      ${more.length ? html`<div class="post-side-more">
+        <p class="f-label">More from the blog</p>
+        <ol>${more.map((m) => html`<li><a href="/blog/${m.slug}">${m.title}</a></li>`)}</ol>
+      </div>` : ''}
     </div>
   </aside>
 </div>

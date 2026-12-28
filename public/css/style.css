@@ -624,3 +624,11 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
 .post-figure { margin: 0 0 28px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow); }
 .post-figure img { display: block; width: 100%; height: auto; }
 @media (prefers-reduced-motion: reduce) { .post-cover img, .post-cover .icon { transition: none; } .post-cover:hover img { transform: none; } }
+
+/* sidebar: more from the blog */
+.post-side-more { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); }
+.post-side-more ol { list-style: none; margin: 0; padding: 0; }
+.post-side-more li { padding: 8px 0; border-bottom: 1px solid var(--border); }
+.post-side-more li:last-child { border-bottom: 0; }
+.post-side-more a { color: var(--fg); text-decoration: none; font-size: .9rem; line-height: 1.4; font-weight: 600; }
+.post-side-more a:hover { color: var(--primary); }
