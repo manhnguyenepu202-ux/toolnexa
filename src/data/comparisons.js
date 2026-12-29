@@ -2,6 +2,20 @@
 // `verdict` is ToolKenzon's editorial conclusion. `pickA` / `pickB` say who should choose which.
 module.exports = [
   {
+    a: 'videogen', b: 'fliki',
+    summary: 'Generative clips and avatars vs voice-first narrated videos.',
+    verdict: 'Fliki gives far more minutes for narrated stock and slide videos, with a free plan to test. VideoGen is the better pick for generative AI clips, avatars and API work, and its bought credits never expire.',
+    pickA: 'You want generative clips, avatars and API access from one credit balance.',
+    pickB: 'You make narrated, voice-led videos and want simple minute-based credits.'
+  },
+  {
+    a: 'notta', b: 'otter',
+    summary: 'More minutes and languages vs a stronger free plan for English meetings.',
+    verdict: 'Notta gives 1,800 minutes a month on Pro and 58 languages, so it suits heavy and multilingual transcription. Otter has the more useful free plan and is a strong, cheap choice for English meetings.',
+    pickA: 'You transcribe a lot, upload many files or work in several languages.',
+    pickB: 'Your meetings are mainly in English and you want a usable free plan.'
+  },
+  {
     a: 'chatgpt', b: 'claude',
     summary: 'The two most capable AI assistants, with different strengths.',
     verdict: 'ChatGPT is the better all-rounder thanks to image generation, voice and a bigger ecosystem. Claude is the stronger pick for long documents, natural-sounding writing and coding. Many professionals keep both.',
