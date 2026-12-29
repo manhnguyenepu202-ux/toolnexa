@@ -111,6 +111,8 @@ A big seasonal discount makes yearly billing look like the obvious choice. Befor
 
 ![Meshy, the closest alternative](/img/shots/meshy.jpg)
 
+Related reading: once you have a model, [how to rig and animate a 3D character with AI](/blog/how-to-rig-and-animate-a-3d-character-with-ai) shows what Tripo's auto-rigging can do, and [how to make a 3D product model for AR](/blog/how-to-make-a-3d-product-model-for-ar-with-ai) covers web and AR exports.
+
 ## FAQ
 
 ### How much does Tripo cost per month?

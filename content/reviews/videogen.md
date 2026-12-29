@@ -129,6 +129,8 @@ Overall: 7.5/10. That's among the lowest on ToolKenzon, and it's driven by billi
 
 VideoGen's product is better than its reputation, and its reputation is still the deciding factor. For narrated, still-image videos, Pro on monthly billing is decent value, and the breadth of inputs is useful. But we wouldn't buy a yearly plan, and we wouldn't leave automatic top-ups running. Too many recent reviewers describe the same trouble getting out and getting answers. Try it on one real project, keep it monthly, and be ready to cancel early.
 
+Related reading: [VideoGen vs Fliki](/compare/videogen-vs-fliki) compares the two plan by plan.
+
 ## FAQ
 
 ### Is VideoGen free?

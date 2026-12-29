@@ -119,6 +119,8 @@ If you already publish blog posts, Fliki's blog-to-video input is a natural star
 
 Add up your finished minutes, then add half again for revisions. Eight six-minute videos are 48 minutes, or about 72 with redos. That sits inside the 60 to 90 minute range Fliki has described for Standard. If you also want a 30-second avatar intro on each video, that is four minutes of avatar, which at 15 credits or more per minute takes 60 credits or more out of 180. Dropping the avatar is usually the easiest saving.
 
+Related reading: [VideoGen vs Fliki](/compare/videogen-vs-fliki) shows which of the two gives more video for the money.
+
 ## FAQ
 
 ### Is Fliki free?

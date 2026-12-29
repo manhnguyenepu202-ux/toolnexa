@@ -117,6 +117,8 @@ Not every video needs a subscription. If you publish one short clip a month, a s
 
 Each regeneration costs credits, so the cheapest improvement is a clearer script. Split it into short scenes, one idea per scene, and write a one-line visual note under each: what should be on screen, and whether it can be a still image. Spell brand names and numbers the way they should be spoken. Mark the two or three moments that deserve motion. Decide the aspect ratio before you start, since switching later can mean redoing visuals. Then generate one scene and check voice, captions and style before you run the whole video. If that scene is wrong, you have spent a few credits instead of a few thousand.
 
+Related reading: [VideoGen vs Fliki](/compare/videogen-vs-fliki) shows which of the two gives more video for the money.
+
 ## FAQ
 
 ### How much does VideoGen cost?

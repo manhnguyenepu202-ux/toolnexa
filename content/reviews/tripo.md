@@ -142,6 +142,8 @@ Overall: 8.3/10.
 
 Tripo is one of the better deals in AI 3D. It's quick, the credit rules are fair when jobs fail, and $20 buys a useful number of finished models. Just budget for $0.43 a model rather than the headline figure, plan on cleanup for anything that has to animate, and keep an eye on your subscription. For props, prototypes and background assets, we'd happily start here. For hero characters, treat it as a first draft.
 
+Related reading: [How to rig and animate a 3D character with AI](/blog/how-to-rig-and-animate-a-3d-character-with-ai) and [how to make a 3D product model for AR with AI](/blog/how-to-make-a-3d-product-model-for-ar-with-ai) walk through Tripo step by step.
+
 ## FAQ
 
 ### Is Tripo AI free?

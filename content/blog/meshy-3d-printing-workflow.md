@@ -102,6 +102,8 @@ Keep a simple log with the prompt or photo used, the number of attempts, and whe
 
 ![Tripo, an alternative for volume](/img/shots/tripo.jpg)
 
+Related reading: [How to make a 3D product model for AR with AI](/blog/how-to-make-a-3d-product-model-for-ar-with-ai) uses the same Meshy steps for web and AR files instead of a print.
+
 ## FAQ
 
 ### Can Meshy make STL files for 3D printing?

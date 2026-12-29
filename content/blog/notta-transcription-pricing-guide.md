@@ -109,6 +109,8 @@ A transcript is easier to copy than a recording, so treat it with more care, not
 
 A raw transcript is long and hard to use. Right after the meeting, pull out three things: decisions, actions with an owner and date, and open questions. Send those, not the whole file. For lectures, turn headings into your own outline. For interviews, tag passages by theme so you can find quotes later, and note the time stamp beside each quote you plan to use. This step takes ten minutes per hour of audio and is where the value of transcription appears. Without it, you are paying to store text nobody will read.
 
+Related reading: [Notta vs Otter](/compare/notta-vs-otter) compares the two transcription tools on price, languages and minutes.
+
 ## FAQ
 
 ### How much does Notta cost?

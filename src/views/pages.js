@@ -392,6 +392,10 @@ function compare(c) {
   const no = html`<span class="no">${icon('x', '', 16)}<span class="sr-only">No</span></span>`;
   const crumbs = [{ label: 'Compare', href: '/compare' }, { label: `${A.name} vs ${B.name}`, href: `/compare/${c.slug}` }];
   const overall = winner(A.score, B.score);
+  const cmpToc = [{ id: 'qv', text: 'Quick verdict' }, { id: 'tbl', text: 'Side-by-side comparison' }]
+    .concat(c.article ? [{ id: 'full-article', text: 'The full comparison' }].concat(c.article.toc) : [])
+    .concat([A, B].map((t) => ({ id: `pc-${t.slug}`, text: `${t.name}: pros & cons` })))
+    .concat([{ id: 'more-cmp', text: 'Other comparisons' }]);
   const body = html`
 <section class="page-hero compare-hero">
   <div class="container">
@@ -412,7 +416,8 @@ function compare(c) {
   </div>
 </section>
 
-<div class="container narrow">
+<div class="container post-layout cmp-layout">
+<div class="cmp-main">
   <section class="verdict-box" aria-labelledby="qv">
     <h2 id="qv">${icon('trophy', '', 20)} Quick verdict</h2>
     <p>${c.verdict}</p>
@@ -462,10 +467,12 @@ function compare(c) {
     ${[A, B].map((t) => html`<div class="cta-card">${logoTile(t)}<div><b>${t.name}</b><span class="small muted">${fromPrice(t.startingPrice)}</span></div>${visitBtn(t, 'btn btn-accent btn-sm', 'Visit')}</div>`)}
   </section>
 
-  <section>
-    <h2>Other comparisons</h2>
+  <section aria-labelledby="more-cmp">
+    <h2 id="more-cmp">Other comparisons</h2>
     <div class="compare-grid compact">${C.comparisons.filter((x) => x !== c && (x.toolA.category === A.category)).slice(0, 4).map(compareCard)}</div>
   </section>
+</div>
+${postSide({ toc: cmpToc, more: postsForCompare(c).slice(0, 4), tools: [A, B] })}
 </div>
 ${newsletter('cmp')}`;
   return page({
@@ -619,6 +626,38 @@ function similarPosts(p) {
   }).sort((a, b) => b.score - a.score || String(b.x.date).localeCompare(String(a.x.date))).map((r) => r.x);
 }
 
+// Right sidebar shared by blog posts and comparisons (BuildNReview style): On this page, More from the blog, tools.
+function postSide({ toc, more, tools }) {
+  return html`<aside class="post-side" aria-label="On this page and more from the blog">
+    <div class="sticky">
+      ${toc.length ? html`<nav class="side-card toc" aria-label="On this page">
+        <p class="f-label">On this page</p>
+        <ol>${toc.map((h) => html`<li><a href="#${h.id}">${raw(String(h.text).replace(/\*\*/g, ''))}</a></li>`)}</ol>
+      </nav>` : ''}
+      ${more.length ? html`<div class="side-card post-side-more">
+        <p class="f-label">More from the blog</p>
+        <ol>${more.map((m) => html`<li><a href="/blog/${m.slug}">${m.title}</a></li>`)}</ol>
+      </div>` : ''}
+      ${tools.length ? html`<div class="side-card">
+        <p class="f-label">Tools in this guide</p>
+        <ul class="mini-tools">${tools.map((t) => html`<li>${logoTile(t, 'sm')}<a href="/tools/${t.slug}">${t.name}</a>${scorePill(t.score)}</li>`)}</ul>
+      </div>` : ''}
+    </div>
+  </aside>`;
+}
+
+// Blog posts for a comparison: posts that cover either tool first, then shared title words.
+function postsForCompare(c) {
+  const slugs = [c.toolA.slug, c.toolB.slug];
+  const pw = simWords(`${c.toolA.name} ${c.toolB.name} ${c.slug}`);
+  return C.posts.map((x) => {
+    let score = 0;
+    x.tools.forEach((t) => { if (slugs.includes(t)) score += 3; });
+    simWords(x.title + ' ' + x.slug).forEach((w) => { if (pw.has(w)) score += 2; });
+    return { x, score };
+  }).filter((r) => r.score > 0).sort((a, b) => b.score - a.score || String(b.x.date).localeCompare(String(a.x.date))).map((r) => r.x);
+}
+
 function post(p) {
   const cat = C.catMap[p.category];
   const crumbs = [{ label: 'Blog & Research', href: '/blog' }, { label: p.title, href: `/blog/${p.slug}` }];
@@ -635,12 +674,6 @@ function post(p) {
   <p class="post-meta">By ${p.author} · <a href="/about#method">How we research</a> · ${icon('clock', '', 14)} ${p.readTime} min read · <time datetime="${p.date}">${formatDate(p.date)}</time></p>
 </div></section>
 <div class="container post-layout">
-  <aside class="toc" aria-label="On this page">
-    <div class="sticky">
-      <p class="f-label">On this page</p>
-      <ol>${p.toc.map((h) => html`<li><a href="#${h.id}">${raw(h.text.replace(/\*\*/g, ''))}</a></li>`)}</ol>
-    </div>
-  </aside>
   <article class="prose">
     ${p.image ? html`<figure class="post-figure"><img src="${p.image}" alt="Illustration for ${p.title}" width="1200" height="750" decoding="async"></figure>` : ''}
     ${raw(p.html)}
@@ -650,16 +683,7 @@ function post(p) {
       <p>ToolKenzon is run by Van Manh Nguyen, founder and editor. ToolKenzon Editorial is the research desk behind every review on this site. We read pricing pages, terms, refund policies, documentation and recent user reviews, and we show our sources at the end of each piece. We don't take payment for scores or rankings. <a href="/about#method">Read how we research</a>.</p>
     </aside>
   </article>
-  <aside class="post-tools" aria-label="Tools and more from the blog">
-    <div class="sticky">
-      ${tools.length ? html`<p class="f-label">Tools in this guide</p>
-      <ul class="mini-tools">${tools.map((t) => html`<li>${logoTile(t, 'sm')}<a href="/tools/${t.slug}">${t.name}</a>${scorePill(t.score)}</li>`)}</ul>` : ''}
-      ${more.length ? html`<div class="post-side-more">
-        <p class="f-label">More from the blog</p>
-        <ol>${more.map((m) => html`<li><a href="/blog/${m.slug}">${m.title}</a></li>`)}</ol>
-      </div>` : ''}
-    </div>
-  </aside>
+  ${postSide({ toc: p.toc, more, tools })}
 </div>
 <section class="section section-alt"><div class="container">${sectionHead('Keep reading', 'Related reading', '/blog', 'All posts')}<div class="post-grid">${related.map(postCard)}</div></div></section>
 ${newsletter('post')}`;

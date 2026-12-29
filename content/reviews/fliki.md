@@ -135,6 +135,8 @@ Overall: 7.8/10.
 
 Fliki does one job very well: turning text into narrated videos in many languages, without a camera or a microphone. If that's your work, Standard is good value, and the published rates let you plan your month. Its weakness is what happens when something goes wrong. Support complaints dominate recent reviews, and refund wording is unfriendly. Stay on monthly billing until you trust it, and watch your credits the moment you add avatars or AI clips.
 
+Related reading: [VideoGen vs Fliki](/compare/videogen-vs-fliki) compares the two plan by plan.
+
 ## FAQ
 
 ### Is Fliki free?

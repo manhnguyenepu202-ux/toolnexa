@@ -97,6 +97,8 @@ Overall: 8.4/10.
 
 Meshy is the AI 3D tool we'd pick for 3D printing, and the safest choice if reputation matters to you. Its textured results look the best in independent testing, and the slicer workflow saves real time. You pay for that: about $0.70 per textured model on Pro, against roughly $0.23 on Tripo. If you print figures, gifts or props to sell, it's worth it. If you need hundreds of game assets, start with Tripo.
 
+Related reading: [How to make a 3D product model for AR with AI](/blog/how-to-make-a-3d-product-model-for-ar-with-ai) and [how to rig and animate a 3D character with AI](/blog/how-to-rig-and-animate-a-3d-character-with-ai) show where Meshy fits in a real workflow.
+
 ## FAQ
 
 ### Is Meshy AI free?

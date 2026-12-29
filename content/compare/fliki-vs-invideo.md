@@ -102,6 +102,8 @@ Both tools produce finished video files, so you keep those. Projects don't move 
 
 Pick Fliki if you publish narrated videos on a schedule. It's cheaper to run for that job and much easier to predict, and we scored it higher overall at 7.8 against 7.3. Pick InVideo if generated footage and agent editing are the point, and set a firm limit on credit use. If you're unsure, write one real script and try it on both free plans.
 
+Related reading: [VideoGen vs Fliki](/compare/videogen-vs-fliki) puts Fliki against another script-to-video tool.
+
 ## FAQ
 
 ### Is Fliki better than InVideo?

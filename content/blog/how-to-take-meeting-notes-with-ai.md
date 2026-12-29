@@ -143,6 +143,8 @@ Skip recording for conversations where people need to speak freely or where the 
 - **Summary too long:** use a shorter template or ask for "decisions and action items only".
 - **Poor accuracy:** improve the microphone, reduce background noise and set the correct language.
 
+Related reading: [Notta vs Otter](/compare/notta-vs-otter) helps you pick a note taker for your meetings.
+
 ## FAQ
 
 ### Is it legal to record meetings with an AI note taker?

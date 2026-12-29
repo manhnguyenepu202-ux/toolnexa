@@ -121,6 +121,8 @@ Keep timestamps on when you'll need to find quotes again; they make checking a l
 
 AI transcription of an uploaded file usually finishes in a fraction of the recording's length, so an hour-long interview is ready in minutes. Editing takes longer: plan on reading the whole transcript once at speed, plus extra time for any section with crosstalk or accents.
 
+Related reading: [Notta vs Otter](/compare/notta-vs-otter) helps you pick a transcription tool.
+
 ## FAQ
 
 **What is the most accurate way to transcribe audio?** Record clean audio close to the speaker, set the correct language, then edit names and numbers by hand. Software matters less than recording quality.

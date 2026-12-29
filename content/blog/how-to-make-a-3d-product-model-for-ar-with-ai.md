@@ -81,6 +81,8 @@ A product model on a store page is commercial use. Tripo's free plan makes model
 - **Blurry labels:** AI textures struggle with small text and logos.
 - **Free-plan models on a store:** check the licence before publishing.
 
+Related reading: our full [Meshy review](/tools/meshy) and [Tripo review](/tools/tripo) cover pricing and limits in detail.
+
 ## FAQ
 
 ### What file format do I need for AR?

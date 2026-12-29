@@ -65,6 +65,8 @@ Krisp scores around 4.6–4.7 on G2, with praise centred on how well it removes 
 
 Krisp is the safer, more polished choice for live calls. Notta gives more transcription for the money and far wider language support, but only choose it if you're careful with billing. Krisp has a 7-day trial and Notta a limited free plan, so test your real use case before paying.
 
+Related reading: [Notta vs Otter](/compare/notta-vs-otter) puts Notta against the best-known meeting transcriber.
+
 ## FAQ
 
 ### Which is cheaper, Krisp or Notta?

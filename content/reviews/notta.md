@@ -93,6 +93,8 @@ Overall: 7.2/10.
 
 Notta does a lot for not much money, especially if you work in several languages or transcribe long recordings. The billing complaints are too common to ignore, though. If you choose it, pay yearly only once you've tested Pro for a month, use a card you control, and keep proof of any cancellation.
 
+Related reading: [Notta vs Otter](/compare/notta-vs-otter) compares the two transcription tools on price, languages and minutes.
+
 ## FAQ
 
 ### Is Notta free?

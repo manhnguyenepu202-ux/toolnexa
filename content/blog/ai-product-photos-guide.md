@@ -120,6 +120,8 @@ This keeps the store looking consistent and uses far fewer credits than generati
 | Mood: "minimal", "cosy", "fresh" | People's faces unless you have rights and need them |
 | Simple props: "eucalyptus sprig", "coffee beans" | Props that look like part of the sale |
 
+Related reading: if you want shoppers to spin the product instead of looking at a photo, see [how to make a 3D product model for AR with AI](/blog/how-to-make-a-3d-product-model-for-ar-with-ai).
+
 ## FAQ
 
 **Can I use AI product photos on Amazon?** Amazon's main image must show the actual product on a white background. AI-made lifestyle scenes are better suited to secondary images, and the product must still look like what buyers receive. Check Amazon's current image policy.

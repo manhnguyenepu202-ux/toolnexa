@@ -125,6 +125,8 @@ Each generation, texture and refine step uses credits. Generating drafts at low 
 
 [Try Tripo's free credits on the official site](/go/tripo)
 
+Related reading: [How to rig and animate a 3D character with AI](/blog/how-to-rig-and-animate-a-3d-character-with-ai) picks up where this guide ends, with a skeleton and walk cycle.
+
 ## FAQ
 
 ### Can AI make game-ready 3D models?
