@@ -138,6 +138,8 @@ Once you have a prompt you like, reuse it with small changes to make matching gi
 
 The same steps make Galentine's cards for friends, cards for kids to give classmates, or a thank-you card for a teacher. For a business, the artwork can also become a social post or an email header; see [how to make a Valentine's Day sale ad with AI](/blog/how-to-make-a-valentines-day-sale-ad-with-ai).
 
+Want a gift that lasts longer than a card? Our guide to [making a personalized 3D printed Valentine's gift with AI](/blog/personalized-3d-printed-valentines-gift-with-ai) turns a photo of the two of you into a small figure, printed at home or ordered in full color.
+
 ## FAQ
 
 ### Can AI put the words on my Valentine's card?

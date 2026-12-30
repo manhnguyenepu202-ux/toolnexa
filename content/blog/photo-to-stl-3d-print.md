@@ -150,6 +150,8 @@ Holes, thin walls or lost colour? Follow our [step-by-step repair guide for AI 3
 
 Compare them in detail: [Tripo vs Meshy](/compare/tripo-vs-meshy), [Tripo vs Rodin](/compare/tripo-vs-rodin) and [the best AI tools for 3D printing](/best/ai-3d-models-for-3d-printing). Planning to sell what you print? Read [the licence rules](/blog/sell-ai-3d-prints-license) first. Still choosing a printer? Our sister site [BuildNReview](https://buildnreview.com) compares them.
 
+Making one as a gift? See [how to make a personalized 3D printed Valentine's gift with AI](/blog/personalized-3d-printed-valentines-gift-with-ai) for gift photo ideas, figure sizes and order-by dates.
+
 ## FAQ
 
 ### Can I turn a photo into an STL file for free?

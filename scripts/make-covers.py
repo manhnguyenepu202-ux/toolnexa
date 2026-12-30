@@ -168,6 +168,7 @@ COVERS={
 'how-to-animate-a-photo-with-ai':['pixverse','vidu'],
 'how-to-make-an-ai-avatar-video':['joggai','videogen'],'how-to-record-a-screen-tutorial-video':['focusee','kommodo'],
 'how-to-rig-and-animate-a-3d-character-with-ai':['tripo','meshy'],'how-to-make-a-3d-product-model-for-ar-with-ai':['meshy','tripo'],
+'personalized-3d-printed-valentines-gift-with-ai':['tripo-shop','jujubit'],
 }
 for p,sl in COVERS.items():
     cv2.imwrite(f'public/img/covers/{p}.jpg', single(sl[0]) if len(sl)==1 else grid(sl), [cv2.IMWRITE_JPEG_QUALITY,86])
