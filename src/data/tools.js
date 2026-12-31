@@ -229,7 +229,7 @@ module.exports = [
     alternatives: ['runway', 'invideo'], affiliateUrl: 'https://motivaiprivatelimited.sjv.io/c/6833997/3811144/49478'
   }),
   t({
-    slug: 'tripo', name: 'Tripo', vendor: 'Holymolly Ltd', category: 'ai-tools', sub: 'ai-3d',
+    slug: 'tripo', pricingChecked: '2026-12', name: 'Tripo', vendor: 'Holymolly Ltd', category: 'ai-tools', sub: 'ai-3d',
     color: '#1D4ED8', website: 'https://www.tripo3d.ai',
     tagline: 'Generates textured, riggable 3D models from images or text in seconds.',
     description: 'Tripo turns images and text into 3D models, with texturing, retopology, segmentation and auto-rigging. It is fast and good value for props and prototypes, but characters need cleanup, and recent reviews raise billing concerns.',

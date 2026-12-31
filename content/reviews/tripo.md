@@ -1,7 +1,7 @@
 ---
-title: Tripo AI Review (2026): Fast 3D Models, Real Credit Costs
+title: Tripo AI Review (2026): $20/mo Pricing, Credits and Real Costs
 description: Tripo turns images into 3D models in seconds, but its 200-model headline assumes bare generation. Here's what textured, rigged models really cost.
-updated: 2026-11-05
+updated: 2026-12-31
 evidence: research
 ---
 
@@ -17,7 +17,7 @@ evidence: research
 
 ## How we evaluated this
 
-This is a research-based review, without generating models of our own. We read Tripo's pricing page, help centre and terms, its Trustpilot profile and 20 most recent one-star reviews, G2 data through search summaries, and several third-party tests. Everything was checked on November 5, 2026.
+This is a research-based review, without generating models of our own. We read Tripo's pricing page, help centre and terms, its Trustpilot profile and 20 most recent one-star reviews, G2 data through search summaries, and several third-party tests. Everything was checked on November 5, 2026, and the prices and credit costs were checked again on Tripo's pricing page on December 31, 2026.
 
 We should be upfront about the evidence on quality. We found no neutral benchmark. The tests we found are run by rival vendors or single bloggers, so treat quality claims as a guide.
 
@@ -66,12 +66,16 @@ The billing theme matches what we saw at rivals, including Meshy, so it's partly
 
 ## Pricing: what you'll really pay
 
+![Tripo official website](/img/shots/tripo.jpg)
+
+These are the US dollar prices on Tripo's pricing page on December 31, 2026. They haven't changed since November.
+
 | Plan | Price | Credits | Commercial use |
 |---|---|---|---|
 | Free | $0 | 200 | No, models are public |
 | Pro | $20/mo | 3,000 | Yes, private models |
 | Max | $90/mo | 25,000 | Yes, private models |
-| Team | $110/seat, or $55 on annual (3 seats shown) | 90,000 | Yes, shared workspace |
+| Team | $110/seat, or $55 on annual (3 seats shown); the first month was $132 for 3 seats in a 60%-off offer on December 31 | 90,000 | Yes, shared workspace |
 
 The page says Pro gives "≈ 200 models". That assumes bare generation only, at 15 credits each. A usable model costs more.
 
