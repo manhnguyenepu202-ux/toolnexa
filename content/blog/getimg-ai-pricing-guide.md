@@ -107,6 +107,8 @@ By the page's own figures, one UGC video costs about as much as four or five pre
 
 Credits are spent twice when you cannot find an image and generate it again. Use clear file names with the project, subject and version. Keep a folder of approved images and a note of the prompt and model for each. Delete near-duplicates after choosing. For a product line, build a small set of repeatable scenes with the same light and angle, so new items match the old ones. Consistency makes a shop look intentional and cuts the number of attempts, which at about 13 cents per premium image adds up over a year.
 
+Weighing getimg.ai against the best-known image tool? See [getimg.ai vs Midjourney](/compare/getimg-vs-midjourney).
+
 ## FAQ
 
 ### How much does getimg.ai cost?

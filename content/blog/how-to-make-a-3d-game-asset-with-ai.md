@@ -127,6 +127,8 @@ Each generation, texture and refine step uses credits. Generating drafts at low 
 
 Related reading: [How to rig and animate a 3D character with AI](/blog/how-to-rig-and-animate-a-3d-character-with-ai) picks up where this guide ends, with a skeleton and walk cycle.
 
+Need better surfaces on a model you already have? Our guide on [how to texture a 3D model with AI](/blog/how-to-texture-a-3d-model-with-ai) walks through Meshy, Tripo and Rodin step by step.
+
 ## FAQ
 
 ### Can AI make game-ready 3D models?
