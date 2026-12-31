@@ -72,6 +72,13 @@ module.exports = [
     pickB: 'You need production-quality quad meshes and 4K textures for a few key assets.'
   },
   {
+    a: 'getimg', b: 'midjourney',
+    summary: 'Many image and video models in one app vs one signature style.',
+    verdict: 'Midjourney suits artists who want a distinctive look and unlimited Relax mode from $30. getimg.ai suits people who want many top models, simple credits and video in one web app.',
+    pickA: 'You want to switch between models like Nano Banana, FLUX.2 and GPT Image, or also make video.',
+    pickB: 'You want a stylized artistic look and generate a lot of images.'
+  },
+  {
     a: 'meshy', b: 'rodin',
     summary: 'Print tools and textures vs clean quads for production.',
     verdict: 'Meshy is the better all-rounder, especially for 3D printing and textured models. Rodin suits artists who need quad topology and API pipelines.',

@@ -64,6 +64,7 @@ COVERS={
 'how-to-make-presentation-slides-with-ai':['genspark','popai'],
 'how-to-summarize-a-pdf-with-ai':['popai','jenni'],
 'how-to-make-a-3d-game-asset-with-ai':['tripo','meshy'],
+'how-to-texture-a-3d-model-with-ai':['meshy','tripo'],
 'how-to-make-a-landing-page-with-ai':['base44','emergent'],
 'how-to-track-competitor-prices-with-a-scraping-api':['scrape-do-home','scrape-do-pricing'],
 'ai-3d-printed-miniatures-figurines':['meshy','tripo'],
