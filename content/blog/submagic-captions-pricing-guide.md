@@ -102,6 +102,9 @@ Yearly billing saves $84 on Starter, $192 on Pro and $336 on Business, by the pa
 
 Use your own footage, not a polished sample. Does the transcript get your name, product and numbers right? How long does it take from upload to a clip you would publish, including corrections? Do the automatic cuts remove pauses without clipping the start of words? Does the exported file keep audio in sync on your phone? Which features did you actually switch on, and what did they cost in credits? Write the answers down. If correcting captions takes longer than the video is worth, a different tool or a simpler workflow is the better choice, whatever the plan price.
 
+
+**Comparing tools?** See [Crayo vs Submagic](/compare/crayo-vs-submagic) for faceless story shorts against captions for your own videos.
+
 ## FAQ
 
 ### How much does Submagic cost?

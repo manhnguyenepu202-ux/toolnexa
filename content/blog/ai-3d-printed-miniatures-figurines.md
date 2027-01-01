@@ -127,6 +127,9 @@ Often yes, but it depends on the plan. Paid Tripo, Meshy and Rodin plans general
 
 [Try Tripo's free credits on the official site](/go/tripo)
 
+
+**Want a figurine of your dog or cat?** See [how to make a 3D model of your pet with AI](/blog/how-to-make-a-3d-model-of-your-pet-with-ai).
+
 ## FAQ
 
 ### What is the best AI tool for 3D printed miniatures?

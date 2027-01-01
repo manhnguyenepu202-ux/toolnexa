@@ -142,6 +142,13 @@ module.exports = [
     pickB: 'You have long videos and want the best moments found for you.'
   },
   {
+    a: 'crayo', b: 'submagic',
+    summary: 'Faceless story shorts vs captions for your own videos.',
+    verdict: 'Submagic is the better and cheaper pick for videos you film yourself. Crayo only makes sense for faceless Reddit-story and fake-text formats, on a monthly plan.',
+    pickA: 'You run a faceless channel and want story or fake-text shorts.',
+    pickB: 'You film yourself and want captions and clean cuts.'
+  },
+  {
     a: 'jenni', b: 'paperpal',
     summary: 'Help drafting from sources vs polishing for journals.',
     verdict: 'Paperpal is the safer pick for most academics, with a far stronger review record. Jenni is better if drafting is your real obstacle and your institution allows it.',

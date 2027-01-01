@@ -108,6 +108,9 @@ Work out your true cost before you commit. On monthly Hobby, $29 spread over 30 
 
 Is the story yours, or used with permission? Would a viewer know if it is fiction? Does any name, logo or screenshot belong to a real person or company? Is the voice clear over the background audio, and are captions readable on a small screen? Does the first line give a reason to stay? Is this video different from your last five in more than the text? If you answer no to any of these, fix it before posting. A slower schedule of distinct videos is safer for a channel than a daily stream of look-alikes.
 
+
+**Comparing tools?** See [Crayo vs Submagic](/compare/crayo-vs-submagic) if you're deciding between faceless story shorts and captions for your own videos.
+
 ## FAQ
 
 ### How much is Crayo?

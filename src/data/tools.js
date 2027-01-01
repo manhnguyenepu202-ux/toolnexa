@@ -359,11 +359,11 @@ module.exports = [
     alternatives: ['joggai', 'synthesia', 'invideo']
   }),
   t({
-    slug: 'crayo', name: 'Crayo', vendor: 'Crayo, Inc.', category: 'ai-tools', sub: 'ai-video',
+    slug: 'crayo', pricingChecked: '2027-01', name: 'Crayo', vendor: 'Crayo, Inc.', category: 'ai-tools', sub: 'ai-video',
     color: '#F97316', website: 'https://crayo.ai',
     tagline: 'Makes Reddit-story, fake-text and clipped short videos.',
     description: 'Crayo builds short-form videos such as Reddit stories, fake-text chats and clips, with AI voiceovers. It is quick for those formats, but all sales are final, voiceover minutes cap real output, and its terms conflict on commercial use.',
-    pricingModel: 'Paid', freePlan: false, startingPrice: '$16.58/mo (annual)', priceValue: 16.58,
+    pricingModel: 'Paid', freePlan: false, startingPrice: '$19/mo (quarterly)', priceValue: 19,
     score: 7.0, scores: { ease: 8.4, features: 7.8, value: 6.9, support: 5.2 },
     bestFor: 'Creators making simple faceless shorts by hand.',
     pros: ['Very quick for short formats', 'One credit equals one video', 'Self-service cancelling'],

@@ -152,6 +152,9 @@ Compare them in detail: [Tripo vs Meshy](/compare/tripo-vs-meshy), [Tripo vs Rod
 
 Making one as a gift? See [how to make a personalized 3D printed Valentine's gift with AI](/blog/personalized-3d-printed-valentines-gift-with-ai) for gift photo ideas, figure sizes and order-by dates.
 
+
+**Making a pet figurine?** Follow [how to make a 3D model of your pet with AI](/blog/how-to-make-a-3d-model-of-your-pet-with-ai) for photo tips and fixes for fur, ears and legs.
+
 ## FAQ
 
 ### Can I turn a photo into an STL file for free?
