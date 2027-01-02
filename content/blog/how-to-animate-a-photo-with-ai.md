@@ -92,7 +92,7 @@ If every version has the same problem, change the prompt rather than regeneratin
 
 ## Step 6: finish the clip
 
-Most image-to-video clips are short, so the last step happens in an editor: trim the start and end, add music or a voiceover, add captions and export in the right format for the platform. For a longer video, generate several clips from different photos and cut them together. Our [PixVerse vs Vidu comparison](/blog/pixverse-vs-vidu) covers which tool suits longer projects.
+Most image-to-video clips are short, so the last step happens in an editor: trim the start and end, add music or a voiceover, add captions and export in the right format for the platform. For a longer video, generate several clips from different photos and cut them together. Our [PixVerse vs Vidu comparison](/blog/pixverse-vs-vidu) covers which tool suits longer projects. Turning a whole song into visuals? See [how to make a music video with AI](/blog/how-to-make-a-music-video-with-ai).
 
 ## PixVerse or Vidu: which to start with?
 

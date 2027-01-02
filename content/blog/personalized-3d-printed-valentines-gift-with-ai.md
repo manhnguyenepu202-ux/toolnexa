@@ -90,6 +90,7 @@ On JuJuBit's customized figurine page you upload a picture (or write a prompt), 
 - **You want color and a finished look without a printer:** a 5 cm JuJuBit figure at $49.99, ordered by mid-January.
 - **The gift is a couple figure:** go to 6-7 cm ($69.99-$99.99), because two faces side by side at 4 cm are hard to read.
 - **Short on time (after January 20):** make the 3D model now and give a printed card with a QR code to view the model on screen, then print it after the day. Our [Valentine's card with AI](/blog/how-to-make-a-valentines-card-with-ai) guide covers the card.
+- **You want a small gift they'll carry every day:** make a keychain charm instead. Our guide to [making a 3D printed keychain with AI](/blog/how-to-make-a-3d-printed-keychain-with-ai) covers the keyring hole, thickness and size.
 
 ## Make the reveal part of the gift
 

@@ -155,6 +155,8 @@ Making one as a gift? See [how to make a personalized 3D printed Valentine's gif
 
 **Making a pet figurine?** Follow [how to make a 3D model of your pet with AI](/blog/how-to-make-a-3d-model-of-your-pet-with-ai) for photo tips and fixes for fur, ears and legs.
 
+**Want something small to start with?** Follow [how to make a 3D printed keychain with AI](/blog/how-to-make-a-3d-printed-keychain-with-ai) for thickness, keyring hole and size settings.
+
 ## FAQ
 
 ### Can I turn a photo into an STL file for free?

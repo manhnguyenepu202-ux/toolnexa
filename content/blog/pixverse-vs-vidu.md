@@ -63,7 +63,7 @@ Prices are from our earlier guides and may have changed. Vidu's prices were repo
 
 ## When neither is the right tool
 
-If you want a narrated explainer from a script or blog post, rather than short generated clips, a script-to-video tool fits better. See our guide to [turning a blog post into a video](/blog/turn-blog-post-into-video), and compare [InVideo credits](/blog/invideo-credits-explained) and [VideoGen pricing](/blog/videogen-pricing-guide).
+If you want a narrated explainer from a script or blog post, rather than short generated clips, a script-to-video tool fits better. See our guide to [turning a blog post into a video](/blog/turn-blog-post-into-video), and compare [InVideo credits](/blog/invideo-credits-explained) and [VideoGen pricing](/blog/videogen-pricing-guide). Planning a full music video with either tool? See [how to make a music video with AI](/blog/how-to-make-a-music-video-with-ai) for the storyboard, credit math and rights rules.
 
 ## FAQ
 
