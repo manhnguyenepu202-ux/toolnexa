@@ -52,12 +52,24 @@ async function submitChanged() {
     changed.forEach((c) => { known[c.url] = c.sig; });
     try { fs.writeFileSync(STATE, JSON.stringify(known)); } catch (e) { status.saveError = e.code; }
   }
+  return res.status;
+}
+
+// A new key can be refused (403) until the engine has fetched the key file, so try again later.
+const RETRY_MINUTES = [5, 20, 60];
+
+function run(attempt = 0) {
+  submitChanged()
+    .then((http) => {
+      if (http >= 400 && attempt < RETRY_MINUTES.length) setTimeout(() => run(attempt + 1), RETRY_MINUTES[attempt] * 60000).unref();
+    })
+    .catch((e) => { status = { at: new Date().toISOString(), error: e.message }; });
 }
 
 function onVisit(host) {
   if (started || host !== site.domain) return;
   started = true;
-  setTimeout(() => submitChanged().catch((e) => { status = { at: new Date().toISOString(), error: e.message }; }), 10000).unref();
+  setTimeout(run, 10000).unref();
 }
 
 module.exports = { KEY, onVisit, changedPages, lastStatus: () => status };
