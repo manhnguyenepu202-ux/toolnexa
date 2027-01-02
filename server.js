@@ -11,6 +11,7 @@ const { URL } = require('url');
 const { ROUTES, sitemap, robots } = require('./src/routes');
 const P = require('./src/views/pages');
 const C = require('./src/lib/content');
+const indexNow = require('./src/lib/indexnow');
 
 const PORT = process.env.PORT || 3000;
 const PUBLIC = path.join(__dirname, 'public');
@@ -124,6 +125,7 @@ const server = http.createServer(async (req, res) => {
       res.writeHead(code, { Location: 'https://' + host.slice(4).replace(/:\d+$/, '') + url.pathname + url.search });
       return res.end();
     }
+    indexNow.onVisit(host);
 
     // Tiny helper page that lets Meta Business Suite pull our own social images
     // (/img/ig/*.png) when scheduling posts. Only framable by business.facebook.com.
@@ -156,6 +158,7 @@ parent.postMessage({ready:true},ORIGIN);<\/script>`;
 
     if (pathname === '/sitemap.xml') return send(req, res, 200, render('sitemap', sitemap), MIME['.xml']);
     if (pathname === '/robots.txt') return send(req, res, 200, robots(), MIME['.txt']);
+    if (pathname === '/indexnow-status.json') return send(req, res, 200, JSON.stringify(indexNow.lastStatus()), MIME['.json'], { 'Cache-Control': 'no-store' });
     if (pathname === '/healthz') return send(req, res, 200, 'ok', MIME['.txt']);
 
     const route = ROUTES[pathname];
