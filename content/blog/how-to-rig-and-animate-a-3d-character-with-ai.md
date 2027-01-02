@@ -91,7 +91,7 @@ Free plans on both tools are for trying the workflow. Tripo's free plan makes mo
 - **Ignoring scale.** Check that one unit matches your engine before placing the character in a scene.
 - **Treating auto-rig as final** for a hero character. Plan a clean-up pass in Blender.
 
-Related reading: our full [Tripo review](/tools/tripo) and [Meshy review](/tools/meshy) cover pricing and limits in detail.
+Related reading: our full [Tripo review](/tools/tripo) and [Meshy review](/tools/meshy) cover pricing and limits in detail. Want the character to be you? See [how to make a 3D avatar of yourself with AI](/blog/how-to-make-a-3d-avatar-of-yourself-with-ai).
 
 ## FAQ
 
